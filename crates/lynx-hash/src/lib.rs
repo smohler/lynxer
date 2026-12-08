@@ -3,6 +3,7 @@
 //! replaced by a keyed hash of letters and digits, the same name the same
 //! way in every input, so the copy still loads, exports, imports and runs
 //! (#32). What MM4 defines stays. MM4 password files (`.brk`) are dropped.
+//! `--strip` also replaces the lab's code, prose and data files (#34).
 pub mod audit;
 pub mod collect;
 pub mod cut;
@@ -13,6 +14,7 @@ pub mod model;
 pub mod pattern;
 pub mod script;
 pub mod stop;
+pub mod strip;
 pub mod text;
 pub mod value;
 pub mod xml;
@@ -20,14 +22,18 @@ pub mod xml;
 use model::{Entry, Key, Mapper, Report, Tree};
 
 /// `trees` hashed with `key`, and what the run found.
-pub fn hash(trees: &[Tree], key: &mut Key) -> (Vec<Tree>, Report) {
+pub fn hash(trees: &[Tree], key: &mut Key, strip: bool) -> (Vec<Tree>, Report) {
     let names = collect::names(trees);
     let mut report = Report {
         hashed: (names.variables.len(), names.names.len(), names.files.len()),
         kept: names.kept.iter().cloned().collect(),
         ..Report::default()
     };
-    let mut map = Mapper { names: &names, key };
+    let mut map = Mapper {
+        names: &names,
+        key,
+        strip,
+    };
     let mut out = Vec::new();
     for tree in trees {
         let mut entries = Vec::new();
@@ -55,11 +61,9 @@ pub fn hash(trees: &[Tree], key: &mut Key) -> (Vec<Tree>, Report) {
 
 /// One file renamed and rewritten by what it is.
 fn one(entry: &Entry, map: &mut Mapper, report: &mut Report) -> Entry {
-    let code = entry
-        .path
-        .to_lowercase()
-        .split('/')
-        .any(|p| p == "methods" || p == "scripts");
+    let low = entry.path.to_lowercase();
+    let folders: Vec<&str> = low.split('/').collect();
+    let code = folders.iter().any(|p| *p == "methods" || *p == "scripts");
     let path = map.entry(&entry.path, code);
     let Some(file) = text::decode(&entry.bytes) else {
         return Entry {
@@ -67,25 +71,37 @@ fn one(entry: &Entry, map: &mut Mapper, report: &mut Report) -> Entry {
             bytes: entry.bytes.clone(),
         };
     };
-    let low = entry.path.to_lowercase();
-    let new = if low.ends_with(".met") {
-        match method::parse(&file.text) {
-            Some(mut m) => {
-                method::rewrite(&mut m, map);
-                m.to_xml_string()
-            }
-            None => {
-                report.unread.push(entry.path.clone());
-                file.text
-            }
+    // A file in a folder the lab made (under Methods/ or Scripts/, or one
+    // like Worklists/) is the lab's data.
+    let folders = &folders[..folders.len() - 1];
+    let lab = code || folders.iter().any(|f| map.names.files.contains(*f));
+    let new = match rewrite(&low, &file.text, map, lab) {
+        Some(new) => new,
+        None => {
+            report.unread.push(entry.path.clone());
+            file.text
         }
-    } else if low.ends_with(".cs") {
-        script::rewrite(&file.text, map)
-    } else if file.text.trim_start().starts_with('<') {
-        xml::rewrite(&file.text, map)
-    } else {
-        map.words(&file.text)
     };
     let bytes = text::encode(&new, file.encoding);
     Entry { path, bytes }
+}
+
+/// `text` (of the file at `low`) rewritten by what the file is; `None` for
+/// a method lynxer cannot read.
+fn rewrite(low: &str, text: &str, map: &mut Mapper, lab: bool) -> Option<String> {
+    Some(if low.ends_with(".met") {
+        let mut m = method::parse(text)?;
+        method::rewrite(&mut m, map);
+        m.to_xml_string()
+    } else if low.ends_with(".cs") && map.strip {
+        strip::script(text, map)
+    } else if low.ends_with(".cs") {
+        script::rewrite(text, map)
+    } else if text.trim_start().starts_with('<') {
+        xml::rewrite(text, map)
+    } else if map.strip && lab {
+        strip::data(low)
+    } else {
+        map.words(text)
+    })
 }

@@ -25,6 +25,12 @@ struct Args {
     /// it undoes the hashing).
     #[arg(long)]
     map: Option<PathBuf>,
+    /// Also strip what the lab wrote besides names: script code (each
+    /// script becomes a stub MM4 still runs), prose in Comment, Show
+    /// Message, Abort and User Input steps, data files in lab folders, and
+    /// words in the part of a built name the run fills in.
+    #[arg(long)]
+    strip: bool,
 }
 
 fn main() -> ExitCode {
@@ -48,7 +54,7 @@ fn run(args: &Args) -> Result<Report, Box<dyn std::error::Error>> {
     let trees = args.inputs.iter().map(|p| disk::read(p));
     let trees = trees.collect::<Result<Vec<_>, _>>()?;
     let mut key = Key::new(&salt);
-    let (hashed, report) = hash(&trees, &mut key);
+    let (hashed, report) = hash(&trees, &mut key, args.strip);
     for tree in &hashed {
         println!("wrote {}", disk::write(tree, &args.out)?.display());
     }

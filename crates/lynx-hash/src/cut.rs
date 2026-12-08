@@ -79,6 +79,7 @@ fn record(found: &mut Names, lab: &[String], live: &[Pattern], dead: &[Pattern])
         }
         if built {
             found.built.insert(name.clone());
+            found.rests.extend(gaps(name, &cuts).filter(|g| worded(g)));
         }
         parted.insert(name.clone(), cuts);
     }
@@ -99,6 +100,20 @@ fn hashes(name: &str, cuts: &[Cut], built: bool, dead: &[Pattern]) -> bool {
     let cut = |at: usize| cuts.iter().any(|c| c.start <= at && at < c.end);
     let mut letters = name.char_indices().filter(|(_, c)| c.is_alphabetic());
     letters.any(|(at, _)| !fixed(at) && (cut(at) || !built))
+}
+
+/// The stretches of `name` between its cuts, as the mapper hashes them.
+pub fn gaps<'a>(name: &'a str, cuts: &'a [Cut]) -> impl Iterator<Item = String> + 'a {
+    let edges = cuts.iter().flat_map(|c| [c.start, c.end]);
+    let bounds: Vec<usize> = [0].into_iter().chain(edges).chain([name.len()]).collect();
+    let pairs: Vec<(usize, usize)> = bounds.chunks(2).map(|p| (p[0], p[1])).collect();
+    pairs.into_iter().map(move |(a, b)| name[a..b].to_string())
+}
+
+/// Whether `text` holds a word: three letters in a row.
+pub fn worded(text: &str) -> bool {
+    let letters = text.split(|c: char| !c.is_alphabetic());
+    letters.into_iter().any(|w| w.chars().count() >= 3)
 }
 
 /// Whether the live pieces can cut `name`: it is ASCII, no two overlap, and
@@ -162,6 +177,7 @@ mod tests {
         let mut map = Mapper {
             names: &names,
             key: &mut key,
+            strip: false,
         };
         let piece = map.key.token("rna_tips_");
         assert_eq!(map.value("RNA_TIPS_01").unwrap(), format!("{piece}01"));

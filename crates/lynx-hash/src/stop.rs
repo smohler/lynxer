@@ -2,6 +2,8 @@
 //! and device names, parameter keys and the values of parameters that name
 //! nothing. A lab's name equal to one of these stays, so a value that
 //! means something to MM4 is never hashed.
+use crate::collect::LABELS;
+use crate::strip::PROSE;
 use lynxer::export::uses::reference;
 use lynxer::mock::catalog::{COMMANDS, DEVICES};
 use std::collections::BTreeSet;
@@ -32,7 +34,9 @@ pub fn words() -> BTreeSet<String> {
         out.insert(command.name.to_lowercase());
         for param in command.params.iter().filter(|p| !p.name.contains('{')) {
             out.insert(param.name.to_lowercase());
-            let plain = reference(param).is_none();
+            let lab = |(c, p): &&(&str, &str)| *c == command.name && *p == param.name;
+            let text = LABELS.iter().chain(PROSE).any(|pair| lab(&pair));
+            let plain = reference(param).is_none() && !text;
             out.extend(param.default.filter(|_| plain).map(str::to_lowercase));
         }
     }

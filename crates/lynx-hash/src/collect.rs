@@ -33,6 +33,7 @@ pub fn names(trees: &[Tree]) -> Names {
     let used = uses(&methods);
     variables(&methods, &used, &devices, &mut found);
     named(&methods, &used, &mut found);
+    labels(&methods, &mut found);
     settle(&mut found, &methods);
     found
 }
@@ -175,4 +176,27 @@ fn named(methods: &[MM4Method], used: &Uses, found: &mut Names) {
     let maps = methods.iter().flat_map(|m| &m.resource_maps);
     let elems = maps.flat_map(|m| &m.stacks).flat_map(|s| &s.elements);
     found.names.extend(elems.map(|e| e.name.to_lowercase()));
+}
+
+/// Where a method names a label it jumps to: the label step itself and
+/// every Go To that targets it, by (command, parameter).
+pub const LABELS: &[(&str, &str)] = &[
+    ("Label", "Data"),
+    ("Go To Label", "TargetLabel"),
+    ("If", "GotoLabel"),
+    ("Else If", "GotoLabel"),
+];
+
+/// The labels the methods jump to, which a lab names (`pressure it`).
+fn labels(methods: &[MM4Method], found: &mut Names) {
+    for step in methods.iter().flat_map(|m| m.steps()) {
+        let command = step.command_name().unwrap_or_default();
+        let keys = LABELS.iter().filter(|(c, _)| *c == command);
+        let values = keys.filter_map(|(_, key)| step.get_parameter(key));
+        found.names.extend(
+            values
+                .filter(|v| !v.trim().is_empty())
+                .map(|v| v.to_lowercase()),
+        );
+    }
 }

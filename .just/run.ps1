@@ -49,7 +49,10 @@ param(
     [string]$Method = '',
     [ValidateSet('all', 'imported', 'translated')][string]$Only = 'all',
     [int]$Timeout = 900,
-    [int]$Port = 47000
+    [int]$Port = 47000,
+    # Also the methods in folders under Methods\ (the Tour), each started by
+    # its path there (`Tour\Every Command.met`).
+    [switch]$Deep
 )
 $ErrorActionPreference = 'Stop'
 . (Join-Path $PSScriptRoot 'remote.ps1')
@@ -67,7 +70,20 @@ if (-not $password) {
     throw 'Set MM4_REMOTE_PASSWORD to the remote-client password of this MM4 install'
 }
 
-# The workspace's own top-level methods, with where each came from.
+# The methods Lynx.config names as a tool's LoadToolMethod or
+# UnloadToolMethod (`Load24.met`, `MagRod\Load96-MagRod.met`, lowercase).
+# MM4 runs them inside Load Tool and Unload Tool; run alone they leave a tool
+# on the arm. Found by Lynx.config, not by name: a hashed workspace renames them.
+function Get-ToolMethods([string]$Name) {
+    $config = Join-Path $workspaces "$Name\Configuration\Lynx.config"
+    if (-not (Test-Path $config)) { return @() }
+    $text = Get-Content -Raw $config
+    $found = [regex]::Matches($text, '<(?:Load|Unload)ToolMethod>([^<]+)</')
+    @($found | ForEach-Object { ($_.Groups[1].Value.Trim() + '.met').ToLower() })
+}
+
+# The workspace's own top-level methods (with -Deep, those in folders too),
+# with where each came from, without its tool changes.
 function Get-Methods([string]$Name) {
     $origin = @{}
     if (Test-Path $shuffle) {
@@ -77,11 +93,15 @@ function Get-Methods([string]$Name) {
             $origin[$g[2].Value] = @{ From = $g[1].Value; How = $g[3].Value }
         }
     }
-    Get-ChildItem (Join-Path $workspaces "$Name\Methods") -Filter *.met |
-        Where-Object { $_.Name -notmatch '^(Load|Unload)' -and $_.Name -match $Method } |
+    $methods = Join-Path $workspaces "$Name\Methods"
+    $tools = Get-ToolMethods $Name
+    Get-ChildItem $methods -Filter *.met -Recurse:$Deep |
+        Where-Object { $_.Name -match $Method } |
         ForEach-Object {
-            $o = $origin[$_.Name]
-            [pscustomobject]@{ File = $_.Name; From = $o.From; How = $o.How }
+            $file = $_.FullName.Substring($methods.Length + 1)
+            if ($tools -contains $file.ToLower()) { return }
+            $o = $origin[$file]
+            [pscustomobject]@{ File = $file; From = $o.From; How = $o.How }
         } |
         Where-Object {
             $Only -eq 'all' -or ($Only -eq 'imported' -and $_.From) -or ($Only -eq 'translated' -and $_.How)
