@@ -1,0 +1,30 @@
+# Dev tools for every checkout. Fresh machine, from the repo folder:
+#   brew install mise              (macOS)
+#   winget install jdx.mise        (Windows; also needs MSVC Build Tools, see .just/setup.just)
+#   mise trust && mise run setup
+# Afterwards add `mise activate` to your shell profile and use `just` directly.
+#
+# rust-toolchain.toml stays the source of truth for cargo and CI; mise installs
+# rustup when missing and asks for the same channel and components.
+[tools]
+rust = { version = "1.99.1", components = "rustfmt,clippy", profile = "minimal" }
+just = "1.59.0"
+# `just clean::prune` (.just/clean.just): drops build artifacts unused for 14 days.
+"cargo:cargo-sweep" = "0.8.0"
+# Windows installer (`just test::msi`): cargo-wix drives WiX Toolset 3's
+# candle and light, here as the release's plain binaries zip (no admin, no
+# machine-wide install). The recipes reach both through `mise exec`.
+"cargo:cargo-wix" = { version = "0.3.9", os = ["windows"] }
+# Writes the THIRD-PARTY-NOTICES.txt the .msi installs (wix/about.toml). The
+# release binary, not a cargo build: ring needs clang on aarch64 Windows.
+"github:EmbarkStudios/cargo-about" = { version = "0.9.3", os = ["windows"] }
+"github:wixtoolset/wix3" = { version = "wix3141rtm", asset_pattern = "wix314-binaries.zip", os = ["windows"] }
+
+[env]
+# Windows: just runs recipes through bash and maps shebangs with cygpath, both
+# shipped in Git for Windows' usr/bin. Elsewhere this entry does not exist.
+_.path = ["{{ env.ProgramFiles | default(value='') }}/Git/usr/bin"]
+
+[tasks.setup]
+description = "Install the pinned tools, then run just setup"
+run = "just setup"

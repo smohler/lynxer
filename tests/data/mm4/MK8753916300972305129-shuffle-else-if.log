@@ -1,0 +1,4 @@
+11/18/2026 22:10:22.9 Process 'Workflow 96SV 02.met'[18] 'Else If' CommandStarted
+11/18/2026 22:10:23.0 Process 'Workflow 96SV 02.met'[18] 'Else If' CommandCompleted
+11/18/2026 22:10:23.1 Process 'Workflow 96SV 02.met'[18] 'Else If' CommandFailed
+11/18/2026 22:10:23.5 Method 'Workflow 96SV 02' had an error in line 18, 'Else If' [Command 'Else If': Variable 'Workflow96SV02.value' does not exist]

@@ -1,0 +1,97 @@
+Workspace 'Concentrator61B' modules...
+  MethodManagerV4   1.4.9217.29150
+  MMCoreDevice   1.4.9217.29174
+  MMLiquidHandler   1.4.9218.19853
+  Warp3   2.0.9217.29235
+  MMClassicPipettor   1.4.9218.19853
+  MMEthernetHeadGripper   1.4.9218.19902
+  MMSR710   1.4.9218.19902
+  MMIOLightTower   1.4.9218.19854
+  MMQInstrumentBShakeDevice   1.4.9218.19949
+  MMQInstrumentBShake   1.4.9218.19949
+The pipette tool '24SV' has mandrel type 'MLV' and can load the following tip types:
+   Tip type 'DDX-24-1000F', loading depth 9.4 mm, Id: 5d2ebba5-73e7-2587-701a-349378931a5b.
+   Tip type 'DDX-24-5000F', loading depth 8.6 mm, Id: f10a4ee9-9581-635e-7a74-24c8a6491fc8.
+   Tip type 'MK-24-5000NF', loading depth 9.9 mm, Id: c406e718-d243-be86-c81e-c82b23d94afe.
+   Tip type 'Mammoth_10mL_est', loading depth 9.9 mm, Id: f1a0ceeb-6710-4dd8-b99c-95a5ee87ff61.
+   Tip type 'WideBore_5mL_est', loading depth 9.9 mm, Id: 32b551e0-90ad-4a02-afef-3f776e61aad5.
+The pipette tool '24SV_Six' has mandrel type 'MLV' and can load the following tip types:
+   Tip type 'DDX-24-1000F', loading depth 9.4 mm, Id: 5d2ebba5-73e7-2587-701a-349378931a5b.
+   Tip type 'DDX-24-5000F', loading depth 8.6 mm, Id: f10a4ee9-9581-635e-7a74-24c8a6491fc8.
+   Tip type 'MK-24-5000NF', loading depth 9.9 mm, Id: c406e718-d243-be86-c81e-c82b23d94afe.
+   Tip type 'Mammoth_10mL_est', loading depth 9.9 mm, Id: f1a0ceeb-6710-4dd8-b99c-95a5ee87ff61.
+   Tip type 'WideBore_5mL_est', loading depth 9.9 mm, Id: 32b551e0-90ad-4a02-afef-3f776e61aad5.
+The pipette tool '24SV_Right' has mandrel type 'MLV' and can load the following tip types:
+   Tip type 'DDX-24-1000F', loading depth 9.4 mm, Id: 5d2ebba5-73e7-2587-701a-349378931a5b.
+   Tip type 'DDX-24-5000F', loading depth 8.6 mm, Id: f10a4ee9-9581-635e-7a74-24c8a6491fc8.
+   Tip type 'MK-24-5000NF', loading depth 9.9 mm, Id: c406e718-d243-be86-c81e-c82b23d94afe.
+   Tip type 'Mammoth_10mL_est', loading depth 9.9 mm, Id: f1a0ceeb-6710-4dd8-b99c-95a5ee87ff61.
+   Tip type 'WideBore_5mL_est', loading depth 9.9 mm, Id: 32b551e0-90ad-4a02-afef-3f776e61aad5.
+The pipette tool '24SV_Six_Right' has mandrel type 'MLV' and can load the following tip types:
+   Tip type 'DDX-24-1000F', loading depth 9.4 mm, Id: 5d2ebba5-73e7-2587-701a-349378931a5b.
+   Tip type 'DDX-24-5000F', loading depth 8.6 mm, Id: f10a4ee9-9581-635e-7a74-24c8a6491fc8.
+   Tip type 'MK-24-5000NF', loading depth 9.9 mm, Id: c406e718-d243-be86-c81e-c82b23d94afe.
+   Tip type 'Mammoth_10mL_est', loading depth 9.9 mm, Id: f1a0ceeb-6710-4dd8-b99c-95a5ee87ff61.
+   Tip type 'WideBore_5mL_est', loading depth 9.9 mm, Id: 32b551e0-90ad-4a02-afef-3f776e61aad5.
+12/05/2026 20:45:01.5 [Head Motor_Left] Convert core units to motion parameters: Posn 1 -> 0.000, Velocity 1 -> 0.000, Accel 1 -> 0.489, Decel 1 -> 0.489, Jerk 1 -> 0.073
+12/05/2026 20:45:01.5 [Head Motor_Left] Convert core units to motion parameters: Posn 1 -> 0.000, Velocity 1 -> 0.000, Accel 1 -> 0.489, Decel 1 -> 0.489, Jerk 1 -> 0.073
+12/05/2026 20:45:01.5 [Head Motor_Left] Convert core units to motion parameters: Posn 1 -> 0.000, Velocity 1 -> 0.000, Accel 1 -> 0.489, Decel 1 -> 0.489, Jerk 1 -> 0.073
+The flowrates allowed for SV pipettor '24SV':
+   Flowrate: 0.5 - 5344.1 ul/s
+   Acceleration: 34.8 - 35627.5 ul/s²
+   Deceleration: 34.8 - 35627.5 ul/s²
+12/05/2026 20:45:01.7 [Head Motor_Left] Convert core units to motion parameters: Posn 1 -> 0.000, Velocity 1 -> 0.000, Accel 1 -> 0.489, Decel 1 -> 0.489, Jerk 1 -> 0.073
+12/05/2026 20:45:01.8 [Head Motor_Left] Convert core units to motion parameters: Posn 1 -> 0.000, Velocity 1 -> 0.000, Accel 1 -> 0.489, Decel 1 -> 0.489, Jerk 1 -> 0.073
+12/05/2026 20:45:01.8 [Head Motor_Left] Convert core units to motion parameters: Posn 1 -> 0.000, Velocity 1 -> 0.000, Accel 1 -> 0.489, Decel 1 -> 0.489, Jerk 1 -> 0.073
+The flowrates allowed for SV pipettor '24SV_Six':
+   Flowrate: 0.5 - 5344.1 ul/s
+   Acceleration: 34.8 - 35627.5 ul/s²
+   Deceleration: 34.8 - 35627.5 ul/s²
+12/05/2026 20:45:02.1 [Head Motor_Right] Convert core units to motion parameters: Posn 1 -> 0.000, Velocity 1 -> 0.000, Accel 1 -> 0.489, Decel 1 -> 0.489, Jerk 1 -> 0.073
+12/05/2026 20:45:02.1 [Head Motor_Right] Convert core units to motion parameters: Posn 1 -> 0.000, Velocity 1 -> 0.000, Accel 1 -> 0.489, Decel 1 -> 0.489, Jerk 1 -> 0.073
+12/05/2026 20:45:02.2 [Head Motor_Right] Convert core units to motion parameters: Posn 1 -> 0.000, Velocity 1 -> 0.000, Accel 1 -> 0.489, Decel 1 -> 0.489, Jerk 1 -> 0.073
+The flowrates allowed for SV pipettor '24SV_Right':
+   Flowrate: 0.5 - 5344.1 ul/s
+   Acceleration: 34.8 - 35627.5 ul/s²
+   Deceleration: 34.8 - 35627.5 ul/s²
+12/05/2026 20:45:02.3 [Head Motor_Right] Convert core units to motion parameters: Posn 1 -> 0.000, Velocity 1 -> 0.000, Accel 1 -> 0.489, Decel 1 -> 0.489, Jerk 1 -> 0.073
+12/05/2026 20:45:02.4 [Head Motor_Right] Convert core units to motion parameters: Posn 1 -> 0.000, Velocity 1 -> 0.000, Accel 1 -> 0.489, Decel 1 -> 0.489, Jerk 1 -> 0.073
+12/05/2026 20:45:02.4 [Head Motor_Right] Convert core units to motion parameters: Posn 1 -> 0.000, Velocity 1 -> 0.000, Accel 1 -> 0.489, Decel 1 -> 0.489, Jerk 1 -> 0.073
+The flowrates allowed for SV pipettor '24SV_Six_Right':
+   Flowrate: 0.5 - 5344.1 ul/s
+   Acceleration: 34.8 - 35627.5 ul/s²
+   Deceleration: 34.8 - 35627.5 ul/s²
+The following pipette schemes defined in the Workspace can be used with the installed standard volume pipettors:
+   Pipette Scheme 'Standard Wash' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Slow Transfer' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Micro Transfer' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Standard Mix' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Fast Mix' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Standard Wash' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Slow Transfer' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Micro Transfer' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Standard Mix' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Fast Mix' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Standard Wash' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Slow Transfer' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Micro Transfer' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Standard Mix' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Fast Mix' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Standard Wash' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Slow Transfer' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Micro Transfer' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Standard Mix' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Fast Mix' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+12/05/2026 20:45:03.6 The command server is monitoring the workspace 'Concentrator61B' and is available on 127.0.0.1/47000
+12/05/2026 20:45:04.0 Administrator access granted at startup, the current Windows User is [smohler]
+12/05/2026 20:45:06.9 Process 'Concentrate\Station1.met' MethodStarted
+12/05/2026 20:45:06.9 Process 'Concentrate\Station1.met'[0] 'Comment' CommandStarted
+12/05/2026 20:45:06.9 [Comment] Station1 on the Left lane: phase 1 bead capture of one rack of six 50 mL conicals, which arrives full. Volumes (beads 1000, Mammoth pass 4000, resuspension 1500 uL per tube) and waits are estimates; Route (24 or 96) picks the magnet plate.
+12/05/2026 20:45:06.9 Process 'Concentrate\Station1.met'[0] 'Comment' CommandCompleted
+12/05/2026 20:45:07.0 Process 'Concentrate\Station1.met'[1] 'If' CommandStarted
+12/05/2026 20:45:07.0 Process 'Concentrate\Station1.met'[1] 'If' CommandCompleted
+12/05/2026 20:45:07.1 Process 'Concentrate\Station1.met'[5] 'Else' CommandStarted
+12/05/2026 20:45:07.1 Process 'Concentrate\Station1.met'[5] 'Else' CommandCompleted
+12/05/2026 20:45:07.1 Process 'Concentrate\Station1.met'[6] 'Wait For Variable' CommandStarted
+12/05/2026 20:45:07.1 Process 'Concentrate\Station1.met'[6] 'Wait For Variable' CommandFailed
+12/05/2026 20:45:07.3 Method 'Station1' had an error in line 6, 'Wait For Variable' [Command 'Wait For Variable': Variable 'Lock.Left' does not exist]

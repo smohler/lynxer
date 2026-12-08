@@ -1,0 +1,20 @@
+fleet seed 8022603758152652925 (just mm4::shuffle, MM4_COUNT=10): every workspace's top-level methods
+exported and imported into every other with --yes (103 imported, 77 blocked; target/mm4/shuffle.txt).
+'Workflow 96SV 02' from MK8669398689879528635, installed as 'Workflow 96SV 02 (MK8669398689879528635).met'
+on seven workspaces, fails at line 43.
+Cause: Aspirate(96SV) takes its plate from table variable 'myPlate' (plateVariable), 'Agilent_DW96_01' on the
+source. The destinations already hold their own 'myPlate' ('Axygen_DW96_01', 'MK_PP384_02'); --yes keeps the
+destination's value (carryover.feature default), so the imported method names a plate its layout lacks.
+'plate_4' clashes the same way (SOURCE_4 vs MIX_2).
+Open: keeping the destination's value breaks the imported method; replacing it breaks the destination's own.
+
+1 methods stopped.
+The method process is not recoverable.
+===================================
+Method 'Workflow 96SV 02 (MK8669398689879528635)' had an error in line 43, 'Aspirate(96SV)'
+A 'Aspirate(96SV)' command has a logic or parameter error
+
+Command 'Aspirate(96SV)': Can not locate a top-most plate with either the name or bar code 'Axygen_DW96_01'
+
+Method stack trace:
+ Workflow 96SV 02 (MK8669398689879528635).met[43]

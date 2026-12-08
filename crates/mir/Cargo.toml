@@ -1,0 +1,12 @@
+[package]
+name = "mir"
+version = "0.1.0"
+edition = "2021"
+description = "Method intermediate representation: liquid-handling methods as vendor-neutral programs, checked for semantic errors"
+authors = ["Samuel Mohler <smohler@labautomators.com>"]
+publish = false
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"

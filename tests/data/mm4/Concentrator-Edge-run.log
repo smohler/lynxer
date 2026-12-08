@@ -1,0 +1,8 @@
+﻿Outside : passed after 25 s
+Arrivals : passed after 21 s
+Moving : passed after 20 s
+Inherit : passed after 17 s
+Magnet : passed after 14 s
+Stroke : failed after 6 s: Method 'Stroke' had an error in line 3, 'Aspirate(24SV)'Command 'Aspirate(24SV)': SV pipettor 'Aspirate(24SV)' can not aspirate 6250.0 uL to a final volume of 6250.0 ul as that exceeds the range of the pipettor: 4272.3 ul.
+Offset : did not start: UnknownMethod
+Station1 : passed after 41 s

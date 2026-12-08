@@ -1,0 +1,7 @@
+﻿   0.1s copied workspace; ConcurrentProcessesAllowed=True
+  15.3s MM4 open in simulation mode
+  16.3s StartMethod Concentrate\Station1.met -> OK
+  17.3s dialog: Wait For Variable   [Main] :: Waiting for variable [Lock.Left] Matches 'free'
+  17.4s method state 2 Concentrate\Station1.met | Station1.status=none Station2.status=none Station3.status=none Station4.status=none Station5.status=none Lock.Left=taken Lock.Right=free Lock.Mag96_1=
+ 316.7s last result: {"Error":8,"ApplicationState":7,"Item":"Concentrate\\Station1.met","MethodState":2,"LastMethodResult":0,"Result":"","Command":4}
+ 316.7s last error: 

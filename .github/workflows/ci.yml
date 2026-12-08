@@ -1,0 +1,96 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+env:
+  CARGO_TERM_COLOR: always
+  NO_COLOR: 1
+
+jobs:
+  # No runs before 1.0.0: this one short job reads the crate version and every
+  # other job waits on it. A run started by hand from the Actions tab skips the gate.
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.version.outputs.run }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: Cargo.toml
+          sparse-checkout-cone-mode: false
+      - id: version
+        shell: bash
+        run: |
+          version="$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -n 1)"
+          major="${version%%.*}"
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ] || [ "${major:-0}" -ge 1 ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "Skipped: version $version is before 1.0.0" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+  test:
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
+    name: ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: dtolnay/rust-toolchain@1.99.1
+        with:
+          components: rustfmt, clippy
+
+      - uses: Swatinem/rust-cache@v2
+
+      - name: Format
+        run: cargo fmt --check
+
+      - name: Lint
+        run: cargo clippy --all-targets --test sweep --test bdd
+
+      # Stages run quickest first so a failure stops the job early.
+      - name: Fast tests
+        run: cargo test
+
+      - name: Build CLI binary
+        run: cargo build
+
+      - name: CLI shell suites
+        shell: bash
+        env:
+          LYNXER_BIN: ${{ runner.os == 'Windows' && 'target/debug/lynxer.exe' || 'target/debug/lynxer' }}
+        run: |
+          export LYNXER_BIN="$GITHUB_WORKSPACE/$LYNXER_BIN"
+          failed=0
+          for suite in tests/scripts/test.cli.*.sh; do
+            bash "$suite" || failed=$((failed + 1))
+          done
+          [ "$failed" -eq 0 ]
+
+      - name: Sweeps
+        run: cargo test --test sweep
+
+      - name: Behavior scenarios
+        # --tags replaces the harness filter, so skip @pending/@manual here too
+        run: cargo test --test bdd -- --tags "(@local or @mock) and not @pending and not @manual"
+
+      # Installer (just test::msi, wix/ci.ps1): what a company's IT does with its own
+      # certificate. Sign lynxer.exe, build the .msi around it, sign the .msi,
+      # install silently. The certificate is made here and dies with the runner.
+      # mise.toml pins just, cargo-wix, cargo-about and WiX Toolset 3.
+      - name: Install just, cargo-wix, cargo-about and WiX Toolset 3
+        if: runner.os == 'Windows'
+        uses: jdx/mise-action@v2
+
+      - name: Signed .msi with a throwaway certificate, silent install, signature check
+        if: runner.os == 'Windows'
+        run: just test::msi

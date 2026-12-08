@@ -1,0 +1,4 @@
+# MK2502877348344245060 WorkspaceVariables.config before -> after the MM4 run (MM4 merges names differing only in case)
+before: plate_MK9255549139006697120=Agilent_PP384_01, Plate_MK9255549139006697120=Agilent_PP384_3_01
+after:  plate_MK9255549139006697120=Agilent_PP384_3_01 (Plate_... gone)
+11/18/2026 21:39:00.1 Method 'Stamp 384SV 01 (MK9255549139006697120)' had an error in line 6, 'Aspirate(384SV)' [Command 'Aspirate(384SV)': Can not locate a top-most plate with either the name or bar code 'Agilent_PP384_3_01']

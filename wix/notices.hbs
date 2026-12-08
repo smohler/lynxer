@@ -1,0 +1,17 @@
+Third-party software in lynxer
+
+lynxer.exe includes the crates listed below. Each group names a license,
+the crates used under it, and the license text.
+
+{{#each licenses}}
+================================================================================
+{{{name}}} ({{{id}}})
+
+Used by:
+{{#each used_by}}
+  {{{crate.name}}} {{{crate.version}}}{{#if crate.repository}}  {{{crate.repository}}}{{/if}}
+{{/each}}
+
+{{{text}}}
+
+{{/each}}

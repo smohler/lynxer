@@ -1,0 +1,88 @@
+name: Setup
+
+# Proves a fresh checkout reaches a working build with `mise run setup`.
+# Runs on a merge to main that changes the setup surface, once the version
+# reaches 1.0.0, or by hand from the Actions tab.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - mise.toml
+      - rust-toolchain.toml
+      - .just/setup.just
+      - justfile
+      - .gitattributes
+      - .github/workflows/setup.yml
+
+env:
+  CARGO_TERM_COLOR: always
+  NO_COLOR: 1
+
+# Runners ship with rust and Git's unix tools on PATH, so each job hides them:
+# empty CARGO_HOME/RUSTUP_HOME/MISE_DATA_DIR and a PATH of system dirs + mise.
+jobs:
+  # No runs before 1.0.0: this one short job reads the crate version and every
+  # other job waits on it. A run started by hand from the Actions tab skips the gate.
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.version.outputs.run }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: Cargo.toml
+          sparse-checkout-cone-mode: false
+      - id: version
+        shell: bash
+        run: |
+          version="$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -n 1)"
+          major="${version%%.*}"
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ] || [ "${major:-0}" -ge 1 ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "Skipped: version $version is before 1.0.0" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+  macos:
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: jdx/mise-action@v2
+        with:
+          install: false
+      - name: mise run setup (fresh)
+        shell: bash
+        run: |
+          mise_dir="$(dirname "$(command -v mise)")"
+          export CARGO_HOME="$RUNNER_TEMP/cargo" RUSTUP_HOME="$RUNNER_TEMP/rustup"
+          export MISE_DATA_DIR="$RUNNER_TEMP/mise"
+          export PATH="$mise_dir:/usr/bin:/bin:/usr/sbin:/sbin"
+          mise trust
+          mise run setup
+
+  windows:
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: jdx/mise-action@v2
+        with:
+          install: false
+      - name: mise run setup (fresh)
+        shell: pwsh
+        run: |
+          $mise = Split-Path (Get-Command mise).Source
+          $env:CARGO_HOME = "$env:RUNNER_TEMP\cargo"
+          $env:RUSTUP_HOME = "$env:RUNNER_TEMP\rustup"
+          $env:MISE_DATA_DIR = "$env:RUNNER_TEMP\mise"
+          $env:Path = @($mise, "$env:SystemRoot\System32", $env:SystemRoot,
+            "$env:SystemRoot\System32\WindowsPowerShell\v1.0",
+            "$env:ProgramFiles\Git\cmd") -join ';'
+          mise trust
+          mise run setup
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }

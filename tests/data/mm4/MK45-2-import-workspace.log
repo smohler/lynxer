@@ -1,0 +1,49 @@
+seed 45 (lynxer mock --seed 45 --instruments 2 --methods 1 --seed-name --with runnable,references)
+lynxer export --method "Workflow VVP96 01.met" --instrument MK45, then
+lynxer import --bundle Workflow_VVP96_01.zip --instrument MK45-2 --yes; MK45 and MK45-2 installed.
+MK45-2 fails to open, then the imported method fails at its first sub-method step.
+Cause: motion profiles name axis speeds (<X>/<Y>/<Z>/<ZExtend>/<ZRetract>); export carried the
+motion profiles the methods name but not the axis speeds those profiles name ('Gripper Safe'),
+so import added profiles pointing at a missing axis speed.
+Fix: export closes over motion profiles' axis speeds (src/export/mod.rs axis_speeds); tests/carryover.rs
+and the BDD oracles now fail on any motion profile naming a missing axis speed.
+
+There were 6 errors loading the 'MotionProfile' repository
+   MotionProfile 'Gentle': The axis speed specified for the Y motion, 'Gripper Safe', does not exist.
+   MotionProfile 'Gentle': The axis speed specified for the Z motion, 'Gripper Safe', does not exist.
+   MotionProfile 'Plate Move': The axis speed specified for the Y motion, 'Gripper Safe', does not exist.
+   MotionProfile 'Plate Move': The axis speed specified for the Z motion, 'Gripper Safe', does not exist.
+   MotionProfile 'Plate Move': The axis speed specified for the Z extend motion, 'Gripper Safe', does not exist.
+   MotionProfile 'Teach': The axis speed specified for the Y motion, 'Gripper Safe', does not exist.
+
+1 methods stopped.
+The method process is not recoverable.
+===================================
+Method 'Serial Dilution VVP96 02' had an error in line 1, 'Load Tips(VVP96)'
+A 'Load Tips(VVP96)' command encountered a missing resource/labware
+
+Command 'Load Tips(VVP96)': Missing resource type 'Axis Speed' named 'Gripper Safe'.
+
+Method stack trace:
+ Prep\Steps\Serial Dilution VVP96 02.met[1]
+  Workflow VVP96 01 (MK45).met[18]
+
+Second round (after the axis-speed fix): MK45-2 opens; the imported method fails in its sub-method.
+Cause: Mix(VVP96) reads table variable 'volume' through A01.volumeVariable. The generated catalog tags a
+parameter as naming a variable only when most fleet values match table variables, so the per-channel
+{ch}.volumeVariable (fleet values mostly method-set) is untagged; export never saw the read.
+Fix: export reads a String parameter ending in Variable or Var as naming a variable (src/export/uses.rs
+reference); the BDD oracle uses the same rule and tests/carryover.rs, now generated with references,
+checks every such variable reaches the destination.
+
+1 methods stopped.
+The method process is not recoverable.
+===================================
+Method 'Serial Dilution VVP96 02' had an error in line 9, 'Mix(VVP96)'
+A 'Mix(VVP96)' command has a logic or parameter error
+
+Command 'Mix(VVP96)': Variable 'volume' does not exist
+
+Method stack trace:
+ Prep\Steps\Serial Dilution VVP96 02.met[9]
+  Workflow VVP96 01 (MK45).met[18]

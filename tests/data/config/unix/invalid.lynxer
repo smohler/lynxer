@@ -1,0 +1,7 @@
+// incorrect toml syntax!
+[settings]
+
+ifoo:= boobas
+i
+[instruments[
+

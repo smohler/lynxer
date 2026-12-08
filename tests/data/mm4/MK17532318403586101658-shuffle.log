@@ -1,0 +1,45 @@
+fleet seed 17532318403586101658 (just mm4::shuffle, MM4_COUNT=10): every workspace's top-level methods
+exported and imported into every other with --yes (target/mm4/shuffle.txt), then the imported methods run
+in MM4 test mode; errors collected with just mm4::harvest. Most ran clean. Four failures, three causes.
+
+1. A table variable another imported tree assigns (import).
+On MK10473906078697413241, 'Transfer 24SV 02 (MK4307287202020323796)' runs
+'Prep\Steps\Workflow 24SV 04 (MK4307287202020323796).met', whose Mix(24SV) reads table variable
+'Workflow24SV04.plate2' (plateVariable). Import added it as 'Corning_DW96_03', correctly. But
+'Common\Workflow 24SV 04.met', imported earlier from MK17532318403586101658 (a different method under the
+same generated name), assigns 'Workflow24SV04.plate2' = 'SOURCE_7' with Set Variable, and MM4 keeps an
+assigned value in the workspace table: after that method ran, the table held 'SOURCE_7'.
+Fix: a table variable the bundle reads and the destination's methods assign is added as
+'<name>_<source>'; a variable the bundle only assigns and the destination's table holds is renamed in the
+imported methods (src/import/bundle/defs.rs variables). tests/carryover.rs imports two workspaces into one
+and fails when any method reads a table variable another method assigns.
+
+11/11/2026 09:02:36.3 Method 'Workflow 24SV 04 (MK4307287202020323796)' had an error in line 41, 'Mix(24SV)' [Command 'Mix(24SV)': Can not locate a top-most plate with either the name or bar code 'SOURCE_7']
+0 of 1 method(s) completed successfully.
+    Terminate reason:CommandError
+    Command 'Mix(24SV)', line 41, was interrupted due to Can not locate a top-most plate with either the name or bar code 'SOURCE_7'
+
+The next run on that workspace failed only because the one above stopped with tips attached (not a bug):
+    Command 'Load Tool(24SV)', line 1, was interrupted due to Load Tool command not allowed when there are tips attached.
+
+2. A stack placed on the worktable stamp (import).
+'Transfer 24SV 02 (MK4758093373372234192)' on MK10493439049734682490: with every real nest taken, the
+"any free nest" placement pass put stack BUFFER_7 on the destination's zero-footprint
+'WORKTABLESOURCETAG<time>' location, which MM4 does not offer as a nest. The import should have blocked.
+Fix: the stamp is neither placed on nor counted as a nest (src/import/bundle/place.rs is_nest).
+
+There were errors creating the Worktable Resource Map(s) for method 'Transfer 24SV 02 (MK4758093373372234192).met' due to missing Worktable Locations.
+ Some of these locations contained plates!
+    Worktable 'Left' is missing location 'WORKTABLESOURCETAG11/11/2026 2:57:59 AM', Plates : BUFFER_7
+
+3. Tip-load force variable in the wrong unit (mock).
+'Wash\Workflow 384SV 04.met' (from MK10473906078697413241, run on MK15291438327700916612): Load Tips(384SV)
+reads 'loadZForceFraction_5' = 0.3 through loadZForceFractionVariable. MM4 reads the variable as a percent
+(5-100) while the literal loadZForceFraction is a fraction; the fleet holds
+its tip-load force variable = 30. The import carried the value faithfully: the method fails at home.
+Fix: --with references stores the literal times 100 (src/mock/method/refs.rs held); the references oracle
+expects the same.
+
+0 of 1 method(s) completed successfully.
+    Terminate reason:CommandError
+    Command 'Load Tips(384SV)', line 6, was interrupted due to The load force percent value [loadZForceFraction_5] is out of range (5 - 100)

@@ -1,0 +1,7 @@
+﻿   0.1s copied workspace; ConcurrentProcessesAllowed=True
+  16.8s MM4 open in simulation mode
+  17.9s StartMethod Concentrate\Station1.met -> OK
+  19.0s dialog: Method Error :: Select [Quit All] to terminate the entire run. | There are no Continue options available. | Clipboard | Open | Continue | Quit All
+  19.0s method state 4 Concentrate\Station1.met | Station1.status=none Station2.status=none Station3.status=none Station4.status=none Station5.status=none Lock.Left=Concentrate\Station1.met[6]  Lock.Right=free Lock.Mag96_1=Concentrate\Station1.met[6] 
+  28.6s last result: {"Error":0,"ApplicationState":23,"Item":"Concentrate\\Station1.met","MethodState":4,"LastMethodResult":3,"Result":"Concentrate\\Station1.met[6] ","Command":4}
+  28.7s last error: Method 'Station1' had an error in line 6, 'Wait For Variable'Command 'Wait For Variable': Variable 'Lock.Left' does not exist
