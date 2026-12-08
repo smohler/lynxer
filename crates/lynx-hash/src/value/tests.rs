@@ -19,6 +19,7 @@ fn values_hash_whole_inside_text_and_along_paths() {
     let mut map = Mapper {
         names: &names,
         key: &mut key,
+        strip: false,
     };
     let tip = map.value("Bench Feed").unwrap();
     assert_eq!(tip, map.key.token("bench feed"));
@@ -57,6 +58,7 @@ fn names_in_running_text_hash_and_the_rest_stays() {
     let mut map = Mapper {
         names: &names,
         key: &mut key,
+        strip: false,
     };
     let said = map.value(":: Set STAGE.plate=1, then tips.").unwrap();
     let (plate, tips) = (map.key.token("STAGE.plate"), map.key.token("tips"));

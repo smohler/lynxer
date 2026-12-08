@@ -31,7 +31,7 @@ pub static DEVICES: &[DeviceDef] = &[
 #[rustfmt::skip]
 pub static COMMANDS: &[Command] = &[
     Command { name: "Abort Method", id: "0385b114-1f50-4027-aca9-e2bf57297a87", device: "Logic", uses: 54, channels: Channels::None, params: &[
-        Param { name: "Message", ty: "System.String, mscorlib", default: Some(""), reference: None },
+        Param { name: "Message", ty: "System.String, mscorlib", default: Some("Note"), reference: None },
         Param { name: "MessageVariable", ty: "System.String, mscorlib", default: Some(""), reference: None },
         Param { name: "VID", ty: "System.Guid, mscorlib", default: None, reference: Some("vid") },
     ] },
@@ -42,7 +42,7 @@ pub static COMMANDS: &[Command] = &[
         Param { name: "WorktableNameVar", ty: "System.String, mscorlib", default: Some(""), reference: None },
         Param { name: "LocationName", ty: "System.String, mscorlib", default: Some(""), reference: Some("location") },
         Param { name: "LocationNameVar", ty: "System.String, mscorlib", default: Some(""), reference: None },
-        Param { name: "LabwareType", ty: "System.String, mscorlib", default: Some("lulgim78uuu7384x130ul_ps_fb_sterile_gbo_781091"), reference: Some("labware-name") },
+        Param { name: "LabwareType", ty: "System.String, mscorlib", default: Some("lulgim78uuu7jqdqso1pguwk"), reference: Some("labware-name") },
         Param { name: "LabwareTypeVar", ty: "System.String, mscorlib", default: Some(""), reference: None },
         Param { name: "LabwareName", ty: "System.String, mscorlib", default: Some("PLATE"), reference: None },
         Param { name: "LabwareNameVar", ty: "System.String, mscorlib", default: Some(""), reference: Some("variable") },
@@ -230,7 +230,7 @@ pub static COMMANDS: &[Command] = &[
         Param { name: "VID", ty: "System.Guid, mscorlib", default: None, reference: Some("vid") },
     ] },
     Command { name: "Comment", id: "b373a8f8-2f99-4c10-aece-1b9a9273f5f1", device: "Logic", uses: 1246, channels: Channels::None, params: &[
-        Param { name: "Comment", ty: "System.String, mscorlib", default: Some("\r\n***\r\nall: 0, tip: 0, llt: 0\r\n***"), reference: None },
+        Param { name: "Comment", ty: "System.String, mscorlib", default: Some("Note"), reference: None },
         Param { name: "OutputLog", ty: "System.Boolean, mscorlib", default: Some("True"), reference: None },
         Param { name: "VID", ty: "System.Guid, mscorlib", default: None, reference: Some("vid") },
     ] },
@@ -458,7 +458,7 @@ pub static COMMANDS: &[Command] = &[
         Param { name: "VID", ty: "System.Guid, mscorlib", default: None, reference: Some("vid") },
     ] },
     Command { name: "End Section", id: "b373a8f8-2f99-4c10-aece-1b9a9273f5f3", device: "Logic", uses: 46, channels: Channels::None, params: &[
-        Param { name: "Data", ty: "System.String, mscorlib", default: Some("Plate 1 (Loc_07)"), reference: None },
+        Param { name: "Data", ty: "System.String, mscorlib", default: Some("Note"), reference: None },
         Param { name: "VID", ty: "System.Guid, mscorlib", default: None, reference: Some("vid") },
     ] },
     Command { name: "Exit method", id: "9ea543f7-b75d-4470-9c36-6fb2f319af72", device: "Logic", uses: 283, channels: Channels::None, params: &[
@@ -528,7 +528,7 @@ pub static COMMANDS: &[Command] = &[
         Param { name: "VID", ty: "System.Guid, mscorlib", default: None, reference: Some("vid") },
     ] },
     Command { name: "Go To Label", id: "e4119c3d-b767-4711-b7a6-068fa667c2fe", device: "Logic", uses: 20, channels: Channels::None, params: &[
-        Param { name: "TargetLabel", ty: "System.String, mscorlib", default: Some("pressure it"), reference: None },
+        Param { name: "TargetLabel", ty: "System.String, mscorlib", default: Some("kprwu269a4tt"), reference: None },
         Param { name: "TargetLabelVariable", ty: "System.String, mscorlib", default: Some(""), reference: None },
         Param { name: "VID", ty: "System.Guid, mscorlib", default: None, reference: Some("vid") },
     ] },
@@ -582,7 +582,7 @@ pub static COMMANDS: &[Command] = &[
         Param { name: "VID", ty: "System.Guid, mscorlib", default: None, reference: Some("vid") },
     ] },
     Command { name: "Label", id: "b373a8f8-2f99-4c10-aecc-1b9a9273f5f8", device: "Logic", uses: 11, channels: Channels::None, params: &[
-        Param { name: "Data", ty: "System.String, mscorlib", default: Some("pressure it"), reference: None },
+        Param { name: "Data", ty: "System.String, mscorlib", default: Some("kprwu269a4tt"), reference: None },
         Param { name: "VID", ty: "System.Guid, mscorlib", default: None, reference: Some("vid") },
     ] },
     Command { name: "Liquid Level Detect(VVP96)", id: "69cdc3bc-1c3d-44cc-40c4-d1c4968c339b", device: "Lynx", uses: 1, channels: Channels::Grid("D06", "E07"), params: &[
@@ -1116,7 +1116,7 @@ pub static COMMANDS: &[Command] = &[
         Param { name: "VID", ty: "System.Guid, mscorlib", default: None, reference: Some("vid") },
     ] },
     Command { name: "Section", id: "b373a8f8-2f99-4c10-aece-1b9a9273f5f2", device: "Logic", uses: 46, channels: Channels::None, params: &[
-        Param { name: "Data", ty: "System.String, mscorlib", default: Some("Plate 1 (Loc_07)"), reference: None },
+        Param { name: "Data", ty: "System.String, mscorlib", default: Some("Note"), reference: None },
         Param { name: "CollapsedState", ty: "System.Boolean, mscorlib", default: Some("False"), reference: None },
         Param { name: "VID", ty: "System.Guid, mscorlib", default: None, reference: Some("vid") },
     ] },
@@ -1193,7 +1193,7 @@ pub static COMMANDS: &[Command] = &[
         Param { name: "VID", ty: "System.Guid, mscorlib", default: None, reference: Some("vid") },
     ] },
     Command { name: "Show Message", id: "dd2b1af1-b1b1-4041-a176-6cb8831567b5", device: "Logic", uses: 172, channels: Channels::None, params: &[
-        Param { name: "Message", ty: "System.String, mscorlib", default: Some(""), reference: None },
+        Param { name: "Message", ty: "System.String, mscorlib", default: Some("Note"), reference: None },
         Param { name: "AutoCloseTime", ty: "System.Int32, mscorlib", default: Some("0"), reference: None },
         Param { name: "AutoClose", ty: "System.Boolean, mscorlib", default: Some("False"), reference: None },
         Param { name: "ResultsVariable", ty: "System.String, mscorlib", default: Some(""), reference: None },
@@ -1285,7 +1285,7 @@ pub static COMMANDS: &[Command] = &[
     ] },
     Command { name: "User Input", id: "f5d23139-89eb-489c-ad09-87bcefd9ed5d", device: "Logic", uses: 39, channels: Channels::None, params: &[
         Param { name: "VariableName", ty: "System.String, mscorlib", default: Some("uq8h5t7ao1ku"), reference: Some("variable") },
-        Param { name: "UserPrompt", ty: "System.String, mscorlib", default: Some("What is the measured trx3c40g3f46 from the b4h9utv9hm4l? +/- 0.1 uL"), reference: None },
+        Param { name: "UserPrompt", ty: "System.String, mscorlib", default: Some("Note"), reference: None },
         Param { name: "UserPromptVariable", ty: "System.String, mscorlib", default: Some(""), reference: None },
         Param { name: "VID", ty: "System.Guid, mscorlib", default: None, reference: Some("vid") },
     ] },
@@ -1306,7 +1306,7 @@ pub static COMMANDS: &[Command] = &[
     ] },
     Command { name: "Write To Output", id: "5a7d799a-7fb3-4599-93a3-01e222ce4ab4", device: "Logic", uses: 82, channels: Channels::None, params: &[
         Param { name: "OutputVariable", ty: "System.String, mscorlib", default: Some(""), reference: Some("variable") },
-        Param { name: "Output", ty: "System.String, mscorlib", default: Some(""), reference: None },
+        Param { name: "Output", ty: "System.String, mscorlib", default: Some("Note"), reference: None },
         Param { name: "ShowAsError", ty: "System.Boolean, mscorlib", default: Some("False"), reference: None },
         Param { name: "VID", ty: "System.Guid, mscorlib", default: None, reference: Some("vid") },
     ] },

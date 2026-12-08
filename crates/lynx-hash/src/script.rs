@@ -135,6 +135,7 @@ mod tests {
         let mut map = Mapper {
             names: &names,
             key: &mut key,
+            strip: false,
         };
         let code = "// \"STATUS.mode\"\napp.SetVariable(\"STATUS.mode\", 'x');\nvar p = @\"a\\PARTS\\\"\"\"; /* \"PARTS\" */ s = \"\\\"\"; int parts;";
         let out = rewrite(code, &mut map);

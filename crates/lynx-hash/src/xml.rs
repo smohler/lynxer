@@ -103,6 +103,7 @@ mod tests {
         let mut map = Mapper {
             names: &names,
             key: &mut key,
+            strip: false,
         };
         let out = rewrite(CONFIG, &mut map);
         assert_eq!(out, CONFIG.replace("KA &amp; JN", &token));

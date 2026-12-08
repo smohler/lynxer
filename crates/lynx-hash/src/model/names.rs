@@ -35,6 +35,10 @@ pub struct Names {
     /// Pattern texts that also find a vendor name or one no input defines:
     /// they stay as written in every piece and parted name.
     pub fixed: BTreeSet<String>,
+    /// The run-filled parts of built names that hold a word (three letters
+    /// in a row): hashed only with `--strip`, alike wherever they stand
+    /// whole (`plate_#n#` finds a labware named `plate_<supplier part no>`).
+    pub rests: BTreeSet<String>,
 }
 
 /// Part of a name a method works with, and where in a name it must stand

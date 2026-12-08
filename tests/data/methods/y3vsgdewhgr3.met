@@ -358,7 +358,7 @@
               <Items>
                 <Item>
                   <Simple value="Comment" />
-                  <Simple type="System.String, mscorlib" value="foobar" />
+                  <Simple type="System.String, mscorlib" value="Note" />
                 </Item>
                 <Item>
                   <Simple value="OutputLog" />
@@ -735,7 +735,7 @@
               <Items>
                 <Item>
                   <Simple value="Message" />
-                  <Simple type="System.String, mscorlib" value="foobar" />
+                  <Simple type="System.String, mscorlib" value="Note" />
                 </Item>
                 <Item>
                   <Simple value="AutoCloseTime" />
@@ -780,7 +780,7 @@
                 </Item>
                 <Item>
                   <Simple value="UserPrompt" />
-                  <Simple type="System.String, mscorlib" value="foobar" />
+                  <Simple type="System.String, mscorlib" value="Note" />
                 </Item>
                 <Item>
                   <Simple value="UserPromptVariable" />
@@ -941,7 +941,7 @@
                 </Item>
                 <Item>
                   <Simple value="Output" />
-                  <Simple type="System.String, mscorlib" value="fooabr" />
+                  <Simple type="System.String, mscorlib" value="Note" />
                 </Item>
                 <Item>
                   <Simple value="ShowAsError" />
@@ -1102,7 +1102,7 @@
                 </Item>
                 <Item>
                   <Simple value="Output" />
-                  <Simple type="System.String, mscorlib" value="fooabr" />
+                  <Simple type="System.String, mscorlib" value="Note" />
                 </Item>
                 <Item>
                   <Simple value="ShowAsError" />
@@ -1209,7 +1209,7 @@
                 </Item>
                 <Item>
                   <Simple value="Output" />
-                  <Simple type="System.String, mscorlib" value="fooabr" />
+                  <Simple type="System.String, mscorlib" value="Note" />
                 </Item>
                 <Item>
                   <Simple value="ShowAsError" />
@@ -1380,7 +1380,7 @@
               <Items>
                 <Item>
                   <Simple value="Message" />
-                  <Simple type="System.String, mscorlib" value="foobar" />
+                  <Simple type="System.String, mscorlib" value="Note" />
                 </Item>
                 <Item>
                   <Simple value="MessageVariable" />

@@ -28,11 +28,12 @@ fn mocked(seed: u64, with: &str) -> TempDir {
     out
 }
 
-/// `inputs` hashed together into a new folder.
+/// `inputs` hashed together (stripped too, as the fixtures are) into a new
+/// folder.
 fn hashed(inputs: &[PathBuf]) -> (TempDir, Key, Report) {
     let trees: Vec<Tree> = inputs.iter().map(|p| disk::read(p).unwrap()).collect();
     let mut key = Key::new("pepper");
-    let (out, report) = hash(&trees, &mut key);
+    let (out, report) = hash(&trees, &mut key, true);
     let dir = tempfile::tempdir().unwrap();
     for tree in &out {
         disk::write(tree, dir.path()).unwrap();

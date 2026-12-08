@@ -258,9 +258,12 @@ MM4 password files are left out. A name a method finds by part (`If name
 BeginsWith "Fine"`, a tipbox name it builds from a counter) is hashed piece
 by piece, so the method still finds it; one that would then stop matching a
 vendor name, and names your workspaces use but don't define, are kept and
-listed. The repository's own test workspaces are hashed this way. Keep `--map`
-private (it undoes the hashing) and `--salt` too (with it anyone can test a
-guessed name).
+listed. Add `--strip` to also leave out what your lab wrote besides names:
+each script becomes a stub that still runs and sets the variables it set,
+the text of comments, messages and prompts becomes `Note`, and data files
+in your folders are emptied. The repository's own test workspaces are
+hashed and stripped this way. Keep `--map` private (it undoes the hashing)
+and `--salt` too (with it anyone can test a guessed name).
 
 ## Code signing policy
 

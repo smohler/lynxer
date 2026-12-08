@@ -33,7 +33,8 @@ impl Mapper<'_> {
             let built = names.built.contains(&low);
             return Some(self.made(name, |map| map.cut(name, cuts, built)));
         }
-        if names.pieces.contains(&low) {
+        let rest = self.strip && names.rests.contains(&low);
+        if rest || names.pieces.contains(&low) {
             return Some(self.made(name, |map| map.fixed(name)));
         }
         let named = [&names.variables, &names.names, &names.files];
@@ -65,8 +66,10 @@ impl Mapper<'_> {
         out
     }
 
+    /// A stretch outside the pieces: the run's in a built name, kept unless
+    /// `--strip` and it holds a word.
     fn rest(&mut self, rest: &str, built: bool) -> String {
-        match built {
+        match built && !(self.strip && crate::cut::worded(rest)) {
             true => rest.to_string(),
             false => self.fixed(rest),
         }
