@@ -196,18 +196,28 @@ fn test_config_file_constant() {
     assert!(config_file.is_absolute() || config_file.to_string_lossy().contains("config"));
 }
 
+/// No test reads or writes the developer's real config: saving or loading
+/// without a path uses the default location, so tests name a temp file
+/// (`save_to_file`, `load_from_file`, or `LYNX_CONFIG_PATH` for the binary).
+/// A test that saved there emptied a developer's aliases (#1).
 #[test]
-fn test_config_load_and_save_default_location() {
-    // Test that we can call load() and save() without panicking
-    // Note: These may fail due to permissions or missing files, but shouldn't panic
-    let config = Config::new();
-
-    // Save should work (creates directories if needed)
-    let _save_result = config.save();
-    // Don't assert success as it depends on system permissions
-
-    // Load may fail if file doesn't exist, but shouldn't panic
-    let _load_result = Config::load();
+fn no_test_touches_the_real_config() {
+    let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("tests");
+    let needles = [format!(".{}()", "save"), format!("Config::{}()", "load")];
+    let mut found = Vec::new();
+    let mut dirs = vec![root];
+    while let Some(dir) = dirs.pop() {
+        for path in std::fs::read_dir(&dir).unwrap().flatten().map(|e| e.path()) {
+            if path.is_dir() && !path.ends_with("data") {
+                dirs.push(path);
+            } else if path.extension().is_some_and(|e| e == "rs") {
+                let text = std::fs::read_to_string(&path).unwrap_or_default();
+                let hit = needles.iter().any(|n| text.contains(n.as_str()));
+                found.extend(hit.then(|| path.display().to_string()));
+            }
+        }
+    }
+    assert!(found.is_empty(), "tests using the real config: {found:?}");
 }
 
 #[test]
