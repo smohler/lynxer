@@ -1,5 +1,5 @@
 //! The pipettor's range: MM4 refuses a step that would leave a channel
-//! holding more than its tool moves, however much the tip holds (#67).
+//! holding more than its tool moves, however much the tip holds (smohler/lynxer-archive#67).
 use super::tips::EPS;
 use super::Pass;
 use crate::model::deck::Head;

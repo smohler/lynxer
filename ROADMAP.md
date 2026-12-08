@@ -97,15 +97,15 @@ and answering no to an addition cancels the import with nothing written.
   generator to produce pairs that differ in exactly one way. Until they
   exist, check an import with `--dry-run`.
 - **Head translation.** Moving a looped 96SV quadrant stamp that picks its
-  tipbox inside the loop to VVP96 (issue #45) stops the import today, and
-  24SV is not translated. A volume split into passes (issue #22) has not yet
+  tipbox inside the loop to VVP96 (issue #13) stops the import today, and
+  24SV is not translated. A volume split into passes has not yet
   run in MethodManager.
 - **Translated methods proven in MethodManager.** `just mm4::shuffle::run`
   generates a fleet whose first three workspaces exchange methods across
   384SV, 96SV and VVP96, imports every method into every other workspace,
   and runs the imported methods in MethodManager 4's simulation mode with
   no clicks. On the three head workspaces 10 of 12 imports went in and all
-  10 passed; the other two are issue #45. Simulation moves no liquid. Still
+  10 passed; the other two are issue #13. Simulation moves no liquid. Still
   to see: how a method that pauses or asks for input is reported.
 - **Dual and single decks.** A
   method written on a dual deck goes to a single-deck workspace, or back:
@@ -116,18 +116,18 @@ and answering no to an addition cancels the import with nothing written.
   it needs.
 - **MethodManager version.** Record which MethodManager 4 release lynxer
   was last verified against, so an update is noticed and reviewed (issue
-  #47).
+  #14).
 - **Installers.** Today lynxer has to be built from source. The goal is a
   signed `.msi` that lab IT can approve and install on instrument PCs
   without Rust. `just test::msi` builds, test-signs and installs it on
   Windows; nothing is published anywhere before version 1.0.0. In order:
-  1. *Public repository* (issues #30 to #32, #90): hash every name a lab
-     chose in the fixtures with `lynx-hash` (#90), run every stage on the
+  1. *Public repository* (issues #2 to #4, #32): hash every name a lab
+     chose in the fixtures with `lynx-hash` (#32), run every stage on the
      hashed copies, regenerate the catalog from them, then open the
      repository.
-  2. *1.0.0* (issues #33 and #34): the first GitHub release, made by hand
+  2. *1.0.0* (issues #5 and #6): the first GitHub release, made by hand
      and unsigned or test-signed, then `winget install`.
-  3. *Signed releases* (issues #35 to #39): apply to SignPath Foundation,
+  3. *Signed releases* (issues #7 to #11): apply to SignPath Foundation,
      which accepts only projects that have already released, then build,
      sign and publish each release from a tag.
 

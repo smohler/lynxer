@@ -1,4 +1,4 @@
-//! Per-channel volumes by channel name (#80): a VVP96 step that lists a
+//! Per-channel volumes by channel name (smohler/lynxer-archive#80): a VVP96 step that lists a
 //! few channels lowers to a volume for each of the head's 96 channels in
 //! column-major order, a channel it does not list moving nothing.
 use super::kit::*;

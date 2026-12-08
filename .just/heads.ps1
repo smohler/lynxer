@@ -1,4 +1,4 @@
-# Head-exchange loop for MethodManager 4 (tests/features/import/heads.feature, PR #18):
+# Head-exchange loop for MethodManager 4 (tests/features/import/heads.feature, PR smohler/lynxer-archive#18):
 # random methods written for one 96-channel head, imported into a workspace
 # that only carries the other one. A method moves when every channel of every
 # step asks for the same; a VVP96 method whose channels differ is work a 96SV

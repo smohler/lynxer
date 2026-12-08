@@ -100,7 +100,7 @@ fn step_uses(step: &Step, assigned: &mut BTreeSet<String>, uses: &mut Uses) {
 
 /// The variables a command the catalog does not know reads and assigns,
 /// by [`unknown`]. Without them a bundle missed the lock a station waits on
-/// (`Wait For Variable`), and MM4 stopped it at its first step (#61).
+/// (`Wait For Variable`), and MM4 stopped it at its first step (smohler/lynxer-archive#61).
 fn unknown_uses(step: &Step, assigned: &mut BTreeSet<String>, uses: &mut Uses) {
     for (key, value) in parameters(step) {
         let embedded = tokens(&value).into_iter().filter(|t| !assigned.contains(t));
@@ -134,7 +134,7 @@ pub fn unknown(key: &str, value: &str) -> Option<&'static str> {
 }
 
 /// The head a command the catalog does not know names when it is a
-/// pipetting command on another tool (`Aspirate(24SV_Six)`, #66): its
+/// pipetting command on another tool (`Aspirate(24SV_Six)`, #21): its
 /// parenthetical, where the catalog knows the command on a Lynx head. A
 /// gripper or device named otherwise (`Grip(GripperLeft)`) is no head.
 fn pipetting(name: &str) -> Option<String> {
