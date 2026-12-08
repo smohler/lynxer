@@ -1,0 +1,10 @@
+12/03/2026 20:32:56.1 SubProcess 'QC\Workflow VVP96 03.met'[1] 'Get Lid(GripperRight)' CommandStarted
+12/03/2026 20:32:56.2 [Lynx.Get Lid(GripperRight).GripperRight] Gripper will use X/Y/Z offsets: -30.0 mm, 0.0 mm, 0.0 mm.
+12/03/2026 20:32:56.2 [Lynx.Get Lid(GripperRight).GripperRight] Gripper is empty..
+12/03/2026 20:32:56.2 [Lynx.Get Lid(GripperRight).GripperRight] Gripper source lid XY coordinates: 1571.7 mm, 2.1 mm.
+12/03/2026 20:32:56.2 [Lynx.Get Lid(GripperRight).GripperRight] Gripper source lid Z coordinates: 211.0 mm.
+12/03/2026 20:32:56.2 [Lynx.Get Lid(GripperRight).GripperRight] Time to complete: 0 s.
+12/03/2026 20:32:56.5 SubProcess 'QC\Workflow VVP96 03.met'[1] 'Get Lid(GripperRight)' CommandCompleted
+12/03/2026 20:33:16.0 SubProcess 'QC\Workflow VVP96 03.met'[27] 'Move Plate(GripperRight)' CommandStarted
+12/03/2026 20:33:16.1 SubProcess 'QC\Workflow VVP96 03.met'[27] 'Move Plate(GripperRight)' CommandFailed
+12/03/2026 20:33:16.7 Method 'Workflow VVP96 03' had an error in line 27, 'Move Plate(GripperRight)' [: The gripper has run-time contents.]

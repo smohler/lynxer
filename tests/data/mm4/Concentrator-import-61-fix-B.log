@@ -1,0 +1,25 @@
+﻿   0.1s copied workspace; ConcurrentProcessesAllowed=True
+  28.3s MM4 open in simulation mode
+  29.3s StartMethod Concentrate\Station1.met -> OK
+  30.4s method state 2 Concentrate\Station1.met | Station1.status=none Station2.status=none Station3.status=none Station4.status=none Station5.status=none Lock.Left=taken Lock.Right=free Lock.Mag96_1=free
+  31.5s dialog: Timer   [Main] :: Wait 2.000 sec
+  39.8s dialog: Timer   [Main] :: Wait 2.000 sec
+  41.8s dialog: Timer   [Main] :: Wait 2.000 sec
+  44.9s dialog: Timer   [Main] :: Wait 2.000 sec
+  44.9s method state 2 Concentrate\Station1.met | Station1.status=none Station2.status=none Station3.status=none Station4.status=none Station5.status=none Lock.Left=free Lock.Right=free Lock.Mag96_1=free
+  48.1s dialog: Timer   [Main] :: Wait 2.000 sec
+  50.2s method state 2 Concentrate\Station1.met | Station1.status=none Station2.status=none Station3.status=none Station4.status=none Station5.status=none Lock.Left=taken Lock.Right=free Lock.Mag96_1=free
+  56.3s dialog: Timer   [Main] :: Wait 2.000 sec
+  64.5s dialog: Timer   [Main] :: Wait 2.000 sec
+  67.6s dialog: Timer   [Main] :: Wait 2.000 sec
+  70.8s method state 2 Concentrate\Station1.met | Station1.status=none Station2.status=none Station3.status=none Station4.status=none Station5.status=none Lock.Left=free Lock.Right=free Lock.Mag96_1=free
+  71.8s method state 2 Concentrate\Station1.met | Station1.status=none Station2.status=none Station3.status=none Station4.status=none Station5.status=none Lock.Left=taken Lock.Right=free Lock.Mag96_1=free
+  72.8s dialog: Timer   [Main] :: Wait 2.000 sec
+  81.0s method state 2 Concentrate\Station1.met | Station1.status=none Station2.status=none Station3.status=none Station4.status=none Station5.status=none Lock.Left=taken Lock.Right=free Lock.Mag96_1=taken
+  83.1s method state 2 Concentrate\Station1.met | Station1.status=none Station2.status=none Station3.status=none Station4.status=none Station5.status=none Lock.Left=taken Lock.Right=free Lock.Mag96_1=free
+  85.1s dialog: Timer   [Main] :: Wait 2.000 sec
+  88.2s dialog: Timer   [Main] :: Wait 2.000 sec
+  91.3s method state 2 Concentrate\Station1.met | Station1.status=none Station2.status=none Station3.status=none Station4.status=none Station5.status=none Lock.Left=free Lock.Right=free Lock.Mag96_1=free
+  92.3s method state 1  | Station1.status=none Station2.status=none Station3.status=none Station4.status=none Station5.status=none Lock.Left=free Lock.Right=free Lock.Mag96_1=free
+  92.4s last result: {"Error":0,"ApplicationState":3,"Item":null,"MethodState":1,"LastMethodResult":1,"Result":"Concentrate\\Station1.met","Command":4}
+  92.4s last error: 

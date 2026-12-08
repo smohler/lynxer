@@ -1,0 +1,11 @@
+# Source, scripts and specs keep LF on Windows checkouts: bash chokes on \r,
+# and tests compare generated text (src/mock/catalog.rs) byte for byte.
+# Fixtures under tests/data are left alone: some are CRLF on purpose.
+*.rs       text eol=lf
+*.toml     text eol=lf
+*.feature  text eol=lf
+*.yml      text eol=lf
+*.sh       text eol=lf
+*.just     text eol=lf
+justfile   text eol=lf
+*.ps1      text eol=crlf

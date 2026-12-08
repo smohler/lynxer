@@ -1,0 +1,86 @@
+# run.ps1 reported 'failed: MM4 had 9 windows open' (four-tool rig) while MM4 logged:
+11/18/2026 21:36:19.2 Process 'Serial Dilution VVP96 02.met' MethodStarted
+11/18/2026 21:36:19.5 SubProcess 'Prep\Steps\Stamp VVP96 05.met' MethodStarted
+11/18/2026 21:36:35.4 SubProcess 'Prep\Steps\Stamp VVP96 05.met' MethodCompleted
+11/18/2026 21:36:45.8 SubProcess 'Wash\Stamp VVP96 04.met' MethodStarted
+11/18/2026 21:37:13.2 SubProcess 'Wash\Stamp VVP96 04.met' MethodCompleted
+11/18/2026 21:37:13.4 Process 'Serial Dilution VVP96 02.met' MethodCompleted
+11/18/2026 21:37:15.2 Process 'Stamp 384SV 01 (MK4943319459020637178).met' MethodStarted
+11/18/2026 21:37:15.8 SubProcess 'Load384.met' MethodStarted
+11/18/2026 21:37:16.1 SubProcess 'Load384.met' MethodCompleted
+11/18/2026 21:37:18.7 SubProcess 'Unload384.met' MethodStarted
+11/18/2026 21:37:18.9 SubProcess 'Unload384.met' MethodCompleted
+11/18/2026 21:37:19.3 SubProcess 'Common\Stamp 384SV 04 (MK4943319459020637178).met' MethodStarted
+11/18/2026 21:37:19.6 SubProcess 'Load384.met' MethodStarted
+11/18/2026 21:37:19.9 SubProcess 'Load384.met' MethodCompleted
+11/18/2026 21:37:22.0 SubProcess 'Unload384.met' MethodStarted
+11/18/2026 21:37:22.2 SubProcess 'Unload384.met' MethodCompleted
+11/18/2026 21:37:22.5 SubProcess 'Common\Stamp 384SV 04 (MK4943319459020637178).met' MethodCompleted
+11/18/2026 21:37:22.6 Process 'Stamp 384SV 01 (MK4943319459020637178).met' MethodCompleted
+11/18/2026 21:41:16.9 Process 'Stamp 384SV 02.met' MethodStarted
+11/18/2026 21:41:17.0 SubProcess 'Load384.met' MethodStarted
+11/18/2026 21:41:17.1 SubProcess 'Load384.met' MethodCompleted
+11/18/2026 21:41:19.1 SubProcess 'Unload384.met' MethodStarted
+11/18/2026 21:41:19.3 SubProcess 'Unload384.met' MethodCompleted
+11/18/2026 21:41:19.6 SubProcess 'Stamp 384SV 01 (MK4943319459020637178).met' MethodStarted
+11/18/2026 21:41:19.8 SubProcess 'Load384.met' MethodStarted
+11/18/2026 21:41:20.0 SubProcess 'Load384.met' MethodCompleted
+11/18/2026 21:41:22.5 SubProcess 'Unload384.met' MethodStarted
+11/18/2026 21:41:22.7 SubProcess 'Unload384.met' MethodCompleted
+11/18/2026 21:41:23.1 SubProcess 'Common\Stamp 384SV 04 (MK4943319459020637178).met' MethodStarted
+11/18/2026 21:41:23.4 SubProcess 'Load384.met' MethodStarted
+11/18/2026 21:41:23.8 SubProcess 'Load384.met' MethodCompleted
+11/18/2026 21:41:26.0 SubProcess 'Unload384.met' MethodStarted
+11/18/2026 21:41:26.2 SubProcess 'Unload384.met' MethodCompleted
+11/18/2026 21:41:26.4 SubProcess 'Common\Stamp 384SV 04 (MK4943319459020637178).met' MethodCompleted
+11/18/2026 21:41:26.5 SubProcess 'Stamp 384SV 01 (MK4943319459020637178).met' MethodCompleted
+11/18/2026 21:41:26.7 SubProcess 'Common\Stamp 384SV 04 (MK4943319459020637178).met' MethodStarted
+11/18/2026 21:41:26.9 SubProcess 'Load384.met' MethodStarted
+11/18/2026 21:41:27.2 SubProcess 'Load384.met' MethodCompleted
+11/18/2026 21:41:29.8 SubProcess 'Unload384.met' MethodStarted
+11/18/2026 21:41:30.0 SubProcess 'Unload384.met' MethodCompleted
+11/18/2026 21:41:30.2 SubProcess 'Common\Stamp 384SV 04 (MK4943319459020637178).met' MethodCompleted
+11/18/2026 21:41:30.5 SubProcess 'Transfers\Stamp 384SV 05.met' MethodStarted
+11/18/2026 21:41:30.8 SubProcess 'Transfers\Stamp 384SV 03.met' MethodStarted
+11/18/2026 21:41:31.1 SubProcess 'Load384.met' MethodStarted
+11/18/2026 21:41:31.3 SubProcess 'Load384.met' MethodCompleted
+11/18/2026 21:41:35.1 SubProcess 'Unload384.met' MethodStarted
+11/18/2026 21:41:35.3 SubProcess 'Unload384.met' MethodCompleted
+11/18/2026 21:41:35.5 SubProcess 'Transfers\Stamp 384SV 03.met' MethodCompleted
+11/18/2026 21:41:35.8 SubProcess 'Load384.met' MethodStarted
+11/18/2026 21:41:36.0 SubProcess 'Load384.met' MethodCompleted
+11/18/2026 21:41:42.3 SubProcess 'Unload384.met' MethodStarted
+11/18/2026 21:41:42.6 SubProcess 'Unload384.met' MethodCompleted
+11/18/2026 21:41:42.8 SubProcess 'Transfers\Stamp 384SV 05.met' MethodCompleted
+11/18/2026 21:41:42.9 Process 'Stamp 384SV 02.met' MethodCompleted
+11/18/2026 21:41:44.8 Process 'Stamp 96SV 01.met' MethodStarted
+11/18/2026 21:41:45.0 SubProcess 'Load96.met' MethodStarted
+11/18/2026 21:41:45.1 SubProcess 'Load96.met' MethodCompleted
+11/18/2026 21:41:53.6 SubProcess 'Unload96.met' MethodStarted
+11/18/2026 21:42:00.8 SubProcess 'Unload96.met' MethodCompleted
+11/18/2026 21:42:01.2 SubProcess 'QC\Stamp 96SV 03.met' MethodStarted
+# MK12283932792136108597: 14 methods reported 'passed 1s' after this; the log shows none started:
+11/18/2026 21:21:54.8 Process 'Stamp 24SV 01.met' MethodStarted
+11/18/2026 21:21:55.2 SubProcess 'Common\Transfer 24SV 04.met' MethodStarted
+11/18/2026 21:21:55.4 SubProcess 'Load24.met' MethodStarted
+11/18/2026 21:21:55.5 SubProcess 'Load24.met' MethodCompleted
+11/18/2026 21:22:00.1 SubProcess 'Unload24.met' MethodStarted
+11/18/2026 21:22:00.3 SubProcess 'Unload24.met' MethodCompleted
+11/18/2026 21:22:00.7 SubProcess 'Transfers\Serial Dilution 24SV 03.met' MethodStarted
+11/18/2026 21:22:01.0 SubProcess 'Load24.met' MethodStarted
+11/18/2026 21:22:01.2 SubProcess 'Load24.met' MethodCompleted
+11/18/2026 21:22:09.5 SubProcess 'Unload24.met' MethodStarted
+11/18/2026 21:22:09.9 SubProcess 'Unload24.met' MethodCompleted
+11/18/2026 21:22:10.1 SubProcess 'Transfers\Serial Dilution 24SV 03.met' MethodCompleted
+11/18/2026 21:22:10.2 SubProcess 'Common\Transfer 24SV 04.met' MethodCompleted
+11/18/2026 21:22:10.4 SubProcess 'Load24.met' MethodStarted
+11/18/2026 21:22:10.7 SubProcess 'Load24.met' MethodCompleted
+11/18/2026 21:22:15.1 SubProcess 'Unload24.met' MethodStarted
+11/18/2026 21:22:15.4 SubProcess 'Unload24.met' MethodCompleted
+11/18/2026 21:22:15.8 SubProcess 'Transfers\Serial Dilution 24SV 03.met' MethodStarted
+11/18/2026 21:22:16.1 SubProcess 'Load24.met' MethodStarted
+11/18/2026 21:22:16.4 SubProcess 'Load24.met' MethodCompleted
+11/18/2026 21:22:24.7 SubProcess 'Unload24.met' MethodStarted
+11/18/2026 21:22:25.1 SubProcess 'Unload24.met' MethodCompleted
+11/18/2026 21:22:25.3 SubProcess 'Transfers\Serial Dilution 24SV 03.met' MethodCompleted
+11/18/2026 21:22:25.4 Process 'Stamp 24SV 01.met' MethodCompleted

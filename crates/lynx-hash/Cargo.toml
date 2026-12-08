@@ -1,0 +1,27 @@
+[package]
+name = "lynx-hash"
+version = "0.1.0"
+edition = "2021"
+description = "Hash every name a lab chose in a Lynx workspace, so it can be shared"
+authors = ["Samuel Mohler <samuel.s.mohler@gmail.com>"]
+publish = false
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+lynxer = { path = "../.." }
+clap = { version = "4.5.36", features = ["derive", "env"] }
+quick-xml = "0.37.0"
+rand = "0.8.5"
+sha2 = "0.10"
+thiserror = "1.0.68"
+zip = { version = "2.2.0", default-features = false, features = ["deflate", "deflate64"] }
+
+[dev-dependencies]
+mir = { path = "../mir" }
+tempfile = "3.14.0"
+
+# Hashed mock fleets and every fixture, lowered and imported against the
+# originals: a sweep (`just test::sweep`), run only by name.
+[[test]]
+name = "hash"
+test = false

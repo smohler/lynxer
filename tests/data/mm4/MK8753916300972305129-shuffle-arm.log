@@ -1,0 +1,15 @@
+11/18/2026 22:45:49.3 SubProcess 'Prep\Steps\Stamp VVP96 05.met'[11] 'End If' CommandStarted
+11/18/2026 22:45:49.3 SubProcess 'Prep\Steps\Stamp VVP96 05.met'[11] 'End If' CommandCompleted
+11/18/2026 22:45:49.3 SubProcess 'Prep\Steps\Stamp VVP96 05.met'[12] 'If' CommandStarted
+11/18/2026 22:45:49.3 SubProcess 'Prep\Steps\Stamp VVP96 05.met'[12] 'If' CommandCompleted
+11/18/2026 22:45:49.4 SubProcess 'Prep\Steps\Stamp VVP96 05.met'[16] 'End If' CommandStarted
+11/18/2026 22:45:49.4 SubProcess 'Prep\Steps\Stamp VVP96 05.met'[16] 'End If' CommandCompleted
+11/18/2026 22:45:49.5 SubProcess 'Prep\Steps\Stamp VVP96 05.met'[17] 'If' CommandStarted
+11/18/2026 22:45:49.5 SubProcess 'Prep\Steps\Stamp VVP96 05.met'[17] 'If' CommandCompleted
+11/18/2026 22:45:49.5 SubProcess 'Prep\Steps\Stamp VVP96 05.met'[21] 'End If' CommandStarted
+11/18/2026 22:45:49.6 SubProcess 'Prep\Steps\Stamp VVP96 05.met'[21] 'End If' CommandCompleted
+11/18/2026 22:45:49.6 SubProcess 'Prep\Steps\Stamp VVP96 05.met'[22] 'Load Tips(VVP96)' CommandStarted
+11/18/2026 22:45:49.7 [Lynx.Load Tips(VVP96).VVP96] Plate 'DDX-96-1250NF_01', column/row offset (0, 0), X/Y offset (0.00 mm,0.00 mm), height: 0.00 mm.
+11/18/2026 22:45:49.7 [Lynx.Load Tips(VVP96).VVP96] No current tip.
+11/18/2026 22:45:49.8 SubProcess 'Prep\Steps\Stamp VVP96 05.met'[22] 'Load Tips(VVP96)' CommandFailed
+11/18/2026 22:45:50.2 Method 'Stamp VVP96 05' had an error in line 22, 'Load Tips(VVP96)' [Command 'Load Tips(VVP96)': Can not locate a top-most plate with either the name or bar code 'DDX-96-1250NF_01']

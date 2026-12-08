@@ -1,0 +1,760 @@
+Workspace 'Concentrator61B' modules...
+  MethodManagerV4   1.4.9217.29150
+  MMCoreDevice   1.4.9217.29174
+  MMLiquidHandler   1.4.9218.19853
+  Warp3   2.0.9217.29235
+  MMClassicPipettor   1.4.9218.19853
+  MMEthernetHeadGripper   1.4.9218.19902
+  MMSR710   1.4.9218.19902
+  MMIOLightTower   1.4.9218.19854
+  MMQInstrumentBShakeDevice   1.4.9218.19949
+  MMQInstrumentBShake   1.4.9218.19949
+The pipette tool '24SV' has mandrel type 'MLV' and can load the following tip types:
+   Tip type 'DDX-24-1000F', loading depth 9.4 mm, Id: 5d2ebba5-73e7-2587-701a-349378931a5b.
+   Tip type 'DDX-24-5000F', loading depth 8.6 mm, Id: f10a4ee9-9581-635e-7a74-24c8a6491fc8.
+   Tip type 'MK-24-5000NF', loading depth 9.9 mm, Id: c406e718-d243-be86-c81e-c82b23d94afe.
+   Tip type 'Mammoth_10mL_est', loading depth 9.9 mm, Id: f1a0ceeb-6710-4dd8-b99c-95a5ee87ff61.
+   Tip type 'WideBore_5mL_est', loading depth 9.9 mm, Id: 32b551e0-90ad-4a02-afef-3f776e61aad5.
+The pipette tool '24SV_Six' has mandrel type 'MLV' and can load the following tip types:
+   Tip type 'DDX-24-1000F', loading depth 9.4 mm, Id: 5d2ebba5-73e7-2587-701a-349378931a5b.
+   Tip type 'DDX-24-5000F', loading depth 8.6 mm, Id: f10a4ee9-9581-635e-7a74-24c8a6491fc8.
+   Tip type 'MK-24-5000NF', loading depth 9.9 mm, Id: c406e718-d243-be86-c81e-c82b23d94afe.
+   Tip type 'Mammoth_10mL_est', loading depth 9.9 mm, Id: f1a0ceeb-6710-4dd8-b99c-95a5ee87ff61.
+   Tip type 'WideBore_5mL_est', loading depth 9.9 mm, Id: 32b551e0-90ad-4a02-afef-3f776e61aad5.
+The pipette tool '24SV_Right' has mandrel type 'MLV' and can load the following tip types:
+   Tip type 'DDX-24-1000F', loading depth 9.4 mm, Id: 5d2ebba5-73e7-2587-701a-349378931a5b.
+   Tip type 'DDX-24-5000F', loading depth 8.6 mm, Id: f10a4ee9-9581-635e-7a74-24c8a6491fc8.
+   Tip type 'MK-24-5000NF', loading depth 9.9 mm, Id: c406e718-d243-be86-c81e-c82b23d94afe.
+   Tip type 'Mammoth_10mL_est', loading depth 9.9 mm, Id: f1a0ceeb-6710-4dd8-b99c-95a5ee87ff61.
+   Tip type 'WideBore_5mL_est', loading depth 9.9 mm, Id: 32b551e0-90ad-4a02-afef-3f776e61aad5.
+The pipette tool '24SV_Six_Right' has mandrel type 'MLV' and can load the following tip types:
+   Tip type 'DDX-24-1000F', loading depth 9.4 mm, Id: 5d2ebba5-73e7-2587-701a-349378931a5b.
+   Tip type 'DDX-24-5000F', loading depth 8.6 mm, Id: f10a4ee9-9581-635e-7a74-24c8a6491fc8.
+   Tip type 'MK-24-5000NF', loading depth 9.9 mm, Id: c406e718-d243-be86-c81e-c82b23d94afe.
+   Tip type 'Mammoth_10mL_est', loading depth 9.9 mm, Id: f1a0ceeb-6710-4dd8-b99c-95a5ee87ff61.
+   Tip type 'WideBore_5mL_est', loading depth 9.9 mm, Id: 32b551e0-90ad-4a02-afef-3f776e61aad5.
+12/05/2026 20:41:46.3 [Head Motor_Left] Convert core units to motion parameters: Posn 1 -> 0.000, Velocity 1 -> 0.000, Accel 1 -> 0.489, Decel 1 -> 0.489, Jerk 1 -> 0.073
+12/05/2026 20:41:46.3 [Head Motor_Left] Convert core units to motion parameters: Posn 1 -> 0.000, Velocity 1 -> 0.000, Accel 1 -> 0.489, Decel 1 -> 0.489, Jerk 1 -> 0.073
+12/05/2026 20:41:46.4 [Head Motor_Left] Convert core units to motion parameters: Posn 1 -> 0.000, Velocity 1 -> 0.000, Accel 1 -> 0.489, Decel 1 -> 0.489, Jerk 1 -> 0.073
+The flowrates allowed for SV pipettor '24SV':
+   Flowrate: 0.5 - 5344.1 ul/s
+   Acceleration: 34.8 - 35627.5 ul/s²
+   Deceleration: 34.8 - 35627.5 ul/s²
+12/05/2026 20:41:46.6 [Head Motor_Left] Convert core units to motion parameters: Posn 1 -> 0.000, Velocity 1 -> 0.000, Accel 1 -> 0.489, Decel 1 -> 0.489, Jerk 1 -> 0.073
+12/05/2026 20:41:46.7 [Head Motor_Left] Convert core units to motion parameters: Posn 1 -> 0.000, Velocity 1 -> 0.000, Accel 1 -> 0.489, Decel 1 -> 0.489, Jerk 1 -> 0.073
+12/05/2026 20:41:46.7 [Head Motor_Left] Convert core units to motion parameters: Posn 1 -> 0.000, Velocity 1 -> 0.000, Accel 1 -> 0.489, Decel 1 -> 0.489, Jerk 1 -> 0.073
+The flowrates allowed for SV pipettor '24SV_Six':
+   Flowrate: 0.5 - 5344.1 ul/s
+   Acceleration: 34.8 - 35627.5 ul/s²
+   Deceleration: 34.8 - 35627.5 ul/s²
+12/05/2026 20:41:46.9 [Head Motor_Right] Convert core units to motion parameters: Posn 1 -> 0.000, Velocity 1 -> 0.000, Accel 1 -> 0.489, Decel 1 -> 0.489, Jerk 1 -> 0.073
+12/05/2026 20:41:47.0 [Head Motor_Right] Convert core units to motion parameters: Posn 1 -> 0.000, Velocity 1 -> 0.000, Accel 1 -> 0.489, Decel 1 -> 0.489, Jerk 1 -> 0.073
+12/05/2026 20:41:47.0 [Head Motor_Right] Convert core units to motion parameters: Posn 1 -> 0.000, Velocity 1 -> 0.000, Accel 1 -> 0.489, Decel 1 -> 0.489, Jerk 1 -> 0.073
+The flowrates allowed for SV pipettor '24SV_Right':
+   Flowrate: 0.5 - 5344.1 ul/s
+   Acceleration: 34.8 - 35627.5 ul/s²
+   Deceleration: 34.8 - 35627.5 ul/s²
+12/05/2026 20:41:47.2 [Head Motor_Right] Convert core units to motion parameters: Posn 1 -> 0.000, Velocity 1 -> 0.000, Accel 1 -> 0.489, Decel 1 -> 0.489, Jerk 1 -> 0.073
+12/05/2026 20:41:47.2 [Head Motor_Right] Convert core units to motion parameters: Posn 1 -> 0.000, Velocity 1 -> 0.000, Accel 1 -> 0.489, Decel 1 -> 0.489, Jerk 1 -> 0.073
+12/05/2026 20:41:47.3 [Head Motor_Right] Convert core units to motion parameters: Posn 1 -> 0.000, Velocity 1 -> 0.000, Accel 1 -> 0.489, Decel 1 -> 0.489, Jerk 1 -> 0.073
+The flowrates allowed for SV pipettor '24SV_Six_Right':
+   Flowrate: 0.5 - 5344.1 ul/s
+   Acceleration: 34.8 - 35627.5 ul/s²
+   Deceleration: 34.8 - 35627.5 ul/s²
+The following pipette schemes defined in the Workspace can be used with the installed standard volume pipettors:
+   Pipette Scheme 'Standard Wash' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Slow Transfer' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Micro Transfer' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Standard Mix' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Fast Mix' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Standard Wash' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Slow Transfer' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Micro Transfer' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Standard Mix' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Fast Mix' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Standard Wash' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Slow Transfer' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Micro Transfer' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Standard Mix' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Fast Mix' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Standard Wash' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Slow Transfer' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Micro Transfer' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Standard Mix' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+   Pipette Scheme 'Fast Mix' is valid for 'MMBasicPipettor.MMClassicPipettor'.
+12/05/2026 20:41:48.4 The command server is monitoring the workspace 'Concentrator61B' and is available on 127.0.0.1/47000
+12/05/2026 20:41:48.8 Administrator access granted at startup, the current Windows User is [smohler]
+12/05/2026 20:41:52.1 Process 'Concentrate\Station1.met' MethodStarted
+12/05/2026 20:41:52.2 Process 'Concentrate\Station1.met'[0] 'Comment' CommandStarted
+12/05/2026 20:41:52.2 [Comment] Station1 on the Left lane: phase 1 bead capture of one rack of six 50 mL conicals, which arrives full. Volumes (beads 1000, Mammoth pass 4000, resuspension 1500 uL per tube) and waits are estimates; Route (24 or 96) picks the magnet plate.
+12/05/2026 20:41:52.2 Process 'Concentrate\Station1.met'[0] 'Comment' CommandCompleted
+12/05/2026 20:41:52.2 Process 'Concentrate\Station1.met'[1] 'If' CommandStarted
+12/05/2026 20:41:52.3 Process 'Concentrate\Station1.met'[1] 'If' CommandCompleted
+12/05/2026 20:41:52.3 Process 'Concentrate\Station1.met'[5] 'Else' CommandStarted
+12/05/2026 20:41:52.3 Process 'Concentrate\Station1.met'[5] 'Else' CommandCompleted
+12/05/2026 20:41:52.3 Process 'Concentrate\Station1.met'[6] 'Wait For Variable' CommandStarted
+12/05/2026 20:41:52.7 Process 'Concentrate\Station1.met'[6] 'Wait For Variable' CommandCompleted
+12/05/2026 20:41:52.8 Process 'Concentrate\Station1.met'[7] 'String Builder' CommandStarted
+12/05/2026 20:41:52.8 Process 'Concentrate\Station1.met'[7] 'String Builder' CommandCompleted
+12/05/2026 20:41:52.8 Process 'Concentrate\Station1.met'[8] 'End If' CommandStarted
+12/05/2026 20:41:52.9 Process 'Concentrate\Station1.met'[8] 'End If' CommandCompleted
+12/05/2026 20:41:52.9 Process 'Concentrate\Station1.met'[9] 'Load Tool(24SV_Six)' CommandStarted
+12/05/2026 20:41:52.9 SubProcess 'Load24Six.met' MethodStarted
+12/05/2026 20:41:52.9 SubProcess 'Load24Six.met'[0] 'If' CommandStarted
+12/05/2026 20:41:53.0 SubProcess 'Load24Six.met'[0] 'If' CommandCompleted
+12/05/2026 20:41:53.0 SubProcess 'Load24Six.met'[1] 'Move Axis' CommandStarted
+12/05/2026 20:41:53.0 [Lynx.Move Axis] Move axes: 'BarCodeZAxisLeft' to 1.00 mm
+12/05/2026 20:41:53.0 [Lynx.Move Axis] Time to complete: 0 s.
+12/05/2026 20:41:53.1 SubProcess 'Load24Six.met'[1] 'Move Axis' CommandCompleted
+12/05/2026 20:41:53.1 SubProcess 'Load24Six.met'[2] 'Set Output' CommandStarted
+12/05/2026 20:41:53.2 [Lynx.Set Output] Set output 'CoreLock' to 'Active'.
+12/05/2026 20:41:53.2 [Lynx.Set Output] Time to complete: 0 s.
+12/05/2026 20:41:53.2 SubProcess 'Load24Six.met'[2] 'Set Output' CommandCompleted
+12/05/2026 20:41:53.3 SubProcess 'Load24Six.met'[3] 'Set Output' CommandStarted
+12/05/2026 20:41:53.3 [Lynx.Set Output] Set output 'PlungerLock' to 'Active'.
+12/05/2026 20:41:53.3 [Lynx.Set Output] Time to complete: 0 s.
+12/05/2026 20:41:53.3 SubProcess 'Load24Six.met'[3] 'Set Output' CommandCompleted
+12/05/2026 20:41:53.4 SubProcess 'Load24Six.met'[4] 'Move To Plate(24SV_Six)' CommandStarted
+12/05/2026 20:41:53.4 [Lynx.Move To Plate(24SV_Six).24SV_Six] Plate 'Tool Holder_01', column/row offset (0 mm, 0 mm), X/Y offset (0 mm,0 mm), height: 10 mm).
+12/05/2026 20:41:53.4 [Lynx.Move To Plate(24SV_Six).24SV_Six] Tool length 0 mm.
+12/05/2026 20:41:53.4 [Lynx.Move To Plate(24SV_Six).24SV_Six] Plate is at location 'SV24_Six' (38.45 mm, 104.6 mm, -238.8 mm) with a stack index of 0.
+12/05/2026 20:41:53.5 [Lynx.Move To Plate(24SV_Six).24SV_Six] Plate XY access is (28.55 mm, 111.4 mm).
+12/05/2026 20:41:53.5 [Lynx.Move To Plate(24SV_Six).24SV_Six] Z coord is -232.8 mm.
+12/05/2026 20:41:53.6 [Lynx.Move To Plate(24SV_Six).24SV_Six] Time to complete: 0 s.
+12/05/2026 20:41:53.7 SubProcess 'Load24Six.met'[4] 'Move To Plate(24SV_Six)' CommandCompleted
+12/05/2026 20:41:53.8 SubProcess 'Load24Six.met'[5] 'Move Axis Relative' CommandStarted
+12/05/2026 20:41:53.8 [Lynx.Move Axis Relative] Move axes relative: 'ZL' by -18.00 mm
+12/05/2026 20:41:53.8 [Lynx.Move Axis Relative] Time to complete: 0 s.
+12/05/2026 20:41:53.9 SubProcess 'Load24Six.met'[5] 'Move Axis Relative' CommandCompleted
+12/05/2026 20:41:54.0 SubProcess 'Load24Six.met'[6] 'Set Output' CommandStarted
+12/05/2026 20:41:54.0 [Lynx.Set Output] Set output 'CoreLock' to 'Inactive'.
+12/05/2026 20:41:54.0 [Lynx.Set Output] Time to complete: 0 s.
+12/05/2026 20:41:54.1 SubProcess 'Load24Six.met'[6] 'Set Output' CommandCompleted
+12/05/2026 20:41:54.2 SubProcess 'Load24Six.met'[7] 'Wait' CommandStarted
+12/05/2026 20:41:56.5 SubProcess 'Load24Six.met'[7] 'Wait' CommandCompleted
+12/05/2026 20:41:56.5 SubProcess 'Load24Six.met'[8] 'Move Axis Relative' CommandStarted
+12/05/2026 20:41:56.6 [Lynx.Move Axis Relative] Move axes relative: 'ZL' by 10.00 mm
+12/05/2026 20:41:56.6 [Lynx.Move Axis Relative] Time to complete: 0 s.
+12/05/2026 20:41:56.7 SubProcess 'Load24Six.met'[8] 'Move Axis Relative' CommandCompleted
+12/05/2026 20:41:56.7 SubProcess 'Load24Six.met'[9] 'Move Axis' CommandStarted
+12/05/2026 20:41:56.8 [Lynx.Move Axis] Move axes: 'Head Motor_Left' to -61.00 mm
+12/05/2026 20:41:56.8 [Lynx.Move Axis] Time to complete: 0 s.
+12/05/2026 20:41:56.8 SubProcess 'Load24Six.met'[9] 'Move Axis' CommandCompleted
+12/05/2026 20:41:56.9 SubProcess 'Load24Six.met'[10] 'Set Output' CommandStarted
+12/05/2026 20:41:56.9 [Lynx.Set Output] Set output 'PlungerLock' to 'Inactive'.
+12/05/2026 20:41:56.9 [Lynx.Set Output] Time to complete: 0 s.
+12/05/2026 20:41:57.0 SubProcess 'Load24Six.met'[10] 'Set Output' CommandCompleted
+12/05/2026 20:41:57.1 SubProcess 'Load24Six.met'[11] 'Set Tool Type(24SV_Six)' CommandStarted
+12/05/2026 20:41:57.1 [Lynx.Set Tool Type(24SV_Six).24SV_Six] Time to complete: 0 s.
+12/05/2026 20:41:57.1 SubProcess 'Load24Six.met'[11] 'Set Tool Type(24SV_Six)' CommandCompleted
+12/05/2026 20:41:57.2 SubProcess 'Load24Six.met'[12] 'Initialize Tool(24SV_Six)' CommandStarted
+12/05/2026 20:41:57.4 [Lynx.Initialize Tool(24SV_Six).24SV_Six] Time to complete: 0 s.
+12/05/2026 20:41:57.5 SubProcess 'Load24Six.met'[12] 'Initialize Tool(24SV_Six)' CommandCompleted
+12/05/2026 20:41:57.5 SubProcess 'Load24Six.met'[13] 'Move Axis' CommandStarted
+12/05/2026 20:41:57.6 [Lynx.Move Axis] Move axes: 'ZL' to -10.00 mm
+12/05/2026 20:41:57.6 [Lynx.Move Axis] Time to complete: 0 s.
+12/05/2026 20:41:57.7 SubProcess 'Load24Six.met'[13] 'Move Axis' CommandCompleted
+12/05/2026 20:41:57.8 SubProcess 'Load24Six.met'[14] 'End If' CommandStarted
+12/05/2026 20:41:57.8 SubProcess 'Load24Six.met'[14] 'End If' CommandCompleted
+12/05/2026 20:41:57.8 SubProcess 'Load24Six.met' MethodCompleted
+12/05/2026 20:41:57.9 [Lynx.Load Tool(24SV_Six).24SV_Six] Time to complete: 5 s.
+12/05/2026 20:41:57.9 Process 'Concentrate\Station1.met'[9] 'Load Tool(24SV_Six)' CommandCompleted
+12/05/2026 20:41:58.0 Process 'Concentrate\Station1.met'[10] 'Load Tips(24SV_Six)' CommandStarted
+12/05/2026 20:41:58.1 [Lynx.Load Tips(24SV_Six).24SV_Six] Plate 'Wide_Left', column/row offset (0, 0), X/Y offset (0.00 mm,0.00 mm), height: 0.00 mm.
+12/05/2026 20:41:58.1 [Lynx.Load Tips(24SV_Six).24SV_Six] No current tip.
+12/05/2026 20:41:58.1 [Lynx.Load Tips(24SV_Six).24SV_Six] Tip loading depth for tip type 'WideBore_5mL_est' is 9.9 mm.
+12/05/2026 20:41:58.1 [Lynx.Load Tips(24SV_Six).24SV_Six] Plate is at location 'WideTips_Left' (8.22 mm, -114.21 mm, -238.67 mm) with a stack index of 1.
+12/05/2026 20:41:58.1 [Lynx.Load Tips(24SV_Six).24SV_Six] Tip loading height adjustment is 0.0 mm and Z axis force limit is 30% of full power.
+12/05/2026 20:41:58.1 [Lynx.Load Tips(24SV_Six).24SV_Six] Tip loading Z error limit will be 10.0 mm, XY error window will be 50.0 mm, and the XY axis holding force fraction will be 20%
+12/05/2026 20:41:58.1 [Lynx.Load Tips(24SV_Six).24SV_Six] Initial robot X/Y/ZStart/ZEnd coordinates: -6.18 mm, -102.91 mm, 3.50 mm, -259.67 mm, using motion profile 'Slow'.
+12/05/2026 20:41:58.1 [Lynx.Load Tips(24SV_Six).24SV_Six] Tip loading start position: -181.27, final position: -259.67
+12/05/2026 20:41:58.5 [Lynx.Load Tips(24SV_Six).24SV_Six] Current tip 'WideBore_5mL_est'.
+12/05/2026 20:41:58.5 [Lynx.Load Tips(24SV_Six).24SV_Six] Time to complete: 0 s.
+12/05/2026 20:41:58.5 Process 'Concentrate\Station1.met'[10] 'Load Tips(24SV_Six)' CommandCompleted
+12/05/2026 20:41:58.6 Process 'Concentrate\Station1.met'[11] 'Aspirate(24SV_Six)' CommandStarted
+12/05/2026 20:41:58.6 [Lynx.Aspirate(24SV_Six).24SV_Six] Plate 'BeadReservoir', column/row offset (0, 0), X/Y offset (0.00 mm,0.00 mm), height: 30.00 mm.
+12/05/2026 20:41:58.6 [Lynx.Aspirate(24SV_Six).24SV_Six] Current tip 'WideBore_5mL_est'.
+12/05/2026 20:41:58.7 [Lynx.Aspirate(24SV_Six).24SV_Six] Plate is at location 'Beads' (429.33 mm, -113.94 mm, -238.71 mm) with a stack index of 1.
+12/05/2026 20:41:58.7 [Lynx.Aspirate(24SV_Six).24SV_Six] Pipette Scheme 'Slow Transfer': Pre/Post delay 0.80/1.70 s, Estimated flow rate 14.40 ul/s.
+12/05/2026 20:41:58.7 [Lynx.Aspirate(24SV_Six).24SV_Six] Aspirate parameters (1): Ch:A01 1000.0uL/0.0uL
+12/05/2026 20:41:58.7 [Lynx.Aspirate(24SV_Six).24SV_Six] Post airgap parameters (0): 
+12/05/2026 20:41:58.7 [Lynx.Aspirate(24SV_Six).24SV_Six] Initial robot X/Y/ZStart/ZEnd coordinates: 414.93 mm, -102.64 mm, -165.61 mm, -165.61 mm, using motion profile 'Slow'.
+12/05/2026 20:41:59.0 [Lynx.Aspirate(24SV_Six).24SV_Six] Time to complete: 0 s.
+12/05/2026 20:41:59.0 Process 'Concentrate\Station1.met'[11] 'Aspirate(24SV_Six)' CommandCompleted
+12/05/2026 20:41:59.1 Process 'Concentrate\Station1.met'[12] 'Dispense(24SV_Six)' CommandStarted
+12/05/2026 20:41:59.2 [Lynx.Dispense(24SV_Six).24SV_Six] Plate 'Rack1', column/row offset (0, 0), X/Y offset (0.00 mm,0.00 mm), height: 5.00 mm.
+12/05/2026 20:41:59.2 [Lynx.Dispense(24SV_Six).24SV_Six] Current tip 'WideBore_5mL_est'.
+12/05/2026 20:41:59.2 [Lynx.Dispense(24SV_Six).24SV_Six] Plate is at location 'Station1' (8.59 mm, -9.86 mm, -238.53 mm) with a stack index of 1.
+12/05/2026 20:41:59.2 [Lynx.Dispense(24SV_Six).24SV_Six] Pipette Scheme 'Slow Transfer': Pre/Post delay 0.80/1.70 s, Estimated flow rate 14.40 ul/s.
+12/05/2026 20:41:59.2 [Lynx.Dispense(24SV_Six).24SV_Six] Dispense parameters (1): Ch:A01 1000.0uL/0.0uL
+12/05/2026 20:41:59.2 [Lynx.Dispense(24SV_Six).24SV_Six] Post airgap parameters (0): 
+12/05/2026 20:41:59.2 [Lynx.Dispense(24SV_Six).24SV_Six] Plunger volume: 1000.0 ul.
+12/05/2026 20:41:59.2 [Lynx.Dispense(24SV_Six).24SV_Six] Initial robot X/Y/ZStart/ZEnd coordinates: -14.81 mm, 10.44 mm, -186.53 mm, -186.53 mm, using motion profile 'Slow'.
+12/05/2026 20:41:59.5 [Lynx.Dispense(24SV_Six).24SV_Six] Time to complete: 0 s.
+12/05/2026 20:41:59.5 Process 'Concentrate\Station1.met'[12] 'Dispense(24SV_Six)' CommandCompleted
+12/05/2026 20:41:59.6 Process 'Concentrate\Station1.met'[13] 'Eject Tips(24SV_Six)' CommandStarted
+12/05/2026 20:41:59.6 [Lynx.Eject Tips(24SV_Six).24SV_Six] Plate 'Wide_Left', column/row offset (0, 0), X/Y offset (0.00 mm,0.00 mm), height: 15.00 mm.
+12/05/2026 20:41:59.6 [Lynx.Eject Tips(24SV_Six).24SV_Six] Current tip 'WideBore_5mL_est'.
+12/05/2026 20:41:59.6 [Lynx.Eject Tips(24SV_Six).24SV_Six] Plate is at location 'WideTips_Left' (8.22 mm, -114.21 mm, -238.67 mm) with a stack index of 1.
+12/05/2026 20:41:59.7 [Lynx.Eject Tips(24SV_Six).24SV_Six] Initial robot X/Y/ZStart/ZEnd coordinates: -6.18 mm, -102.91 mm, 3.50 mm, -234.77 mm, using motion profile 'Slow'.
+12/05/2026 20:41:59.8 [Lynx.Eject Tips(24SV_Six).24SV_Six] No current tip.
+12/05/2026 20:41:59.8 [Lynx.Eject Tips(24SV_Six).24SV_Six] Time to complete: 0 s.
+12/05/2026 20:41:59.9 Process 'Concentrate\Station1.met'[13] 'Eject Tips(24SV_Six)' CommandCompleted
+12/05/2026 20:42:00.0 Process 'Concentrate\Station1.met'[14] 'Expression' CommandStarted
+12/05/2026 20:42:00.0 Process 'Concentrate\Station1.met'[14] 'Expression' CommandCompleted
+12/05/2026 20:42:00.1 Process 'Concentrate\Station1.met'[15] 'If' CommandStarted
+12/05/2026 20:42:00.2 Process 'Concentrate\Station1.met'[15] 'If' CommandCompleted
+12/05/2026 20:42:00.2 Process 'Concentrate\Station1.met'[17] 'End If' CommandStarted
+12/05/2026 20:42:00.3 Process 'Concentrate\Station1.met'[17] 'End If' CommandCompleted
+12/05/2026 20:42:00.4 Process 'Concentrate\Station1.met'[18] 'Expression' CommandStarted
+12/05/2026 20:42:00.4 Process 'Concentrate\Station1.met'[18] 'Expression' CommandCompleted
+12/05/2026 20:42:00.5 Process 'Concentrate\Station1.met'[19] 'Expression' CommandStarted
+12/05/2026 20:42:00.5 Process 'Concentrate\Station1.met'[19] 'Expression' CommandCompleted
+12/05/2026 20:42:00.6 Process 'Concentrate\Station1.met'[20] 'Unload Tool(24SV_Six)' CommandStarted
+12/05/2026 20:42:00.7 SubProcess 'Unload24Six.met' MethodStarted
+12/05/2026 20:42:00.7 SubProcess 'Unload24Six.met'[0] 'If' CommandStarted
+12/05/2026 20:42:00.7 SubProcess 'Unload24Six.met'[0] 'If' CommandCompleted
+12/05/2026 20:42:00.8 SubProcess 'Unload24Six.met'[1] 'Move Axis' CommandStarted
+12/05/2026 20:42:00.8 [Lynx.Move Axis] Move axes: 'BarCodeZAxisLeft' to 1.00 mm
+12/05/2026 20:42:00.8 [Lynx.Move Axis] Time to complete: 0 s.
+12/05/2026 20:42:00.9 SubProcess 'Unload24Six.met'[1] 'Move Axis' CommandCompleted
+12/05/2026 20:42:01.0 SubProcess 'Unload24Six.met'[2] 'Move To Plate(24SV_Six)' CommandStarted
+12/05/2026 20:42:01.0 [Lynx.Move To Plate(24SV_Six).24SV_Six] Plate 'Tool Holder_01', column/row offset (0 mm, 0 mm), X/Y offset (0 mm,0 mm), height: 20 mm).
+12/05/2026 20:42:01.0 [Lynx.Move To Plate(24SV_Six).24SV_Six] Tool length 0 mm.
+12/05/2026 20:42:01.0 [Lynx.Move To Plate(24SV_Six).24SV_Six] Plate is at location 'SV24_Six' (38.45 mm, 104.6 mm, -238.8 mm) with a stack index of 0.
+12/05/2026 20:42:01.1 [Lynx.Move To Plate(24SV_Six).24SV_Six] Plate XY access is (28.55 mm, 111.4 mm).
+12/05/2026 20:42:01.1 [Lynx.Move To Plate(24SV_Six).24SV_Six] Z coord is -222.8 mm.
+12/05/2026 20:42:01.1 [Lynx.Move To Plate(24SV_Six).24SV_Six] Time to complete: 0 s.
+12/05/2026 20:42:01.2 SubProcess 'Unload24Six.met'[2] 'Move To Plate(24SV_Six)' CommandCompleted
+12/05/2026 20:42:01.3 SubProcess 'Unload24Six.met'[3] 'Move Axis' CommandStarted
+12/05/2026 20:42:01.3 [Lynx.Move Axis] Move axes: 'Head Motor_Left' to -60.00 mm
+12/05/2026 20:42:01.3 [Lynx.Move Axis] Time to complete: 0 s.
+12/05/2026 20:42:01.4 SubProcess 'Unload24Six.met'[3] 'Move Axis' CommandCompleted
+12/05/2026 20:42:01.5 SubProcess 'Unload24Six.met'[4] 'Set Output' CommandStarted
+12/05/2026 20:42:01.5 [Lynx.Set Output] Set output 'PlungerLock' to 'Active'.
+12/05/2026 20:42:01.5 [Lynx.Set Output] Time to complete: 0 s.
+12/05/2026 20:42:01.6 SubProcess 'Unload24Six.met'[4] 'Set Output' CommandCompleted
+12/05/2026 20:42:01.6 SubProcess 'Unload24Six.met'[5] 'Wait' CommandStarted
+12/05/2026 20:42:03.8 SubProcess 'Unload24Six.met'[5] 'Wait' CommandCompleted
+12/05/2026 20:42:03.9 SubProcess 'Unload24Six.met'[6] 'Move Axis Relative' CommandStarted
+12/05/2026 20:42:03.9 [Lynx.Move Axis Relative] Move axes relative: 'ZL' by -13.00 mm
+12/05/2026 20:42:03.9 [Lynx.Move Axis Relative] Time to complete: 0 s.
+12/05/2026 20:42:04.0 SubProcess 'Unload24Six.met'[6] 'Move Axis Relative' CommandCompleted
+12/05/2026 20:42:04.1 SubProcess 'Unload24Six.met'[7] 'Set Output' CommandStarted
+12/05/2026 20:42:04.1 [Lynx.Set Output] Set output 'CoreLock' to 'Active'.
+12/05/2026 20:42:04.1 [Lynx.Set Output] Time to complete: 0 s.
+12/05/2026 20:42:04.2 SubProcess 'Unload24Six.met'[7] 'Set Output' CommandCompleted
+12/05/2026 20:42:04.3 SubProcess 'Unload24Six.met'[8] 'Wait' CommandStarted
+12/05/2026 20:42:06.5 SubProcess 'Unload24Six.met'[8] 'Wait' CommandCompleted
+12/05/2026 20:42:06.6 SubProcess 'Unload24Six.met'[9] 'Move Axis' CommandStarted
+12/05/2026 20:42:06.6 [Lynx.Move Axis] Move axes: 'ZL' to -10.00 mm
+12/05/2026 20:42:06.6 [Lynx.Move Axis] Time to complete: 0 s.
+12/05/2026 20:42:06.6 SubProcess 'Unload24Six.met'[9] 'Move Axis' CommandCompleted
+12/05/2026 20:42:06.7 SubProcess 'Unload24Six.met'[10] 'Set Tool Type(24SV_Six)' CommandStarted
+12/05/2026 20:42:06.7 [Lynx.Set Tool Type(24SV_Six).24SV_Six] Time to complete: 0 s.
+12/05/2026 20:42:06.8 SubProcess 'Unload24Six.met'[10] 'Set Tool Type(24SV_Six)' CommandCompleted
+12/05/2026 20:42:06.8 SubProcess 'Unload24Six.met'[11] 'End If' CommandStarted
+12/05/2026 20:42:06.9 SubProcess 'Unload24Six.met'[11] 'End If' CommandCompleted
+12/05/2026 20:42:06.9 SubProcess 'Unload24Six.met' MethodCompleted
+12/05/2026 20:42:07.0 [Lynx.Unload Tool(24SV_Six).24SV_Six] Time to complete: 6 s.
+12/05/2026 20:42:07.1 Process 'Concentrate\Station1.met'[20] 'Unload Tool(24SV_Six)' CommandCompleted
+12/05/2026 20:42:07.2 Process 'Concentrate\Station1.met'[21] 'If' CommandStarted
+12/05/2026 20:42:07.2 Process 'Concentrate\Station1.met'[21] 'If' CommandCompleted
+12/05/2026 20:42:07.3 Process 'Concentrate\Station1.met'[25] 'End If' CommandStarted
+12/05/2026 20:42:07.3 Process 'Concentrate\Station1.met'[25] 'End If' CommandCompleted
+12/05/2026 20:42:07.4 Process 'Concentrate\Station1.met'[26] 'String Builder' CommandStarted
+12/05/2026 20:42:07.5 Process 'Concentrate\Station1.met'[26] 'String Builder' CommandCompleted
+12/05/2026 20:42:07.5 Process 'Concentrate\Station1.met'[27] 'Wait' CommandStarted
+12/05/2026 20:42:09.7 Process 'Concentrate\Station1.met'[27] 'Wait' CommandCompleted
+12/05/2026 20:42:09.8 Process 'Concentrate\Station1.met'[28] 'Set Output' CommandStarted
+12/05/2026 20:42:09.8 [Lynx.Set Output] Set output 'Magnet_Station1' to 'Active'.
+12/05/2026 20:42:09.8 [Lynx.Set Output] Time to complete: 0 s.
+12/05/2026 20:42:09.9 Process 'Concentrate\Station1.met'[28] 'Set Output' CommandCompleted
+12/05/2026 20:42:10.0 Process 'Concentrate\Station1.met'[29] 'Wait' CommandStarted
+12/05/2026 20:42:12.1 Process 'Concentrate\Station1.met'[29] 'Wait' CommandCompleted
+12/05/2026 20:42:12.2 Process 'Concentrate\Station1.met'[30] 'If' CommandStarted
+12/05/2026 20:42:12.2 Process 'Concentrate\Station1.met'[30] 'If' CommandCompleted
+12/05/2026 20:42:12.3 Process 'Concentrate\Station1.met'[34] 'Else' CommandStarted
+12/05/2026 20:42:12.4 Process 'Concentrate\Station1.met'[34] 'Else' CommandCompleted
+12/05/2026 20:42:12.4 Process 'Concentrate\Station1.met'[35] 'Wait For Variable' CommandStarted
+12/05/2026 20:42:12.8 Process 'Concentrate\Station1.met'[35] 'Wait For Variable' CommandCompleted
+12/05/2026 20:42:12.9 Process 'Concentrate\Station1.met'[36] 'String Builder' CommandStarted
+12/05/2026 20:42:12.9 Process 'Concentrate\Station1.met'[36] 'String Builder' CommandCompleted
+12/05/2026 20:42:13.0 Process 'Concentrate\Station1.met'[37] 'End If' CommandStarted
+12/05/2026 20:42:13.1 Process 'Concentrate\Station1.met'[37] 'End If' CommandCompleted
+12/05/2026 20:42:13.1 Process 'Concentrate\Station1.met'[38] 'Move Plate(GripperLeft)' CommandStarted
+12/05/2026 20:42:13.2 [Lynx.Move Plate(GripperLeft).GripperLeft] Gripper will use X/Y/Z offsets: 0.0 mm, 0.0 mm, 0.0 mm.
+12/05/2026 20:42:13.2 [Lynx.Move Plate(GripperLeft).GripperLeft] Gripper is empty..
+12/05/2026 20:42:13.3 [Lynx.Move Plate(GripperLeft).GripperLeft] Gripper source plate XY coordinates: 1523.1 mm, 2.2 mm.
+12/05/2026 20:42:13.3 [Lynx.Move Plate(GripperLeft).GripperLeft] Gripper source plate Z coordinates: 224.8 mm.
+12/05/2026 20:42:13.3 [Lynx.Move Plate(GripperLeft).GripperLeft] Gripper destination plate XY coordinates: 261.3 mm, -207.2 mm.
+12/05/2026 20:42:13.3 [Lynx.Move Plate(GripperLeft).GripperLeft] Gripper destination plate Z coordinates: 224.4 mm.
+12/05/2026 20:42:13.5 [Lynx.Move Plate(GripperLeft).GripperLeft] Time to complete: 0 s.
+12/05/2026 20:42:13.5 Process 'Concentrate\Station1.met'[38] 'Move Plate(GripperLeft)' CommandCompleted
+12/05/2026 20:42:13.6 Process 'Concentrate\Station1.met'[39] 'Remove Plate' CommandStarted
+12/05/2026 20:42:13.7 Process 'Concentrate\Station1.met'[39] 'Remove Plate' CommandCompleted
+12/05/2026 20:42:13.7 Process 'Concentrate\Station1.met'[40] 'Run Sub' CommandStarted
+12/05/2026 20:42:13.9 SubProcess 'Stacker\Pop Mammoth_Left.met' MethodStarted
+12/05/2026 20:42:13.9 SubProcess 'Stacker\Pop Mammoth_Left.met'[0] 'Comment' CommandStarted
+12/05/2026 20:42:13.9 [Comment] POP Mammoth_Left: the elevator under Stack_Mammoth_Left raises the next MammothTips24_est (height 60.40 mm, est); the Left gripper moves it to MammothTips_Left as Mammoth_Left. Stops the run if the stacker is empty or does not answer.
+12/05/2026 20:42:14.0 SubProcess 'Stacker\Pop Mammoth_Left.met'[0] 'Comment' CommandCompleted
+12/05/2026 20:42:14.0 SubProcess 'Stacker\Pop Mammoth_Left.met'[1] 'String Builder' CommandStarted
+12/05/2026 20:42:14.2 SubProcess 'Stacker\Pop Mammoth_Left.met'[1] 'String Builder' CommandCompleted
+12/05/2026 20:42:14.2 SubProcess 'Stacker\Pop Mammoth_Left.met'[2] 'Run Script' CommandStarted
+12/05/2026 20:42:14.7 SubProcess 'Stacker\Pop Mammoth_Left.met'[2] 'Run Script' CommandCompleted
+12/05/2026 20:42:14.7 SubProcess 'Stacker\Pop Mammoth_Left.met'[3] 'String Builder' CommandStarted
+12/05/2026 20:42:14.8 SubProcess 'Stacker\Pop Mammoth_Left.met'[3] 'String Builder' CommandCompleted
+12/05/2026 20:42:14.9 SubProcess 'Stacker\Pop Mammoth_Left.met'[4] 'Run Script' CommandStarted
+12/05/2026 20:42:15.2 SubProcess 'Stacker\Pop Mammoth_Left.met'[4] 'Run Script' CommandCompleted
+12/05/2026 20:42:15.2 SubProcess 'Stacker\Pop Mammoth_Left.met'[5] 'String Builder' CommandStarted
+12/05/2026 20:42:15.3 SubProcess 'Stacker\Pop Mammoth_Left.met'[5] 'String Builder' CommandCompleted
+12/05/2026 20:42:15.3 SubProcess 'Stacker\Pop Mammoth_Left.met'[6] 'Run Script' CommandStarted
+12/05/2026 20:42:15.6 SubProcess 'Stacker\Pop Mammoth_Left.met'[6] 'Run Script' CommandCompleted
+12/05/2026 20:42:15.7 SubProcess 'Stacker\Pop Mammoth_Left.met'[7] 'If' CommandStarted
+12/05/2026 20:42:15.7 SubProcess 'Stacker\Pop Mammoth_Left.met'[7] 'If' CommandCompleted
+12/05/2026 20:42:15.8 SubProcess 'Stacker\Pop Mammoth_Left.met'[9] 'End If' CommandStarted
+12/05/2026 20:42:15.8 SubProcess 'Stacker\Pop Mammoth_Left.met'[9] 'End If' CommandCompleted
+12/05/2026 20:42:15.8 SubProcess 'Stacker\Pop Mammoth_Left.met'[10] 'Add New Plate' CommandStarted
+12/05/2026 20:42:15.9 SubProcess 'Stacker\Pop Mammoth_Left.met'[10] 'Add New Plate' CommandCompleted
+12/05/2026 20:42:16.0 SubProcess 'Stacker\Pop Mammoth_Left.met'[11] 'Move Plate(GripperLeft)' CommandStarted
+12/05/2026 20:42:16.0 [Lynx.Move Plate(GripperLeft).GripperLeft] Gripper will use X/Y/Z offsets: 0.0 mm, 0.0 mm, 0.0 mm.
+12/05/2026 20:42:16.0 [Lynx.Move Plate(GripperLeft).GripperLeft] Gripper is empty..
+12/05/2026 20:42:16.1 [Lynx.Move Plate(GripperLeft).GripperLeft] Gripper source plate XY coordinates: 1102.3 mm, -102.6 mm.
+12/05/2026 20:42:16.1 [Lynx.Move Plate(GripperLeft).GripperLeft] Gripper source plate Z coordinates: 224.9 mm.
+12/05/2026 20:42:16.1 [Lynx.Move Plate(GripperLeft).GripperLeft] Gripper destination plate XY coordinates: 1523.1 mm, 2.2 mm.
+12/05/2026 20:42:16.1 [Lynx.Move Plate(GripperLeft).GripperLeft] Gripper destination plate Z coordinates: 224.8 mm.
+12/05/2026 20:42:16.3 [Lynx.Move Plate(GripperLeft).GripperLeft] Time to complete: 0 s.
+12/05/2026 20:42:16.3 SubProcess 'Stacker\Pop Mammoth_Left.met'[11] 'Move Plate(GripperLeft)' CommandCompleted
+12/05/2026 20:42:16.4 SubProcess 'Stacker\Pop Mammoth_Left.met' MethodCompleted
+12/05/2026 20:42:16.5 Process 'Concentrate\Station1.met'[40] 'Run Sub' CommandCompleted
+12/05/2026 20:42:16.6 Process 'Concentrate\Station1.met'[41] 'Load Tool(24SV)' CommandStarted
+12/05/2026 20:42:16.7 SubProcess 'Load24.met' MethodStarted
+12/05/2026 20:42:16.8 SubProcess 'Load24.met'[0] 'If' CommandStarted
+12/05/2026 20:42:16.8 SubProcess 'Load24.met'[0] 'If' CommandCompleted
+12/05/2026 20:42:16.9 SubProcess 'Load24.met'[1] 'Move Axis' CommandStarted
+12/05/2026 20:42:17.0 [Lynx.Move Axis] Move axes: 'BarCodeZAxisLeft' to 1.00 mm
+12/05/2026 20:42:17.0 [Lynx.Move Axis] Time to complete: 0 s.
+12/05/2026 20:42:17.0 SubProcess 'Load24.met'[1] 'Move Axis' CommandCompleted
+12/05/2026 20:42:17.1 SubProcess 'Load24.met'[2] 'Set Output' CommandStarted
+12/05/2026 20:42:17.2 [Lynx.Set Output] Set output 'CoreLock' to 'Active'.
+12/05/2026 20:42:17.2 [Lynx.Set Output] Time to complete: 0 s.
+12/05/2026 20:42:17.3 SubProcess 'Load24.met'[2] 'Set Output' CommandCompleted
+12/05/2026 20:42:17.3 SubProcess 'Load24.met'[3] 'Set Output' CommandStarted
+12/05/2026 20:42:17.4 [Lynx.Set Output] Set output 'PlungerLock' to 'Active'.
+12/05/2026 20:42:17.4 [Lynx.Set Output] Time to complete: 0 s.
+12/05/2026 20:42:17.5 SubProcess 'Load24.met'[3] 'Set Output' CommandCompleted
+12/05/2026 20:42:17.5 SubProcess 'Load24.met'[4] 'Move To Plate(24SV)' CommandStarted
+12/05/2026 20:42:17.6 [Lynx.Move To Plate(24SV).24SV] Plate 'Tool Holder_01', column/row offset (0 mm, 0 mm), X/Y offset (0 mm,0 mm), height: 10 mm).
+12/05/2026 20:42:17.6 [Lynx.Move To Plate(24SV).24SV] Tool length 0 mm.
+12/05/2026 20:42:17.6 [Lynx.Move To Plate(24SV).24SV] Plate is at location 'SV24' (8.45 mm, 104.6 mm, -238.8 mm) with a stack index of 0.
+12/05/2026 20:42:17.6 [Lynx.Move To Plate(24SV).24SV] Plate XY access is (-5.95 mm, 115.9 mm).
+12/05/2026 20:42:17.6 [Lynx.Move To Plate(24SV).24SV] Z coord is -219.8 mm.
+12/05/2026 20:42:17.6 [Lynx.Move To Plate(24SV).24SV] Time to complete: 0 s.
+12/05/2026 20:42:17.8 SubProcess 'Load24.met'[4] 'Move To Plate(24SV)' CommandCompleted
+12/05/2026 20:42:17.9 SubProcess 'Load24.met'[5] 'Move Axis Relative' CommandStarted
+12/05/2026 20:42:18.0 [Lynx.Move Axis Relative] Move axes relative: 'ZL' by -18.00 mm
+12/05/2026 20:42:18.0 [Lynx.Move Axis Relative] Time to complete: 0 s.
+12/05/2026 20:42:18.0 SubProcess 'Load24.met'[5] 'Move Axis Relative' CommandCompleted
+12/05/2026 20:42:18.1 SubProcess 'Load24.met'[6] 'Set Output' CommandStarted
+12/05/2026 20:42:18.1 [Lynx.Set Output] Set output 'CoreLock' to 'Inactive'.
+12/05/2026 20:42:18.1 [Lynx.Set Output] Time to complete: 0 s.
+12/05/2026 20:42:18.2 SubProcess 'Load24.met'[6] 'Set Output' CommandCompleted
+12/05/2026 20:42:18.3 SubProcess 'Load24.met'[7] 'Wait' CommandStarted
+12/05/2026 20:42:20.4 SubProcess 'Load24.met'[7] 'Wait' CommandCompleted
+12/05/2026 20:42:20.5 SubProcess 'Load24.met'[8] 'Move Axis Relative' CommandStarted
+12/05/2026 20:42:20.5 [Lynx.Move Axis Relative] Move axes relative: 'ZL' by 10.00 mm
+12/05/2026 20:42:20.5 [Lynx.Move Axis Relative] Time to complete: 0 s.
+12/05/2026 20:42:20.6 SubProcess 'Load24.met'[8] 'Move Axis Relative' CommandCompleted
+12/05/2026 20:42:20.7 SubProcess 'Load24.met'[9] 'Move Axis' CommandStarted
+12/05/2026 20:42:20.7 [Lynx.Move Axis] Move axes: 'Head Motor_Left' to -61.00 mm
+12/05/2026 20:42:20.7 [Lynx.Move Axis] Time to complete: 0 s.
+12/05/2026 20:42:20.8 SubProcess 'Load24.met'[9] 'Move Axis' CommandCompleted
+12/05/2026 20:42:20.9 SubProcess 'Load24.met'[10] 'Set Output' CommandStarted
+12/05/2026 20:42:20.9 [Lynx.Set Output] Set output 'PlungerLock' to 'Inactive'.
+12/05/2026 20:42:20.9 [Lynx.Set Output] Time to complete: 0 s.
+12/05/2026 20:42:21.0 SubProcess 'Load24.met'[10] 'Set Output' CommandCompleted
+12/05/2026 20:42:21.1 SubProcess 'Load24.met'[11] 'Set Tool Type(24SV)' CommandStarted
+12/05/2026 20:42:21.2 [Lynx.Set Tool Type(24SV).24SV] Time to complete: 0 s.
+12/05/2026 20:42:21.2 SubProcess 'Load24.met'[11] 'Set Tool Type(24SV)' CommandCompleted
+12/05/2026 20:42:21.3 SubProcess 'Load24.met'[12] 'Initialize Tool(24SV)' CommandStarted
+12/05/2026 20:42:21.5 [Lynx.Initialize Tool(24SV).24SV] Time to complete: 0 s.
+12/05/2026 20:42:21.6 SubProcess 'Load24.met'[12] 'Initialize Tool(24SV)' CommandCompleted
+12/05/2026 20:42:21.6 SubProcess 'Load24.met'[13] 'Move Axis' CommandStarted
+12/05/2026 20:42:21.7 [Lynx.Move Axis] Move axes: 'ZL' to -10.00 mm
+12/05/2026 20:42:21.7 [Lynx.Move Axis] Time to complete: 0 s.
+12/05/2026 20:42:21.8 SubProcess 'Load24.met'[13] 'Move Axis' CommandCompleted
+12/05/2026 20:42:21.9 SubProcess 'Load24.met'[14] 'End If' CommandStarted
+12/05/2026 20:42:21.9 SubProcess 'Load24.met'[14] 'End If' CommandCompleted
+12/05/2026 20:42:22.0 SubProcess 'Load24.met' MethodCompleted
+12/05/2026 20:42:22.0 [Lynx.Load Tool(24SV).24SV] Time to complete: 5 s.
+12/05/2026 20:42:22.1 Process 'Concentrate\Station1.met'[41] 'Load Tool(24SV)' CommandCompleted
+12/05/2026 20:42:22.2 Process 'Concentrate\Station1.met'[42] 'Load Tips(24SV)' CommandStarted
+12/05/2026 20:42:22.3 [Lynx.Load Tips(24SV).24SV] Plate 'Mammoth_Left', column/row offset (0, 0), X/Y offset (0.00 mm,0.00 mm), height: 0.00 mm.
+12/05/2026 20:42:22.3 [Lynx.Load Tips(24SV).24SV] No current tip.
+12/05/2026 20:42:22.3 [Lynx.Load Tips(24SV).24SV] Tip loading depth for tip type 'Mammoth_10mL_est' is 9.9 mm.
+12/05/2026 20:42:22.3 [Lynx.Load Tips(24SV).24SV] Plate is at location 'MammothTips_Left' (1410.53 mm, -9.34 mm, -238.89 mm) with a stack index of 1.
+12/05/2026 20:42:22.3 [Lynx.Load Tips(24SV).24SV] Tip loading height adjustment is 0.0 mm and Z axis force limit is 30% of full power.
+12/05/2026 20:42:22.3 [Lynx.Load Tips(24SV).24SV] Tip loading Z error limit will be 10.0 mm, XY error window will be 50.0 mm, and the XY axis holding force fraction will be 20%
+12/05/2026 20:42:22.3 [Lynx.Load Tips(24SV).24SV] Initial robot X/Y/ZStart/ZEnd coordinates: 1391.63 mm, 6.46 mm, 3.50 mm, -246.89 mm, using motion profile 'Slow'.
+12/05/2026 20:42:22.3 [Lynx.Load Tips(24SV).24SV] Tip loading start position: -168.49, final position: -246.89
+12/05/2026 20:42:22.7 [Lynx.Load Tips(24SV).24SV] Current tip 'Mammoth_10mL_est'.
+12/05/2026 20:42:22.8 [Lynx.Load Tips(24SV).24SV] Time to complete: 0 s.
+12/05/2026 20:42:22.8 Process 'Concentrate\Station1.met'[42] 'Load Tips(24SV)' CommandCompleted
+12/05/2026 20:42:22.9 Process 'Concentrate\Station1.met'[43] 'Begin Loop' CommandStarted
+12/05/2026 20:42:23.0 Process 'Concentrate\Station1.met'[43] 'Begin Loop' CommandCompleted
+12/05/2026 20:42:23.1 Process 'Concentrate\Station1.met'[44] 'Aspirate(24SV)' CommandStarted
+12/05/2026 20:42:23.2 [Lynx.Aspirate(24SV).24SV] Plate 'Rack1', column/row offset (0, 0), X/Y offset (0.00 mm,0.00 mm), height: 30.00 mm.
+12/05/2026 20:42:23.2 [Lynx.Aspirate(24SV).24SV] Current tip 'Mammoth_10mL_est'.
+12/05/2026 20:42:23.2 [Lynx.Aspirate(24SV).24SV] Plate is at location 'Station1' (8.59 mm, -9.86 mm, -238.53 mm) with a stack index of 1.
+12/05/2026 20:42:23.2 [Lynx.Aspirate(24SV).24SV] Pipette Scheme 'Slow Transfer': Pre/Post delay 0.80/1.70 s, Estimated flow rate 14.40 ul/s.
+12/05/2026 20:42:23.2 [Lynx.Aspirate(24SV).24SV] Aspirate parameters (1): Ch:A01 4000.0uL/0.0uL
+12/05/2026 20:42:23.2 [Lynx.Aspirate(24SV).24SV] Post airgap parameters (0): 
+12/05/2026 20:42:23.2 [Lynx.Aspirate(24SV).24SV] Initial robot X/Y/ZStart/ZEnd coordinates: -19.31 mm, 14.94 mm, -117.43 mm, -117.43 mm, using motion profile 'Slow'.
+12/05/2026 20:42:23.5 [Lynx.Aspirate(24SV).24SV] Time to complete: 0 s.
+12/05/2026 20:42:23.6 Process 'Concentrate\Station1.met'[44] 'Aspirate(24SV)' CommandCompleted
+12/05/2026 20:42:23.6 Process 'Concentrate\Station1.met'[45] 'Dispense(24SV)' CommandStarted
+12/05/2026 20:42:23.7 [Lynx.Dispense(24SV).24SV] Plate 'Waste', column/row offset (0, 0), X/Y offset (0.00 mm,0.00 mm), height: 5.00 mm.
+12/05/2026 20:42:23.7 [Lynx.Dispense(24SV).24SV] Current tip 'Mammoth_10mL_est'.
+12/05/2026 20:42:23.7 [Lynx.Dispense(24SV).24SV] Plate is at location 'LiquidWaste' (849.70 mm, -114.23 mm, -239.01 mm) with a stack index of 1.
+12/05/2026 20:42:23.7 [Lynx.Dispense(24SV).24SV] Pipette Scheme 'Slow Transfer': Pre/Post delay 0.80/1.70 s, Estimated flow rate 14.40 ul/s.
+12/05/2026 20:42:23.7 [Lynx.Dispense(24SV).24SV] Dispense parameters (1): Ch:A01 4000.0uL/0.0uL
+12/05/2026 20:42:23.7 [Lynx.Dispense(24SV).24SV] Post airgap parameters (0): 
+12/05/2026 20:42:23.7 [Lynx.Dispense(24SV).24SV] Plunger volume: 4000.0 ul.
+12/05/2026 20:42:23.7 [Lynx.Dispense(24SV).24SV] Initial robot X/Y/ZStart/ZEnd coordinates: 830.80 mm, -98.43 mm, -146.81 mm, -146.81 mm, using motion profile 'Slow'.
+12/05/2026 20:42:24.0 [Lynx.Dispense(24SV).24SV] Time to complete: 0 s.
+12/05/2026 20:42:24.1 Process 'Concentrate\Station1.met'[45] 'Dispense(24SV)' CommandCompleted
+12/05/2026 20:42:24.2 Process 'Concentrate\Station1.met'[46] 'Loop Until' CommandStarted
+12/05/2026 20:42:24.2 Process 'Concentrate\Station1.met'[46] 'Loop Until' CommandCompleted
+12/05/2026 20:42:24.3 Process 'Concentrate\Station1.met'[44] 'Aspirate(24SV)' CommandStarted
+12/05/2026 20:42:24.3 [Lynx.Aspirate(24SV).24SV] Plate 'Rack1', column/row offset (0, 0), X/Y offset (0.00 mm,0.00 mm), height: 30.00 mm.
+12/05/2026 20:42:24.3 [Lynx.Aspirate(24SV).24SV] Current tip 'Mammoth_10mL_est'.
+12/05/2026 20:42:24.3 [Lynx.Aspirate(24SV).24SV] Plate is at location 'Station1' (8.59 mm, -9.86 mm, -238.53 mm) with a stack index of 1.
+12/05/2026 20:42:24.3 [Lynx.Aspirate(24SV).24SV] Pipette Scheme 'Slow Transfer': Pre/Post delay 0.80/1.70 s, Estimated flow rate 14.40 ul/s.
+12/05/2026 20:42:24.3 [Lynx.Aspirate(24SV).24SV] Aspirate parameters (1): Ch:A01 4000.0uL/0.0uL
+12/05/2026 20:42:24.3 [Lynx.Aspirate(24SV).24SV] Post airgap parameters (0): 
+12/05/2026 20:42:24.3 [Lynx.Aspirate(24SV).24SV] Initial robot X/Y/ZStart/ZEnd coordinates: -19.31 mm, 14.94 mm, -117.43 mm, -117.43 mm, using motion profile 'Slow'.
+12/05/2026 20:42:24.6 [Lynx.Aspirate(24SV).24SV] Time to complete: 0 s.
+12/05/2026 20:42:24.7 Process 'Concentrate\Station1.met'[44] 'Aspirate(24SV)' CommandCompleted
+12/05/2026 20:42:24.8 Process 'Concentrate\Station1.met'[45] 'Dispense(24SV)' CommandStarted
+12/05/2026 20:42:24.8 [Lynx.Dispense(24SV).24SV] Plate 'Waste', column/row offset (0, 0), X/Y offset (0.00 mm,0.00 mm), height: 5.00 mm.
+12/05/2026 20:42:24.8 [Lynx.Dispense(24SV).24SV] Current tip 'Mammoth_10mL_est'.
+12/05/2026 20:42:24.8 [Lynx.Dispense(24SV).24SV] Plate is at location 'LiquidWaste' (849.70 mm, -114.23 mm, -239.01 mm) with a stack index of 1.
+12/05/2026 20:42:24.8 [Lynx.Dispense(24SV).24SV] Pipette Scheme 'Slow Transfer': Pre/Post delay 0.80/1.70 s, Estimated flow rate 14.40 ul/s.
+12/05/2026 20:42:24.8 [Lynx.Dispense(24SV).24SV] Dispense parameters (1): Ch:A01 4000.0uL/0.0uL
+12/05/2026 20:42:24.8 [Lynx.Dispense(24SV).24SV] Post airgap parameters (0): 
+12/05/2026 20:42:24.8 [Lynx.Dispense(24SV).24SV] Plunger volume: 4000.0 ul.
+12/05/2026 20:42:24.8 [Lynx.Dispense(24SV).24SV] Initial robot X/Y/ZStart/ZEnd coordinates: 830.80 mm, -98.43 mm, -146.81 mm, -146.81 mm, using motion profile 'Slow'.
+12/05/2026 20:42:25.1 [Lynx.Dispense(24SV).24SV] Time to complete: 0 s.
+12/05/2026 20:42:25.2 Process 'Concentrate\Station1.met'[45] 'Dispense(24SV)' CommandCompleted
+12/05/2026 20:42:25.3 Process 'Concentrate\Station1.met'[46] 'Loop Until' CommandStarted
+12/05/2026 20:42:25.3 Process 'Concentrate\Station1.met'[46] 'Loop Until' CommandCompleted
+12/05/2026 20:42:25.4 Process 'Concentrate\Station1.met'[47] 'Eject Tips(24SV)' CommandStarted
+12/05/2026 20:42:25.5 [Lynx.Eject Tips(24SV).24SV] Plate 'Mammoth_Left', column/row offset (0, 0), X/Y offset (0.00 mm,0.00 mm), height: 15.00 mm.
+12/05/2026 20:42:25.5 [Lynx.Eject Tips(24SV).24SV] Current tip 'Mammoth_10mL_est'.
+12/05/2026 20:42:25.5 [Lynx.Eject Tips(24SV).24SV] Plate is at location 'MammothTips_Left' (1410.53 mm, -9.34 mm, -238.89 mm) with a stack index of 1.
+12/05/2026 20:42:25.5 [Lynx.Eject Tips(24SV).24SV] Initial robot X/Y/ZStart/ZEnd coordinates: 1391.63 mm, 6.46 mm, 3.50 mm, -221.99 mm, using motion profile 'Slow'.
+12/05/2026 20:42:25.7 [Lynx.Eject Tips(24SV).24SV] No current tip.
+12/05/2026 20:42:25.7 [Lynx.Eject Tips(24SV).24SV] Time to complete: 0 s.
+12/05/2026 20:42:25.8 Process 'Concentrate\Station1.met'[47] 'Eject Tips(24SV)' CommandCompleted
+12/05/2026 20:42:25.8 Process 'Concentrate\Station1.met'[48] 'Unload Tool(24SV)' CommandStarted
+12/05/2026 20:42:25.9 SubProcess 'Unload24.met' MethodStarted
+12/05/2026 20:42:26.0 SubProcess 'Unload24.met'[0] 'If' CommandStarted
+12/05/2026 20:42:26.0 SubProcess 'Unload24.met'[0] 'If' CommandCompleted
+12/05/2026 20:42:26.1 SubProcess 'Unload24.met'[1] 'Move Axis' CommandStarted
+12/05/2026 20:42:26.2 [Lynx.Move Axis] Move axes: 'BarCodeZAxisLeft' to 1.00 mm
+12/05/2026 20:42:26.2 [Lynx.Move Axis] Time to complete: 0 s.
+12/05/2026 20:42:26.3 SubProcess 'Unload24.met'[1] 'Move Axis' CommandCompleted
+12/05/2026 20:42:26.3 SubProcess 'Unload24.met'[2] 'Move To Plate(24SV)' CommandStarted
+12/05/2026 20:42:26.4 [Lynx.Move To Plate(24SV).24SV] Plate 'Tool Holder_01', column/row offset (0 mm, 0 mm), X/Y offset (0 mm,0 mm), height: 20 mm).
+12/05/2026 20:42:26.4 [Lynx.Move To Plate(24SV).24SV] Tool length 0 mm.
+12/05/2026 20:42:26.4 [Lynx.Move To Plate(24SV).24SV] Plate is at location 'SV24' (8.45 mm, 104.6 mm, -238.8 mm) with a stack index of 0.
+12/05/2026 20:42:26.4 [Lynx.Move To Plate(24SV).24SV] Plate XY access is (-5.95 mm, 115.9 mm).
+12/05/2026 20:42:26.4 [Lynx.Move To Plate(24SV).24SV] Z coord is -209.8 mm.
+12/05/2026 20:42:26.4 [Lynx.Move To Plate(24SV).24SV] Time to complete: 0 s.
+12/05/2026 20:42:26.7 SubProcess 'Unload24.met'[2] 'Move To Plate(24SV)' CommandCompleted
+12/05/2026 20:42:26.7 SubProcess 'Unload24.met'[3] 'Move Axis' CommandStarted
+12/05/2026 20:42:26.8 [Lynx.Move Axis] Move axes: 'Head Motor_Left' to -60.00 mm
+12/05/2026 20:42:26.8 [Lynx.Move Axis] Time to complete: 0 s.
+12/05/2026 20:42:26.9 SubProcess 'Unload24.met'[3] 'Move Axis' CommandCompleted
+12/05/2026 20:42:26.9 SubProcess 'Unload24.met'[4] 'Set Output' CommandStarted
+12/05/2026 20:42:27.0 [Lynx.Set Output] Set output 'PlungerLock' to 'Active'.
+12/05/2026 20:42:27.0 [Lynx.Set Output] Time to complete: 0 s.
+12/05/2026 20:42:27.1 SubProcess 'Unload24.met'[4] 'Set Output' CommandCompleted
+12/05/2026 20:42:27.1 SubProcess 'Unload24.met'[5] 'Wait' CommandStarted
+12/05/2026 20:42:29.3 SubProcess 'Unload24.met'[5] 'Wait' CommandCompleted
+12/05/2026 20:42:29.4 SubProcess 'Unload24.met'[6] 'Move Axis Relative' CommandStarted
+12/05/2026 20:42:29.5 [Lynx.Move Axis Relative] Move axes relative: 'ZL' by -13.00 mm
+12/05/2026 20:42:29.5 [Lynx.Move Axis Relative] Time to complete: 0 s.
+12/05/2026 20:42:29.6 SubProcess 'Unload24.met'[6] 'Move Axis Relative' CommandCompleted
+12/05/2026 20:42:29.7 SubProcess 'Unload24.met'[7] 'Set Output' CommandStarted
+12/05/2026 20:42:29.7 [Lynx.Set Output] Set output 'CoreLock' to 'Active'.
+12/05/2026 20:42:29.7 [Lynx.Set Output] Time to complete: 0 s.
+12/05/2026 20:42:29.8 SubProcess 'Unload24.met'[7] 'Set Output' CommandCompleted
+12/05/2026 20:42:29.9 SubProcess 'Unload24.met'[8] 'Wait' CommandStarted
+12/05/2026 20:42:32.1 SubProcess 'Unload24.met'[8] 'Wait' CommandCompleted
+12/05/2026 20:42:32.2 SubProcess 'Unload24.met'[9] 'Move Axis' CommandStarted
+12/05/2026 20:42:32.2 [Lynx.Move Axis] Move axes: 'ZL' to -10.00 mm
+12/05/2026 20:42:32.2 [Lynx.Move Axis] Time to complete: 0 s.
+12/05/2026 20:42:32.3 SubProcess 'Unload24.met'[9] 'Move Axis' CommandCompleted
+12/05/2026 20:42:32.3 SubProcess 'Unload24.met'[10] 'Set Tool Type(24SV)' CommandStarted
+12/05/2026 20:42:32.4 [Lynx.Set Tool Type(24SV).24SV] Time to complete: 0 s.
+12/05/2026 20:42:32.4 SubProcess 'Unload24.met'[10] 'Set Tool Type(24SV)' CommandCompleted
+12/05/2026 20:42:32.5 SubProcess 'Unload24.met'[11] 'End If' CommandStarted
+12/05/2026 20:42:32.5 SubProcess 'Unload24.met'[11] 'End If' CommandCompleted
+12/05/2026 20:42:32.6 SubProcess 'Unload24.met' MethodCompleted
+12/05/2026 20:42:32.6 [Lynx.Unload Tool(24SV).24SV] Time to complete: 6 s.
+12/05/2026 20:42:32.7 Process 'Concentrate\Station1.met'[48] 'Unload Tool(24SV)' CommandCompleted
+12/05/2026 20:42:32.8 Process 'Concentrate\Station1.met'[49] 'String Builder' CommandStarted
+12/05/2026 20:42:32.8 Process 'Concentrate\Station1.met'[49] 'String Builder' CommandCompleted
+12/05/2026 20:42:32.9 Process 'Concentrate\Station1.met'[50] 'Set Output' CommandStarted
+12/05/2026 20:42:32.9 [Lynx.Set Output] Set output 'Magnet_Station1' to 'Inactive'.
+12/05/2026 20:42:32.9 [Lynx.Set Output] Time to complete: 0 s.
+12/05/2026 20:42:33.0 Process 'Concentrate\Station1.met'[50] 'Set Output' CommandCompleted
+12/05/2026 20:42:33.1 Process 'Concentrate\Station1.met'[51] 'If' CommandStarted
+12/05/2026 20:42:33.1 Process 'Concentrate\Station1.met'[51] 'If' CommandCompleted
+12/05/2026 20:42:33.2 Process 'Concentrate\Station1.met'[55] 'Else' CommandStarted
+12/05/2026 20:42:33.2 Process 'Concentrate\Station1.met'[55] 'Else' CommandCompleted
+12/05/2026 20:42:33.3 Process 'Concentrate\Station1.met'[56] 'Wait For Variable' CommandStarted
+12/05/2026 20:42:33.7 Process 'Concentrate\Station1.met'[56] 'Wait For Variable' CommandCompleted
+12/05/2026 20:42:33.8 Process 'Concentrate\Station1.met'[57] 'String Builder' CommandStarted
+12/05/2026 20:42:33.8 Process 'Concentrate\Station1.met'[57] 'String Builder' CommandCompleted
+12/05/2026 20:42:34.0 Process 'Concentrate\Station1.met'[58] 'End If' CommandStarted
+12/05/2026 20:42:34.0 Process 'Concentrate\Station1.met'[58] 'End If' CommandCompleted
+12/05/2026 20:42:34.1 Process 'Concentrate\Station1.met'[59] 'Load Tool(24SV_Six)' CommandStarted
+12/05/2026 20:42:34.2 SubProcess 'Load24Six.met' MethodStarted
+12/05/2026 20:42:34.2 SubProcess 'Load24Six.met'[0] 'If' CommandStarted
+12/05/2026 20:42:34.2 SubProcess 'Load24Six.met'[0] 'If' CommandCompleted
+12/05/2026 20:42:34.3 SubProcess 'Load24Six.met'[1] 'Move Axis' CommandStarted
+12/05/2026 20:42:34.4 [Lynx.Move Axis] Move axes: 'BarCodeZAxisLeft' to 1.00 mm
+12/05/2026 20:42:34.4 [Lynx.Move Axis] Time to complete: 0 s.
+12/05/2026 20:42:34.5 SubProcess 'Load24Six.met'[1] 'Move Axis' CommandCompleted
+12/05/2026 20:42:34.5 SubProcess 'Load24Six.met'[2] 'Set Output' CommandStarted
+12/05/2026 20:42:34.6 [Lynx.Set Output] Set output 'CoreLock' to 'Active'.
+12/05/2026 20:42:34.6 [Lynx.Set Output] Time to complete: 0 s.
+12/05/2026 20:42:34.7 SubProcess 'Load24Six.met'[2] 'Set Output' CommandCompleted
+12/05/2026 20:42:34.7 SubProcess 'Load24Six.met'[3] 'Set Output' CommandStarted
+12/05/2026 20:42:34.8 [Lynx.Set Output] Set output 'PlungerLock' to 'Active'.
+12/05/2026 20:42:34.8 [Lynx.Set Output] Time to complete: 0 s.
+12/05/2026 20:42:34.8 SubProcess 'Load24Six.met'[3] 'Set Output' CommandCompleted
+12/05/2026 20:42:34.9 SubProcess 'Load24Six.met'[4] 'Move To Plate(24SV_Six)' CommandStarted
+12/05/2026 20:42:35.0 [Lynx.Move To Plate(24SV_Six).24SV_Six] Plate 'Tool Holder_01', column/row offset (0 mm, 0 mm), X/Y offset (0 mm,0 mm), height: 10 mm).
+12/05/2026 20:42:35.0 [Lynx.Move To Plate(24SV_Six).24SV_Six] Tool length 0 mm.
+12/05/2026 20:42:35.0 [Lynx.Move To Plate(24SV_Six).24SV_Six] Plate is at location 'SV24_Six' (38.45 mm, 104.6 mm, -238.8 mm) with a stack index of 0.
+12/05/2026 20:42:35.0 [Lynx.Move To Plate(24SV_Six).24SV_Six] Plate XY access is (28.55 mm, 111.4 mm).
+12/05/2026 20:42:35.0 [Lynx.Move To Plate(24SV_Six).24SV_Six] Z coord is -232.8 mm.
+12/05/2026 20:42:35.0 [Lynx.Move To Plate(24SV_Six).24SV_Six] Time to complete: 0 s.
+12/05/2026 20:42:35.2 SubProcess 'Load24Six.met'[4] 'Move To Plate(24SV_Six)' CommandCompleted
+12/05/2026 20:42:35.3 SubProcess 'Load24Six.met'[5] 'Move Axis Relative' CommandStarted
+12/05/2026 20:42:35.3 [Lynx.Move Axis Relative] Move axes relative: 'ZL' by -18.00 mm
+12/05/2026 20:42:35.3 [Lynx.Move Axis Relative] Time to complete: 0 s.
+12/05/2026 20:42:35.4 SubProcess 'Load24Six.met'[5] 'Move Axis Relative' CommandCompleted
+12/05/2026 20:42:35.5 SubProcess 'Load24Six.met'[6] 'Set Output' CommandStarted
+12/05/2026 20:42:35.5 [Lynx.Set Output] Set output 'CoreLock' to 'Inactive'.
+12/05/2026 20:42:35.5 [Lynx.Set Output] Time to complete: 0 s.
+12/05/2026 20:42:35.6 SubProcess 'Load24Six.met'[6] 'Set Output' CommandCompleted
+12/05/2026 20:42:35.7 SubProcess 'Load24Six.met'[7] 'Wait' CommandStarted
+12/05/2026 20:42:37.8 SubProcess 'Load24Six.met'[7] 'Wait' CommandCompleted
+12/05/2026 20:42:37.9 SubProcess 'Load24Six.met'[8] 'Move Axis Relative' CommandStarted
+12/05/2026 20:42:38.0 [Lynx.Move Axis Relative] Move axes relative: 'ZL' by 10.00 mm
+12/05/2026 20:42:38.0 [Lynx.Move Axis Relative] Time to complete: 0 s.
+12/05/2026 20:42:38.0 SubProcess 'Load24Six.met'[8] 'Move Axis Relative' CommandCompleted
+12/05/2026 20:42:38.1 SubProcess 'Load24Six.met'[9] 'Move Axis' CommandStarted
+12/05/2026 20:42:38.2 [Lynx.Move Axis] Move axes: 'Head Motor_Left' to -61.00 mm
+12/05/2026 20:42:38.2 [Lynx.Move Axis] Time to complete: 0 s.
+12/05/2026 20:42:38.2 SubProcess 'Load24Six.met'[9] 'Move Axis' CommandCompleted
+12/05/2026 20:42:38.3 SubProcess 'Load24Six.met'[10] 'Set Output' CommandStarted
+12/05/2026 20:42:38.4 [Lynx.Set Output] Set output 'PlungerLock' to 'Inactive'.
+12/05/2026 20:42:38.4 [Lynx.Set Output] Time to complete: 0 s.
+12/05/2026 20:42:38.5 SubProcess 'Load24Six.met'[10] 'Set Output' CommandCompleted
+12/05/2026 20:42:38.5 SubProcess 'Load24Six.met'[11] 'Set Tool Type(24SV_Six)' CommandStarted
+12/05/2026 20:42:38.6 [Lynx.Set Tool Type(24SV_Six).24SV_Six] Time to complete: 0 s.
+12/05/2026 20:42:38.7 SubProcess 'Load24Six.met'[11] 'Set Tool Type(24SV_Six)' CommandCompleted
+12/05/2026 20:42:38.7 SubProcess 'Load24Six.met'[12] 'Initialize Tool(24SV_Six)' CommandStarted
+12/05/2026 20:42:39.0 [Lynx.Initialize Tool(24SV_Six).24SV_Six] Time to complete: 0 s.
+12/05/2026 20:42:39.0 SubProcess 'Load24Six.met'[12] 'Initialize Tool(24SV_Six)' CommandCompleted
+12/05/2026 20:42:39.1 SubProcess 'Load24Six.met'[13] 'Move Axis' CommandStarted
+12/05/2026 20:42:39.2 [Lynx.Move Axis] Move axes: 'ZL' to -10.00 mm
+12/05/2026 20:42:39.2 [Lynx.Move Axis] Time to complete: 0 s.
+12/05/2026 20:42:39.3 SubProcess 'Load24Six.met'[13] 'Move Axis' CommandCompleted
+12/05/2026 20:42:39.4 SubProcess 'Load24Six.met'[14] 'End If' CommandStarted
+12/05/2026 20:42:39.4 SubProcess 'Load24Six.met'[14] 'End If' CommandCompleted
+12/05/2026 20:42:39.5 SubProcess 'Load24Six.met' MethodCompleted
+12/05/2026 20:42:39.6 [Lynx.Load Tool(24SV_Six).24SV_Six] Time to complete: 5 s.
+12/05/2026 20:42:39.6 Process 'Concentrate\Station1.met'[59] 'Load Tool(24SV_Six)' CommandCompleted
+12/05/2026 20:42:39.7 Process 'Concentrate\Station1.met'[60] 'Load Tips(24SV_Six)' CommandStarted
+12/05/2026 20:42:39.8 [Lynx.Load Tips(24SV_Six).24SV_Six] Plate 'Wide_Left', column/row offset (1, 0), X/Y offset (0.00 mm,0.00 mm), height: 0.00 mm.
+12/05/2026 20:42:39.8 [Lynx.Load Tips(24SV_Six).24SV_Six] No current tip.
+12/05/2026 20:42:39.8 [Lynx.Load Tips(24SV_Six).24SV_Six] Tip loading depth for tip type 'WideBore_5mL_est' is 9.9 mm.
+12/05/2026 20:42:39.8 [Lynx.Load Tips(24SV_Six).24SV_Six] Plate is at location 'WideTips_Left' (8.22 mm, -114.21 mm, -238.67 mm) with a stack index of 1.
+12/05/2026 20:42:39.8 [Lynx.Load Tips(24SV_Six).24SV_Six] Tip loading height adjustment is 0.0 mm and Z axis force limit is 30% of full power.
+12/05/2026 20:42:39.8 [Lynx.Load Tips(24SV_Six).24SV_Six] Tip loading Z error limit will be 10.0 mm, XY error window will be 50.0 mm, and the XY axis holding force fraction will be 20%
+12/05/2026 20:42:39.8 [Lynx.Load Tips(24SV_Six).24SV_Six] Initial robot X/Y/ZStart/ZEnd coordinates: -24.18 mm, -102.91 mm, 3.50 mm, -259.67 mm, using motion profile 'Slow'.
+12/05/2026 20:42:39.8 [Lynx.Load Tips(24SV_Six).24SV_Six] Tip loading start position: -181.27, final position: -259.67
+12/05/2026 20:42:40.3 [Lynx.Load Tips(24SV_Six).24SV_Six] Current tip 'WideBore_5mL_est'.
+12/05/2026 20:42:40.3 [Lynx.Load Tips(24SV_Six).24SV_Six] Time to complete: 0 s.
+12/05/2026 20:42:40.4 Process 'Concentrate\Station1.met'[60] 'Load Tips(24SV_Six)' CommandCompleted
+12/05/2026 20:42:40.5 Process 'Concentrate\Station1.met'[61] 'Aspirate(24SV_Six)' CommandStarted
+12/05/2026 20:42:40.5 [Lynx.Aspirate(24SV_Six).24SV_Six] Plate 'WashReservoir', column/row offset (0, 0), X/Y offset (0.00 mm,0.00 mm), height: 30.00 mm.
+12/05/2026 20:42:40.5 [Lynx.Aspirate(24SV_Six).24SV_Six] Current tip 'WideBore_5mL_est'.
+12/05/2026 20:42:40.5 [Lynx.Aspirate(24SV_Six).24SV_Six] Plate is at location 'Wash' (569.17 mm, -114.00 mm, -239.17 mm) with a stack index of 1.
+12/05/2026 20:42:40.5 [Lynx.Aspirate(24SV_Six).24SV_Six] Pipette Scheme 'Slow Transfer': Pre/Post delay 0.80/1.70 s, Estimated flow rate 14.40 ul/s.
+12/05/2026 20:42:40.5 [Lynx.Aspirate(24SV_Six).24SV_Six] Aspirate parameters (1): Ch:A01 1500.0uL/0.0uL
+12/05/2026 20:42:40.5 [Lynx.Aspirate(24SV_Six).24SV_Six] Post airgap parameters (0): 
+12/05/2026 20:42:40.6 [Lynx.Aspirate(24SV_Six).24SV_Six] Initial robot X/Y/ZStart/ZEnd coordinates: 554.77 mm, -102.70 mm, -166.07 mm, -166.07 mm, using motion profile 'Slow'.
+12/05/2026 20:42:40.9 [Lynx.Aspirate(24SV_Six).24SV_Six] Time to complete: 0 s.
+12/05/2026 20:42:41.0 Process 'Concentrate\Station1.met'[61] 'Aspirate(24SV_Six)' CommandCompleted
+12/05/2026 20:42:41.0 Process 'Concentrate\Station1.met'[62] 'Dispense(24SV_Six)' CommandStarted
+12/05/2026 20:42:41.1 [Lynx.Dispense(24SV_Six).24SV_Six] Plate 'Rack1', column/row offset (0, 0), X/Y offset (0.00 mm,0.00 mm), height: 5.00 mm.
+12/05/2026 20:42:41.1 [Lynx.Dispense(24SV_Six).24SV_Six] Current tip 'WideBore_5mL_est'.
+12/05/2026 20:42:41.1 [Lynx.Dispense(24SV_Six).24SV_Six] Plate is at location 'Station1' (8.59 mm, -9.86 mm, -238.53 mm) with a stack index of 1.
+12/05/2026 20:42:41.1 [Lynx.Dispense(24SV_Six).24SV_Six] Pipette Scheme 'Slow Transfer': Pre/Post delay 0.80/1.70 s, Estimated flow rate 14.40 ul/s.
+12/05/2026 20:42:41.1 [Lynx.Dispense(24SV_Six).24SV_Six] Dispense parameters (1): Ch:A01 1500.0uL/0.0uL
+12/05/2026 20:42:41.1 [Lynx.Dispense(24SV_Six).24SV_Six] Post airgap parameters (0): 
+12/05/2026 20:42:41.1 [Lynx.Dispense(24SV_Six).24SV_Six] Plunger volume: 1500.0 ul.
+12/05/2026 20:42:41.1 [Lynx.Dispense(24SV_Six).24SV_Six] Initial robot X/Y/ZStart/ZEnd coordinates: -14.81 mm, 10.44 mm, -186.53 mm, -186.53 mm, using motion profile 'Slow'.
+12/05/2026 20:42:41.5 [Lynx.Dispense(24SV_Six).24SV_Six] Time to complete: 0 s.
+12/05/2026 20:42:41.5 Process 'Concentrate\Station1.met'[62] 'Dispense(24SV_Six)' CommandCompleted
+12/05/2026 20:42:41.6 Process 'Concentrate\Station1.met'[63] 'Mix(24SV_Six)' CommandStarted
+12/05/2026 20:42:41.7 [Lynx.Mix(24SV_Six).24SV_Six] Plate 'Rack1', column/row offset (0, 0), X/Y offset (0.00 mm,0.00 mm), height: 2.00 mm.
+12/05/2026 20:42:41.7 [Lynx.Mix(24SV_Six).24SV_Six] Current tip 'WideBore_5mL_est'.
+12/05/2026 20:42:41.7 [Lynx.Mix(24SV_Six).24SV_Six] Mix 10 times with a blowout volume of 0 ul.
+12/05/2026 20:42:41.7 [Lynx.Mix(24SV_Six).24SV_Six] Plate is at location 'Station1' (8.59 mm, -9.86 mm, -238.53 mm) with a stack index of 1.
+12/05/2026 20:42:41.7 [Lynx.Mix(24SV_Six).24SV_Six] Aspirate Pipette Scheme 'Slow Transfer': Pre/Post delay 0.80/1.70 s, Estimated flow rate 14.40 ul/s.
+12/05/2026 20:42:41.7 [Lynx.Mix(24SV_Six).24SV_Six] Dispense Pipette Scheme 'Slow Transfer': Pre/Post delay 0.80/1.70 s, Estimated flow rate 14.40 ul/s.
+12/05/2026 20:42:41.7 [Lynx.Mix(24SV_Six).24SV_Six] Mix parameters (1): Ch:A01 1500.0uL/0.0uL
+12/05/2026 20:42:41.7 [Lynx.Mix(24SV_Six).24SV_Six] Initial robot X/Y/ZStart/ZEnd coordinates: -14.81 mm, 10.44 mm, -189.53 mm, -189.53 mm, using motion profile 'Slow'.
+12/05/2026 20:42:42.0 [Lynx.Mix(24SV_Six).24SV_Six] Time to complete: 0 s.
+12/05/2026 20:42:42.1 Process 'Concentrate\Station1.met'[63] 'Mix(24SV_Six)' CommandCompleted
+12/05/2026 20:42:42.2 Process 'Concentrate\Station1.met'[64] 'Aspirate(24SV_Six)' CommandStarted
+12/05/2026 20:42:42.2 [Lynx.Aspirate(24SV_Six).24SV_Six] Plate 'Rack1', column/row offset (0, 0), X/Y offset (0.00 mm,0.00 mm), height: 30.00 mm.
+12/05/2026 20:42:42.2 [Lynx.Aspirate(24SV_Six).24SV_Six] Current tip 'WideBore_5mL_est'.
+12/05/2026 20:42:42.2 [Lynx.Aspirate(24SV_Six).24SV_Six] Plate is at location 'Station1' (8.59 mm, -9.86 mm, -238.53 mm) with a stack index of 1.
+12/05/2026 20:42:42.2 [Lynx.Aspirate(24SV_Six).24SV_Six] Pipette Scheme 'Slow Transfer': Pre/Post delay 0.80/1.70 s, Estimated flow rate 14.40 ul/s.
+12/05/2026 20:42:42.2 [Lynx.Aspirate(24SV_Six).24SV_Six] Aspirate parameters (1): Ch:A01 1500.0uL/0.0uL
+12/05/2026 20:42:42.2 [Lynx.Aspirate(24SV_Six).24SV_Six] Post airgap parameters (0): 
+12/05/2026 20:42:42.3 [Lynx.Aspirate(24SV_Six).24SV_Six] Initial robot X/Y/ZStart/ZEnd coordinates: -14.81 mm, 10.44 mm, -161.53 mm, -161.53 mm, using motion profile 'Slow'.
+12/05/2026 20:42:42.5 [Lynx.Aspirate(24SV_Six).24SV_Six] Time to complete: 0 s.
+12/05/2026 20:42:42.6 Process 'Concentrate\Station1.met'[64] 'Aspirate(24SV_Six)' CommandCompleted
+12/05/2026 20:42:42.6 Process 'Concentrate\Station1.met'[65] 'If' CommandStarted
+12/05/2026 20:42:42.7 Process 'Concentrate\Station1.met'[65] 'If' CommandCompleted
+12/05/2026 20:42:42.8 Process 'Concentrate\Station1.met'[82] 'Else' CommandStarted
+12/05/2026 20:42:42.8 Process 'Concentrate\Station1.met'[82] 'Else' CommandCompleted
+12/05/2026 20:42:42.9 Process 'Concentrate\Station1.met'[83] 'If' CommandStarted
+12/05/2026 20:42:43.0 Process 'Concentrate\Station1.met'[83] 'If' CommandCompleted
+12/05/2026 20:42:43.1 Process 'Concentrate\Station1.met'[87] 'Else' CommandStarted
+12/05/2026 20:42:43.1 Process 'Concentrate\Station1.met'[87] 'Else' CommandCompleted
+12/05/2026 20:42:43.2 Process 'Concentrate\Station1.met'[88] 'Wait For Variable' CommandStarted
+12/05/2026 20:42:43.6 Process 'Concentrate\Station1.met'[88] 'Wait For Variable' CommandCompleted
+12/05/2026 20:42:43.7 Process 'Concentrate\Station1.met'[89] 'String Builder' CommandStarted
+12/05/2026 20:42:43.7 Process 'Concentrate\Station1.met'[89] 'String Builder' CommandCompleted
+12/05/2026 20:42:43.8 Process 'Concentrate\Station1.met'[90] 'End If' CommandStarted
+12/05/2026 20:42:43.9 Process 'Concentrate\Station1.met'[90] 'End If' CommandCompleted
+12/05/2026 20:42:44.0 Process 'Concentrate\Station1.met'[91] 'Dispense(24SV_Six)' CommandStarted
+12/05/2026 20:42:44.0 [Lynx.Dispense(24SV_Six).24SV_Six] Plate 'MagPlate96_1', column/row offset (0, 0), X/Y offset (0.00 mm,0.00 mm), height: 5.00 mm.
+12/05/2026 20:42:44.0 [Lynx.Dispense(24SV_Six).24SV_Six] Current tip 'WideBore_5mL_est'.
+12/05/2026 20:42:44.0 [Lynx.Dispense(24SV_Six).24SV_Six] Plate is at location 'Mag96_1' (709.57 mm, -9.53 mm, -238.63 mm) with a stack index of 1.
+12/05/2026 20:42:44.0 [Lynx.Dispense(24SV_Six).24SV_Six] Pipette Scheme 'Slow Transfer': Pre/Post delay 0.80/1.70 s, Estimated flow rate 14.40 ul/s.
+12/05/2026 20:42:44.0 [Lynx.Dispense(24SV_Six).24SV_Six] Dispense parameters (1): Ch:A01 1500.0uL/0.0uL
+12/05/2026 20:42:44.0 [Lynx.Dispense(24SV_Six).24SV_Six] Post airgap parameters (0): 
+12/05/2026 20:42:44.1 [Lynx.Dispense(24SV_Six).24SV_Six] Plunger volume: 1500.0 ul.
+12/05/2026 20:42:44.1 [Lynx.Dispense(24SV_Six).24SV_Six] Initial robot X/Y/ZStart/ZEnd coordinates: 699.67 mm, -2.73 mm, -190.23 mm, -190.23 mm, using motion profile 'Slow'.
+12/05/2026 20:42:44.4 [Lynx.Dispense(24SV_Six).24SV_Six] Time to complete: 0 s.
+12/05/2026 20:42:44.5 Process 'Concentrate\Station1.met'[91] 'Dispense(24SV_Six)' CommandCompleted
+12/05/2026 20:42:44.5 Process 'Concentrate\Station1.met'[92] 'Expression' CommandStarted
+12/05/2026 20:42:44.6 Process 'Concentrate\Station1.met'[92] 'Expression' CommandCompleted
+12/05/2026 20:42:44.7 Process 'Concentrate\Station1.met'[93] 'If' CommandStarted
+12/05/2026 20:42:44.8 Process 'Concentrate\Station1.met'[93] 'If' CommandCompleted
+12/05/2026 20:42:44.8 Process 'Concentrate\Station1.met'[95] 'End If' CommandStarted
+12/05/2026 20:42:44.9 Process 'Concentrate\Station1.met'[95] 'End If' CommandCompleted
+12/05/2026 20:42:44.9 Process 'Concentrate\Station1.met'[96] 'Expression' CommandStarted
+12/05/2026 20:42:45.0 Process 'Concentrate\Station1.met'[96] 'Expression' CommandCompleted
+12/05/2026 20:42:45.1 Process 'Concentrate\Station1.met'[97] 'Expression' CommandStarted
+12/05/2026 20:42:45.2 Process 'Concentrate\Station1.met'[97] 'Expression' CommandCompleted
+12/05/2026 20:42:45.2 Process 'Concentrate\Station1.met'[98] 'If' CommandStarted
+12/05/2026 20:42:45.3 Process 'Concentrate\Station1.met'[98] 'If' CommandCompleted
+12/05/2026 20:42:45.3 Process 'Concentrate\Station1.met'[102] 'End If' CommandStarted
+12/05/2026 20:42:45.4 Process 'Concentrate\Station1.met'[102] 'End If' CommandCompleted
+12/05/2026 20:42:45.5 Process 'Concentrate\Station1.met'[103] 'String Builder' CommandStarted
+12/05/2026 20:42:45.6 Process 'Concentrate\Station1.met'[103] 'String Builder' CommandCompleted
+12/05/2026 20:42:45.7 Process 'Concentrate\Station1.met'[104] 'End If' CommandStarted
+12/05/2026 20:42:45.7 Process 'Concentrate\Station1.met'[104] 'End If' CommandCompleted
+12/05/2026 20:42:45.8 Process 'Concentrate\Station1.met'[105] 'Eject Tips(24SV_Six)' CommandStarted
+12/05/2026 20:42:45.8 [Lynx.Eject Tips(24SV_Six).24SV_Six] Plate 'Wide_Left', column/row offset (1, 0), X/Y offset (0.00 mm,0.00 mm), height: 15.00 mm.
+12/05/2026 20:42:45.8 [Lynx.Eject Tips(24SV_Six).24SV_Six] Current tip 'WideBore_5mL_est'.
+12/05/2026 20:42:45.8 [Lynx.Eject Tips(24SV_Six).24SV_Six] Plate is at location 'WideTips_Left' (8.22 mm, -114.21 mm, -238.67 mm) with a stack index of 1.
+12/05/2026 20:42:45.9 [Lynx.Eject Tips(24SV_Six).24SV_Six] Initial robot X/Y/ZStart/ZEnd coordinates: -24.18 mm, -102.91 mm, 3.50 mm, -234.77 mm, using motion profile 'Slow'.
+12/05/2026 20:42:46.0 [Lynx.Eject Tips(24SV_Six).24SV_Six] No current tip.
+12/05/2026 20:42:46.0 [Lynx.Eject Tips(24SV_Six).24SV_Six] Time to complete: 0 s.
+12/05/2026 20:42:46.1 Process 'Concentrate\Station1.met'[105] 'Eject Tips(24SV_Six)' CommandCompleted
+12/05/2026 20:42:46.1 Process 'Concentrate\Station1.met'[106] 'Expression' CommandStarted
+12/05/2026 20:42:46.2 Process 'Concentrate\Station1.met'[106] 'Expression' CommandCompleted
+12/05/2026 20:42:46.3 Process 'Concentrate\Station1.met'[107] 'If' CommandStarted
+12/05/2026 20:42:46.3 Process 'Concentrate\Station1.met'[107] 'If' CommandCompleted
+12/05/2026 20:42:46.4 Process 'Concentrate\Station1.met'[109] 'End If' CommandStarted
+12/05/2026 20:42:46.5 Process 'Concentrate\Station1.met'[109] 'End If' CommandCompleted
+12/05/2026 20:42:46.5 Process 'Concentrate\Station1.met'[110] 'Expression' CommandStarted
+12/05/2026 20:42:46.6 Process 'Concentrate\Station1.met'[110] 'Expression' CommandCompleted
+12/05/2026 20:42:46.6 Process 'Concentrate\Station1.met'[111] 'Expression' CommandStarted
+12/05/2026 20:42:46.7 Process 'Concentrate\Station1.met'[111] 'Expression' CommandCompleted
+12/05/2026 20:42:46.8 Process 'Concentrate\Station1.met'[112] 'Unload Tool(24SV_Six)' CommandStarted
+12/05/2026 20:42:46.8 SubProcess 'Unload24Six.met' MethodStarted
+12/05/2026 20:42:46.9 SubProcess 'Unload24Six.met'[0] 'If' CommandStarted
+12/05/2026 20:42:46.9 SubProcess 'Unload24Six.met'[0] 'If' CommandCompleted
+12/05/2026 20:42:47.0 SubProcess 'Unload24Six.met'[1] 'Move Axis' CommandStarted
+12/05/2026 20:42:47.0 [Lynx.Move Axis] Move axes: 'BarCodeZAxisLeft' to 1.00 mm
+12/05/2026 20:42:47.0 [Lynx.Move Axis] Time to complete: 0 s.
+12/05/2026 20:42:47.1 SubProcess 'Unload24Six.met'[1] 'Move Axis' CommandCompleted
+12/05/2026 20:42:47.2 SubProcess 'Unload24Six.met'[2] 'Move To Plate(24SV_Six)' CommandStarted
+12/05/2026 20:42:47.2 [Lynx.Move To Plate(24SV_Six).24SV_Six] Plate 'Tool Holder_01', column/row offset (0 mm, 0 mm), X/Y offset (0 mm,0 mm), height: 20 mm).
+12/05/2026 20:42:47.2 [Lynx.Move To Plate(24SV_Six).24SV_Six] Tool length 0 mm.
+12/05/2026 20:42:47.2 [Lynx.Move To Plate(24SV_Six).24SV_Six] Plate is at location 'SV24_Six' (38.45 mm, 104.6 mm, -238.8 mm) with a stack index of 0.
+12/05/2026 20:42:47.2 [Lynx.Move To Plate(24SV_Six).24SV_Six] Plate XY access is (28.55 mm, 111.4 mm).
+12/05/2026 20:42:47.2 [Lynx.Move To Plate(24SV_Six).24SV_Six] Z coord is -222.8 mm.
+12/05/2026 20:42:47.2 [Lynx.Move To Plate(24SV_Six).24SV_Six] Time to complete: 0 s.
+12/05/2026 20:42:47.5 SubProcess 'Unload24Six.met'[2] 'Move To Plate(24SV_Six)' CommandCompleted
+12/05/2026 20:42:47.5 SubProcess 'Unload24Six.met'[3] 'Move Axis' CommandStarted
+12/05/2026 20:42:47.5 [Lynx.Move Axis] Move axes: 'Head Motor_Left' to -60.00 mm
+12/05/2026 20:42:47.5 [Lynx.Move Axis] Time to complete: 0 s.
+12/05/2026 20:42:47.7 SubProcess 'Unload24Six.met'[3] 'Move Axis' CommandCompleted
+12/05/2026 20:42:47.7 SubProcess 'Unload24Six.met'[4] 'Set Output' CommandStarted
+12/05/2026 20:42:47.7 [Lynx.Set Output] Set output 'PlungerLock' to 'Active'.
+12/05/2026 20:42:47.7 [Lynx.Set Output] Time to complete: 0 s.
+12/05/2026 20:42:47.8 SubProcess 'Unload24Six.met'[4] 'Set Output' CommandCompleted
+12/05/2026 20:42:47.9 SubProcess 'Unload24Six.met'[5] 'Wait' CommandStarted
+12/05/2026 20:42:50.0 SubProcess 'Unload24Six.met'[5] 'Wait' CommandCompleted
+12/05/2026 20:42:50.1 SubProcess 'Unload24Six.met'[6] 'Move Axis Relative' CommandStarted
+12/05/2026 20:42:50.2 [Lynx.Move Axis Relative] Move axes relative: 'ZL' by -13.00 mm
+12/05/2026 20:42:50.2 [Lynx.Move Axis Relative] Time to complete: 0 s.
+12/05/2026 20:42:50.3 SubProcess 'Unload24Six.met'[6] 'Move Axis Relative' CommandCompleted
+12/05/2026 20:42:50.3 SubProcess 'Unload24Six.met'[7] 'Set Output' CommandStarted
+12/05/2026 20:42:50.4 [Lynx.Set Output] Set output 'CoreLock' to 'Active'.
+12/05/2026 20:42:50.4 [Lynx.Set Output] Time to complete: 0 s.
+12/05/2026 20:42:50.5 SubProcess 'Unload24Six.met'[7] 'Set Output' CommandCompleted
+12/05/2026 20:42:50.5 SubProcess 'Unload24Six.met'[8] 'Wait' CommandStarted
+12/05/2026 20:42:52.7 SubProcess 'Unload24Six.met'[8] 'Wait' CommandCompleted
+12/05/2026 20:42:52.8 SubProcess 'Unload24Six.met'[9] 'Move Axis' CommandStarted
+12/05/2026 20:42:52.8 [Lynx.Move Axis] Move axes: 'ZL' to -10.00 mm
+12/05/2026 20:42:52.8 [Lynx.Move Axis] Time to complete: 0 s.
+12/05/2026 20:42:53.0 SubProcess 'Unload24Six.met'[9] 'Move Axis' CommandCompleted
+12/05/2026 20:42:53.0 SubProcess 'Unload24Six.met'[10] 'Set Tool Type(24SV_Six)' CommandStarted
+12/05/2026 20:42:53.1 [Lynx.Set Tool Type(24SV_Six).24SV_Six] Time to complete: 0 s.
+12/05/2026 20:42:53.2 SubProcess 'Unload24Six.met'[10] 'Set Tool Type(24SV_Six)' CommandCompleted
+12/05/2026 20:42:53.2 SubProcess 'Unload24Six.met'[11] 'End If' CommandStarted
+12/05/2026 20:42:53.3 SubProcess 'Unload24Six.met'[11] 'End If' CommandCompleted
+12/05/2026 20:42:53.3 SubProcess 'Unload24Six.met' MethodCompleted
+12/05/2026 20:42:53.4 [Lynx.Unload Tool(24SV_Six).24SV_Six] Time to complete: 6 s.
+12/05/2026 20:42:53.5 Process 'Concentrate\Station1.met'[112] 'Unload Tool(24SV_Six)' CommandCompleted
+12/05/2026 20:42:53.6 Process 'Concentrate\Station1.met'[113] 'If' CommandStarted
+12/05/2026 20:42:53.6 Process 'Concentrate\Station1.met'[113] 'If' CommandCompleted
+12/05/2026 20:42:53.7 Process 'Concentrate\Station1.met'[117] 'End If' CommandStarted
+12/05/2026 20:42:53.8 Process 'Concentrate\Station1.met'[117] 'End If' CommandCompleted
+12/05/2026 20:42:53.8 Process 'Concentrate\Station1.met'[118] 'String Builder' CommandStarted
+12/05/2026 20:42:53.9 Process 'Concentrate\Station1.met'[118] 'String Builder' CommandCompleted
+12/05/2026 20:42:54.0 Process 'Concentrate\Station1.met'[119] 'String Builder' CommandStarted
+12/05/2026 20:42:54.1 Process 'Concentrate\Station1.met'[119] 'String Builder' CommandCompleted
+12/05/2026 20:42:54.1 Process 'Concentrate\Station1.met'[120] 'String Builder' CommandStarted
+12/05/2026 20:42:54.3 Process 'Concentrate\Station1.met'[120] 'String Builder' CommandCompleted
+12/05/2026 20:42:54.3 Process 'Concentrate\Station1.met' MethodCompleted
+1 of 1 method(s) completed successfully.
+  Concurrent method 'Main' (Main) started at 12/05/2026 20:41:52.0 and finished at 12/05/2026 20:42:54.3
+

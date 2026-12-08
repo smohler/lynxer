@@ -1,0 +1,7 @@
+12/03/2026 20:12:05.2 SubProcess 'Common\Blocks\Workflow 96SV 03.met'[2] 'If' CommandStarted
+12/03/2026 20:12:05.3 SubProcess 'Common\Blocks\Workflow 96SV 03.met'[16] 'Else' CommandStarted
+12/03/2026 20:12:05.4 SubProcess 'Common\Blocks\Workflow 96SV 03.met'[17] 'Comment' CommandStarted
+12/03/2026 20:12:05.6 SubProcess 'Common\Blocks\Workflow 96SV 03.met'[18] 'End If' CommandStarted
+12/03/2026 20:12:05.7 SubProcess 'Common\Blocks\Workflow 96SV 03.met'[19] 'If' CommandStarted
+12/03/2026 20:12:05.8 SubProcess 'Common\Blocks\Workflow 96SV 03.met'[19] 'If' CommandFailed
+12/03/2026 20:12:06.2 Method 'Workflow 96SV 03' had an error in line 19, 'If' [Command 'If': Variable 'Workflow96SV03.plate' does not exist]

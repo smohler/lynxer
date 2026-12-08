@@ -1,0 +1,9 @@
+# Pins the toolchain for every checkout: rustup installs it (with the
+# components below) the first time cargo runs in this folder.
+# An exact version, not "stable": every compiler release rebuilds all of
+# target/ and leaves the old set behind. Bump it here, in mise.toml and in
+# .github/workflows/ci.yml together, then `just clean`.
+[toolchain]
+channel = "1.99.1"
+components = ["rustfmt", "clippy"]
+profile = "minimal"

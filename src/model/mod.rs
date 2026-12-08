@@ -1,0 +1,21 @@
+// src/model/mod.rs
+pub mod bundle;
+pub mod catalog;
+pub mod configuration;
+pub mod errors;
+pub mod head;
+pub mod install;
+pub mod loader;
+pub mod manifest;
+pub mod method;
+pub mod mock;
+pub mod pass;
+pub mod receipt;
+pub mod refs;
+pub mod rig;
+pub mod spread;
+pub mod stamp;
+pub mod traits;
+pub mod user;
+pub mod workspace;
+pub mod zip;
