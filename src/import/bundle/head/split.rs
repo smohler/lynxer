@@ -1,5 +1,5 @@
 //! A transfer the destination tool cannot hold in one go runs as the
-//! fewest equal passes that fit (#22): an Aspirate that carries more than
+//! fewest equal passes that fit (smohler/lynxer-archive#22): an Aspirate that carries more than
 //! the tool's `MaxVolume` a channel (volume plus air gaps), with the
 //! Dispense after it, written once per pass between the same wells, after
 //! a `lynxer:note:: split` Comment. The tips stay on across the passes, and

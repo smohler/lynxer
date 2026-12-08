@@ -1,4 +1,4 @@
-//! Go To Label and Go To Step walked as MM4 runs them (#70). The
+//! Go To Label and Go To Step walked as MM4 runs them (smohler/lynxer-archive#70). The
 //! Concentrator's `Edge/Go To.met` dispenses 500 uL three times through a
 //! Label and an If'd Go To (tests/data/mm4/Concentrator-Edge-goto-offset-mm4-1.log
 //! on test/design-problem: three Dispense CommandStarted).

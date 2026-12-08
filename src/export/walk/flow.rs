@@ -146,7 +146,7 @@ impl Walk<'_> {
 
     /// MM4 walks the arms in order: an If or Else If arm runs whenever its
     /// own condition holds on the state the arms before it left, even after
-    /// another arm ran; an Else runs only when no arm before it did (#73,
+    /// another arm ran; an Else runs only when no arm before it did (smohler/lynxer-archive#73,
     /// MM4 ran A1, A2 and A4 of `If n=1, Else If n=1, Else If n=2, Else If
     /// n<5, Else` with n = 1). An arm whose condition the walk cannot decide
     /// is walked in doubt and what it assigns is lost, so a later condition

@@ -1,9 +1,9 @@
 //! The pipetting heads a workspace has, read from its
-//! `Configuration/Lynx.config` (#66): each PipetteTool by its `Name`, the
+//! `Configuration/Lynx.config` (#21): each PipetteTool by its `Name`, the
 //! name a command's parenthetical carries (`Aspirate(24SV_Six)`), with its
 //! `TipRows` x `TipColumns` grid; a VVP tool (`MMVvpPipettor`) writes no
 //! grid and moves a volume per channel; its `MaxVolume` bounds what a
-//! channel holds (#67). Where the workspace has no
+//! channel holds (smohler/lynxer-archive#67). Where the workspace has no
 //! Lynx.config or does not name a head, the usual Lynx heads stand in.
 use crate::export::files::text;
 use crate::model::bundle::Files;

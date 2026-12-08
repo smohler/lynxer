@@ -70,7 +70,7 @@ cargo test --test catalog regenerate_catalog -- --ignored
 
 ```
 crates/mir/      method intermediate representation; vendor neutral
-crates/lynx-hash/  hashes the names a lab chose in a workspace (#90)
+crates/lynx-hash/  hashes the names a lab chose in a workspace (#32)
 src/
 ├── app/         lynxer's own config and aliases
 ├── cli/         arguments, prompts, reports
@@ -166,7 +166,7 @@ pub enum ExportError {
   `test/`, `docs/`, `chore/`.
 - Commit in small steps that build, and say in the message what has not been
   run yet.
-- In the pull request, link the issue it closes (`Closes #44`), list
+- In the pull request, link the issue it closes (`Closes #12`), list
   behaviour that can differ, say what was run, and say what was **not** run,
   such as anything not yet opened in MethodManager.
 - Plan future work as GitHub issues, not in pull request text.

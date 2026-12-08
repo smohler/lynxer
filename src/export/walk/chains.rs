@@ -1,4 +1,4 @@
-//! If / Else If / Else chains walked as MM4 runs them (#73): every If or
+//! If / Else If / Else chains walked as MM4 runs them (smohler/lynxer-archive#73): every If or
 //! Else If arm whose condition holds runs, Else only when none before it
 //! did. MM4 1.4.9217 on the Concentrator's `Edge/Else If.met` with n = 1 ran
 //! A1, A2, A4 and B2, B3 (tests/data/mm4/Concentrator-Edge-elseif-mm4-1.log

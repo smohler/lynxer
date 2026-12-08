@@ -50,7 +50,7 @@ fn a_go_to_step_keeps_its_target_in_every_pass() {
             index(steps, "Eject Tips(384SV)"),
         );
         // One jump before the cycle to its Load Tips, one inside to its Eject
-        // Tips, each the step after it: the walk follows Go To (#70), so a
+        // Tips, each the step after it: the walk follows Go To (smohler/lynxer-archive#70), so a
         // jump elsewhere changes what runs, and a step a jump lands on holds
         // no known amount, so neither lands between Load Tips and Dispense.
         steps.insert(eject, jump(eject + 2));

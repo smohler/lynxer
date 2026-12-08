@@ -1,4 +1,4 @@
-//! A hashed workspace behaves as the one it came from (#90). Every method
+//! A hashed workspace behaves as the one it came from (#32). Every method
 //! lowers to the same MIR program once its replacements are read back to
 //! the names they stand for, and a hashed bundle plans the same import
 //! into a hashed sibling.
