@@ -107,7 +107,7 @@ impl Walk<'_> {
     /// The volume of each channel, one value when all agree. On a head that
     /// moves a volume per channel (VVP96) each named channel takes its place
     /// in the head's column-major order and a channel the step does not name
-    /// moves nothing (#80); elsewhere the channels are as the step lists
+    /// moves nothing (smohler/lynxer-archive#80); elsewhere the channels are as the step lists
     /// them (an SV step names `A01` only).
     fn volumes(&self, p: &Params, head: &str) -> Result<Vec<f64>, String> {
         let named = self.named(p)?;

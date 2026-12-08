@@ -111,7 +111,7 @@ mod tests {
         }
     }
 
-    /// #61: export ships what a command the catalog does not know reads, and
+    /// smohler/lynxer-archive#61: export ships what a command the catalog does not know reads, and
     /// import renames it there as anywhere else.
     #[test]
     fn unknown_commands_ship_and_follow_their_variables() {

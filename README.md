@@ -222,11 +222,10 @@ use another file. Edit the file to remove a name.
 Head translation covers stamps between VVP96, 96SV and 384SV; anything
 else stops the import and names the step, and 24SV is not translated. A
 transfer the destination tool cannot hold in one go runs as several equal
-passes on the same tips, after a note in the method
-([#22](https://github.com/smohler/lynxer/issues/22)); split methods have not
+passes on the same tips, after a note in the method; split methods have not
 yet run in MethodManager. One case it does not handle yet: a looped 96SV
 quadrant stamp that picks its tipbox inside the loop does not move to VVP96
-([#45](https://github.com/smohler/lynxer/issues/45)). Generated stamps
+([#13](https://github.com/smohler/lynxer/issues/13)). Generated stamps
 translated across 384SV, 96SV and VVP96 have run in MethodManager's
 simulation mode, which moves no liquid: revalidate before trusting one.
 

@@ -78,7 +78,7 @@ logs:
     echo "📋 $(grep -c '^===' "$report" || true) logs with findings (report: $report)"
     grep -h -E "of [0-9]+ method\(s\) completed" "$report" | sort | uniq -c || true
 
-# Head exchange (PR #18, .just/heads.ps1): random VVP96 methods imported into a
+# Head exchange (PR smohler/lynxer-archive#18, .just/heads.ps1): random VVP96 methods imported into a
 # 96SV workspace and the reverse. Methods whose channels differ must block; the
 # rest are checked, copied into a cleared MM4, and MM4 opened.
 #   just mm4::heads -Seed 200     another seed

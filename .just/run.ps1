@@ -1,4 +1,4 @@
-# Run methods in MethodManager 4 with no clicks (PR #23): for each workspace in
+# Run methods in MethodManager 4 with no clicks (PR smohler/lynxer-archive#23): for each workspace in
 # C:\MethodManager4\Workspaces, open MM4 on it, run its top-level methods one
 # by one in simulation mode, and write what MM4 said about each.
 #

@@ -271,7 +271,7 @@ Feature: Moving a method between heads
       | 96SV  | 384SV | moves 10 uL in three quadrants and 20 in the fourth | 10, 10, 10, 20 |
       | 96SV  | 384SV | reads its offsets from a User Input                 | variable       |
 
-  # Issue #22. The tips stay on across the passes; a Mix before the
+  # Issue smohler/lynxer-archive#22. The tips stay on across the passes; a Mix before the
   # Aspirate or after the Dispense runs once; a pass holds at most the
   # tool's MaxVolume, and a tip chosen for it holds at least that much.
   Scenario Outline: A volume above the destination tool's maximum runs in passes

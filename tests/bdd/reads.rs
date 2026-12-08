@@ -32,7 +32,7 @@ struct Frame {
 /// (variable, assigned-before-this-read) for every variable read, plus all
 /// assigned names. What one arm of an If assigns does not count in its
 /// other arms: an arm runs on its own condition whether or not the arms
-/// above it ran (#73), so an Else If reading what the If arm above assigned
+/// above it ran (smohler/lynxer-archive#73), so an Else If reading what the If arm above assigned
 /// finds nothing when that arm did not run
 /// (tests/data/mm4/MK8753916300972305129-shuffle-else-if.log). After the
 /// End If only what every arm assigns counts, and only with an Else, which

@@ -1,4 +1,4 @@
-//! Go To Label and Go To Step (#70). A Go To whose target the walk knows
+//! Go To Label and Go To Step (smohler/lynxer-archive#70). A Go To whose target the walk knows
 //! returns `Flow::Jump`, which climbs out of Ifs and loops to the block
 //! holding its target at that block's own level: there a jump back runs the
 //! steps from the target again (a Go To on a decided If unrolls like a

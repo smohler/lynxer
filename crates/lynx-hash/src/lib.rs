@@ -2,7 +2,7 @@
 //! script and folder names, variables, nests, labware, tip types, profiles)
 //! replaced by a keyed hash of letters and digits, the same name the same
 //! way in every input, so the copy still loads, exports, imports and runs
-//! (#90). What MM4 defines stays. MM4 password files (`.brk`) are dropped.
+//! (#32). What MM4 defines stays. MM4 password files (`.brk`) are dropped.
 pub mod audit;
 pub mod collect;
 pub mod cut;
