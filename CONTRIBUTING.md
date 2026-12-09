@@ -13,9 +13,14 @@ mise trust && mise run setup
 ```
 
 This installs the pinned Rust toolchain and `just`, builds everything and
-smoke-tests the CLI. `just` alone lists the targets.
+smoke-tests the CLI. `just` alone lists the targets. Everything but the
+MethodManager and installer recipes runs on Linux, macOS and Windows.
 
 ## Before you push
+
+`main` is protected: every change lands by pull request, the maintainer's
+included. Force-pushes to `main` are refused, and a merged branch is
+deleted automatically.
 
 GitHub Actions is turned off for this repository until version 1.0.0, so
 nothing checks a push. Run these locally; all must pass clean:
@@ -31,10 +36,13 @@ failure:
 
 | Stage | Alone | What it runs |
 |---|---|---|
-| fast | `cargo test` | unit and quick integration tests, both crates |
+| fast | `cargo test` | unit and quick integration tests, every crate (~20 s) |
 | cli | `just test::cli` | CLI shell suites (`tests/scripts/`) |
-| sweep | `cargo test --test sweep` | fixture and generated-fleet sweeps |
-| behaviors | `cargo test --test bdd` | Gherkin scenarios (`tests/features/`) |
+| sweep | `just test::sweep` | fixture and generated-fleet sweeps (`cargo test --test sweep`), then hashed fleets and fixtures (`cargo test -p lynx-hash --test hash`) (~5 min) |
+| behaviors | `cargo test --test bdd` | Gherkin scenarios (`tests/features/`) (minutes) |
+
+One sweep alone: `cargo test --test sweep carryover::` (`export`,
+`homework`, `carryover`, `mir`).
 
 After merging main into a branch, build and test again before merging the
 branch: two branches that each pass can still break together.
@@ -81,7 +89,8 @@ src/
 tests/
 ├── bdd/         cucumber world and steps
 ├── catalog/     generates and drift-checks the mock catalog
-├── data/        fixtures
+├── common/      fixture helpers shared by the test binaries
+├── data/        fixtures (hashed, see Test data)
 ├── features/    Gherkin specs
 ├── scripts/     CLI shell suites
 ├── suite/       fast integration tests
@@ -154,6 +163,45 @@ pub enum ExportError {
 - A change to a file format is checked against every fixture workspace
   (`cargo test --test suite loading::` and the sweeps), not just one.
 
+## Test data
+
+The fixtures under `tests/data/` (`instruments/`, `workspaces/`,
+`methods/`, `system/`) are real lab workspaces passed through
+`lynx-hash --strip`: every name a lab chose is a token such as
+`h2ytb6t21eqf`, and scripts, prose and data files are stubbed. Tests name
+fixtures by token. The salt and the token map stay with the maintainer
+and are never committed.
+
+- Never commit a workspace, method or log that has not been through
+  `lynx-hash --strip`, and never put a lab's or site's real names back in a
+  test, comment or commit message.
+- A new fixture workspace goes to the maintainer to hash with the
+  fixtures' salt, so its names match the tokens already in use.
+- Synthetic workspaces need no hashing: `lynxer mock` generates them.
+
+## MethodManager (Windows)
+
+Some behaviour can only be proven in MethodManager 4 itself, on Windows
+with MM4 installed. `just --list mm4` lists the recipes: `just mm4` opens
+random generated workspaces in MM4, and `just mm4::run` and
+`just mm4::shuffle::run` run methods in simulation mode with no clicks.
+The unattended runs need `MM4_REMOTE_PASSWORD` (never commit its value).
+What MM4 reports goes into `tests/data/mm4/`, named by seed.
+
+`mm4.lock` names the MM4 release lynxer is verified against, and the
+recipes stop on any other release. Moving to a new release is a change of
+its own: run the sweeps on it with `MM4_UNVERIFIED=1`, regenerate the
+catalog, fix what they find, then `just mm4::lock`.
+
+Without MM4, say so in the pull request: a maintainer runs it.
+
+## Installers (Windows)
+
+`just test::msi` (administrator terminal) builds, test-signs, installs and
+uninstalls the `.msi` from `wix/`. Nothing is published before 1.0.0. Never
+change the `UpgradeCode` in `wix/main.wxs`: Windows and winget use it to
+recognise every release as the same product.
+
 ## Formatting and lints
 
 - `cargo fmt` with default settings; there is no `rustfmt.toml`.
@@ -170,6 +218,13 @@ pub enum ExportError {
   behaviour that can differ, say what was run, and say what was **not** run,
   such as anything not yet opened in MethodManager.
 - Plan future work as GitHub issues, not in pull request text.
+
+## License
+
+Unless you state otherwise, any contribution you submit for inclusion in
+lynxer is licensed the same way as lynxer: under either the
+[MIT license](LICENSE-MIT) or the [Apache License, Version 2.0](LICENSE-APACHE),
+at your option, with no additional terms.
 
 ## Questions
 

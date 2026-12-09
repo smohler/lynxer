@@ -153,4 +153,4 @@ Data flow: workspace (folder or zip) → `export::export` → bundle bytes (`.bd
 
 ## Prose docs
 
-README.md, ROADMAP.md and CONTRIBUTING.md were brought in line with the code on 2026-11-30, and README.md cut down to what works today on 2026-12-08 (no roadmap or plans: those live in ROADMAP.md); when a command's behaviour changes, update them in the same change, and trust the code and feature specs where they disagree. Keep CONTRIBUTING.md and the Style section above in step.
+README.md, ROADMAP.md and CONTRIBUTING.md were brought in line with the code on 2026-11-30, README.md cut down to what works today and CONTRIBUTING.md brought up to date (protected main, hashed test data, MethodManager and installer recipes) on 2026-12-08 (no roadmap or plans: those live in ROADMAP.md); when a command's behaviour changes, update them in the same change, and trust the code and feature specs where they disagree. Keep CONTRIBUTING.md and the Style section above in step.
