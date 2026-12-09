@@ -15,7 +15,13 @@ every change.
 
 ## Install
 
-lynxer builds from source with Rust.
+**Windows:** download `lynxer-<version>-x86_64.msi` from the
+[latest release](https://github.com/smohler/lynxer/releases/latest) and
+run it. It installs lynxer for every user and adds it to the system PATH;
+open a new terminal and run `lynxer --version`. Releases are not yet signed
+by a public certificate authority, so Windows SmartScreen may warn first.
+
+**From source** (Linux, macOS, or Windows without the installer):
 
 1. Install Rust from [rustup.rs](https://rustup.rs). On Windows, also
    install the Visual Studio C++ Build Tools when rustup asks for them.
