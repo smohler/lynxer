@@ -4,8 +4,25 @@
 mm4_workspaces := "/c/MethodManager4/Workspaces"
 mm4_programdata := "/c/ProgramData/MethodManager4"
 mm4_exe := "/c/Program Files (x86)/Dynamic Devices/MethodManager4/MethodManager.DX.exe"
+mm4_exe_win := 'C:\Program Files (x86)\Dynamic Devices\MethodManager4\MethodManager.DX.exe'
 out := "target/mm4"
 count := env_var_or_default("MM4_COUNT", "10")
+
+# Refuse an MM4 other than the one mm4.lock names (#14), unless MM4_UNVERIFIED=1
+[private]
+[script("bash")]
+verified:
+    set -euo pipefail
+    locked=$(sed -n 's/^version = "\(.*\)"$/\1/p' mm4.lock)
+    installed=$(powershell -NoProfile -Command "(Get-Item '{{mm4_exe_win}}').VersionInfo.FileVersion" | tr -d '\r')
+    [ "$installed" = "$locked" ] && exit 0
+    if [ "${MM4_UNVERIFIED:-}" = "1" ]; then
+        echo "⚠ MethodManager $installed is not the verified $locked (mm4.lock): running anyway (MM4_UNVERIFIED=1)"
+        exit 0
+    fi
+    echo "❌ MethodManager $installed is installed, but lynxer is verified against $locked (mm4.lock)"
+    echo "   Moving to a new MM4 is deliberate (see mm4.lock); MM4_UNVERIFIED=1 runs anyway"
+    exit 1
 
 # Refuse while MethodManager is open: the next step clears its folders
 [private]
