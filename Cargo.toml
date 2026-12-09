@@ -1,6 +1,6 @@
 [package]
 name = "lynxer"
-version = "0.1.1"
+version = "1.0.0"
 edition = "2021"
 # One feature set for dependencies whether or not dev-dependencies are in the
 # build: with resolver 2, `cargo build` and `cargo test` each compile their
