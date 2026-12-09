@@ -3,9 +3,11 @@
 //! does other work. Tip loads and liquid ops are compared in run order by
 //! labware instance name and volume per well, so a nest move or a head
 //! over the same wells is no difference; what either side does not know is
-//! never one. A transfer split into passes compares as one.
+//! never one. A transfer split into passes compares as one, and so do
+//! passes over parts of the same labware (a quadrant stamp folded into one).
 mod align;
 mod event;
+mod fold;
 mod gaps;
 mod merge;
 #[cfg(test)]
@@ -17,8 +19,8 @@ use crate::model::program::Program;
 /// Every difference of `destination` from `source`: ops in run order, then
 /// gaps only the destination has.
 pub fn compare(source: &Program, destination: &Program) -> Vec<Difference> {
-    let was = merge::merged(event::events(source));
-    let now = merge::merged(event::events(destination));
+    let was = fold::folded(merge::merged(event::events(source)));
+    let now = fold::folded(merge::merged(event::events(destination)));
     let mut align = align::Align {
         source: &was,
         destination: &now,
