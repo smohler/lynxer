@@ -1,5 +1,5 @@
 # cargo-about: which crates `lynxer.exe` links and under which licenses, for
-# the THIRD-PARTY-NOTICES.txt the .msi installs (`just test::_signed`).
+# the THIRD-PARTY-NOTICES.txt the .msi installs (`just test::installer`).
 # A dependency under a license not listed here fails the installer build:
 # read the license before adding it.
 accepted = ["MIT", "Apache-2.0", "Unicode-3.0", "BSD-3-Clause", "MPL-2.0"]

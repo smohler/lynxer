@@ -9,7 +9,7 @@
 #   just test::msi     from a terminal opened with "Run as administrator"
 #
 # Needs cargo-wix, cargo-about and WiX Toolset 3, all
-# pinned in mise.toml and installed by `just test::_signed` (`mise install`).
+# pinned in mise.toml and installed by `just test::installer` (`mise install`).
 $ErrorActionPreference = 'Stop'
 
 # See wix/sign.ps1: Windows PowerShell started from PowerShell 7 needs its own module path.
@@ -47,8 +47,8 @@ try {
     Write-Host "== throwaway certificate $thumb trusted on this PC"
 
     $env:LYNXER_SIGN_THUMBPRINT = $thumb
-    just test::_signed
-    if ($LASTEXITCODE -ne 0) { throw "just test::_signed exited $LASTEXITCODE" }
+    just test::installer
+    if ($LASTEXITCODE -ne 0) { throw "just test::installer exited $LASTEXITCODE" }
 
     $msi = (Get-ChildItem target/installer/*.msi | Sort-Object LastWriteTime | Select-Object -Last 1).FullName
     Write-Host "== installing $msi"

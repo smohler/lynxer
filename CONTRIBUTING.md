@@ -197,8 +197,10 @@ Without MM4, say so in the pull request: a maintainer runs it.
 
 ## Installers (Windows)
 
-`just test::msi` (administrator terminal) builds, test-signs, installs and
-uninstalls the `.msi` from `wix/`. Nothing is published before 1.0.0. Never
+`just test::installer` builds the x64 `.msi` from `wix/` into
+`target/installer/`, on any Windows PC (ARM64 included). `just test::msi`
+(administrator terminal) also test-signs it, installs it, and checks the
+uninstall leaves nothing behind. Never
 change the `UpgradeCode` in `wix/main.wxs`: Windows and winget use it to
 recognise every release as the same product.
 
