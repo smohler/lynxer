@@ -203,3 +203,26 @@ fn narrow(world: &mut LynxerWorld, name: String) {
     }
     std::fs::write(&path, format!("\u{feff}{}", method.to_xml_string())).expect("write method");
 }
+
+#[then(
+    regex = r#"^the method installed on "([^"]+)" runs every tip cycle of the bundle's from the same tipbox, on the same plates at the same row and column offsets$"#
+)]
+fn same_passes(world: &mut LynxerWorld, name: String) {
+    let (_, _, pairs) = both(world, &name);
+    let mut seen = 0;
+    for (from, ours, _, theirs) in pairs {
+        assert_eq!(theirs.len(), ours.len(), "{from}: tip cycles");
+        for (n, (was, now)) in ours.iter().zip(&theirs).enumerate() {
+            assert_eq!(now.tipbox, was.tipbox, "{from}: cycle {n} tipbox");
+            let at = |c: &Cycle| {
+                c.moves
+                    .iter()
+                    .map(|m| (m.plate.clone(), m.row, m.column))
+                    .collect::<Vec<_>>()
+            };
+            assert_eq!(at(now), at(was), "{from}: cycle {n}");
+            seen += 1;
+        }
+    }
+    assert!(seen >= 4, "no quadrant pass installed");
+}

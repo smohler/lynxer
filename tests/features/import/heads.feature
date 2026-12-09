@@ -222,6 +222,17 @@ Feature: Moving a method between heads
       | VVP96 | looped          |
       | 96SV  | loop-around-sub |
 
+  Scenario: A looped 96SV quadrant stamp keeps each pass's tipbox and offsets on VVP96
+    Given I have run "lynxer mock --seed 1 --instruments 2 --methods 1 --with runnable,template=stamp,plates=384,quadrants=looped,tools=96SV,sibling-tools=VVP96 --out ~/pair"
+    And "MK100" and "MK200" are aliases for their workspaces
+    And the method of "MK100" is exported to "~/bundle.bdl"
+    When I import "~/bundle.bdl" into "MK200" answering every prompt yes
+    Then the exit status is 0
+    And stdout contains "Translate 96SV to VVP96"
+    And every head step of the method installed on "MK200" is written for "VVP96"
+    And the method installed on "MK200" runs every tip cycle of the bundle's from the same tipbox, on the same plates at the same row and column offsets
+    And the method installed on "MK200" moves the same volume in and out of every well as the bundle's
+
   Scenario: A destination with two heads takes the one the work fits
     Given I have run "lynxer mock --seed 81 --instruments 2 --methods 1 --with runnable,template=stamp,plates=384,quadrants=looped,tools=VVP96,sibling-tools=384SV+96SV --out ~/pair"
     And "MK100" and "MK200" are aliases for their workspaces

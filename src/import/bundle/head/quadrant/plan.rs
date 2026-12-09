@@ -32,7 +32,7 @@ pub(super) fn liquid(paths: &[String], methods: &[MM4Method], head: &str) -> Vec
 
 /// The record of passes, when the bundle carries one that still describes
 /// its methods.
-pub(super) fn record<'a>(
+pub(in crate::import::bundle::head) fn record<'a>(
     files: &Files,
     manifest: Option<&'a Manifest>,
     swap: &Swap,

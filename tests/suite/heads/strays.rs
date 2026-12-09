@@ -2,7 +2,7 @@
 //! for, and a destination carrying two heads the methods could move to
 //! (tests/features/import/heads.feature, "Quadrants").
 use super::quadrants::{name, value};
-use super::room::jump;
+use super::room::{jump, logic};
 use super::tips::wrote;
 use super::unfolded::{cycle, only};
 use super::{edit, index, planned, set, stamped};
@@ -142,4 +142,50 @@ fn work_that_fits_neither_head_says_why_for_each() {
     assert!(differs("96SV") && differs("384SV"), "{found:?}");
     let other = found.iter().filter(|f| !f.starts_with("To "));
     assert_eq!(other.count(), 0, "{found:?}");
+}
+
+/// The String Builder steps of a looped quadrant stamp that set its tipbox
+/// variable, and that variable.
+fn tip_settings(steps: &[lynxer::model::method::Step]) -> (Vec<usize>, String) {
+    let sets = |n: &usize| {
+        let s = &steps[*n];
+        let set = value(s, "AssignToVariable");
+        name(s) == "String Builder" && set.is_some_and(|v| v.ends_with(".tips"))
+    };
+    let at: Vec<usize> = (0..steps.len()).filter(sets).collect();
+    let var = value(&steps[at[0]], "AssignToVariable").unwrap_or_default();
+    (at, var)
+}
+
+#[test]
+fn a_looped_quadrant_stamp_goes_to_vvp96_one_tip_step_per_tipbox() {
+    let (out, method) = quadrants("looped", "96SV", "VVP96");
+    let install = planned(&out, &method);
+    assert_eq!(install.blocking, Vec::<String>::new());
+    let after = wrote(&install, STAMP);
+    let loads = after
+        .steps()
+        .iter()
+        .filter(|s| name(s) == "Load Tips(VVP96)");
+    let plates: Vec<String> = loads
+        .map(|s| value(s, "plate").unwrap_or_default())
+        .collect();
+    assert_eq!(plates.len(), 4, "{plates:?}");
+    assert!(plates.iter().all(|p| !p.is_empty()), "{plates:?}");
+}
+
+#[test]
+fn a_pass_whose_tipbox_comes_from_a_user_input_still_blocks() {
+    let (out, method) = quadrants("looped", "96SV", "VVP96");
+    let mut var = String::new();
+    edit(&method, |steps| {
+        let (at, tips) = tip_settings(steps);
+        let mut ask = logic("User Input");
+        set(&mut ask, "VariableName", &tips);
+        steps[at[1]] = ask;
+        var = tips;
+    });
+    let found = planned(&out, &method).blocking;
+    let blocks = format!("reads 'plate' from the variable '{var}', which a VVP96 step cannot");
+    assert!(found.iter().any(|f| f.contains(&blocks)), "{found:?}");
 }
