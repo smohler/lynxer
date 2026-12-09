@@ -22,7 +22,8 @@ mod shape;
 
 pub(super) use fold::fold;
 pub(super) use nests::{nests, spread};
-pub(super) use passes::{check, passes};
+pub(super) use passes::{check, land, passes};
+pub(super) use plan::record;
 
 use super::need::{instance, Table, LIQUID};
 use crate::model::head::{Quadrants, Swap};

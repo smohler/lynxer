@@ -183,7 +183,7 @@ pub(super) fn retip(step: &mut Step, tips: &str, placed: impl Fn(&str) -> bool) 
 /// Leave a liquid step with exactly the literal row and column offset of
 /// `at`, right after its plate as the fleet writes them; with none on a
 /// single-well reservoir.
-pub(super) fn land(step: &mut Step, at: Option<(u8, u8)>) {
+pub(in crate::import::bundle::head) fn land(step: &mut Step, at: Option<(u8, u8)>) {
     let Some(dict) = step.properties.parameters.as_mut() else {
         return;
     };

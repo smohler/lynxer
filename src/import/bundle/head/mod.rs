@@ -6,6 +6,7 @@
 //! quadrant passes, and four quadrant passes of theirs fold up into one
 //! 384SV cycle (`quadrant`). Anything else blocks and names the step.
 pub(super) mod build;
+mod dispatch;
 mod instance;
 mod need;
 mod quadrant;
@@ -98,6 +99,15 @@ pub fn translate(
     if !report.blocking.is_empty() {
         // Passes that do not fold are not rewritten step by step either.
         return Ok(report);
+    }
+    // A head step reading its tipbox or offsets from variables the method
+    // sets is written per pass going to VVP96, whose steps take no such
+    // variable. Going to 96SV the step builder drops a plate variable it
+    // cannot place, so that way still blocks (and may fold to 384SV).
+    let record = quadrant::record(&bundle.files, manifest, swap).ok();
+    if let Some(record) = record.filter(|_| swap.to == "VVP96") {
+        let tree = (paths.as_slice(), methods.as_mut_slice());
+        dispatch::dispatch(record, tree, swap, &names.variables, &mut report);
     }
     let label = |m: usize| paths[m].trim_start_matches("Methods/");
     let quads = chosen(bundle, dest, swap, &names, &mut methods, &mut report);
