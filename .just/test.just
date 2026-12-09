@@ -7,6 +7,8 @@
 #   just test::sweep       fixture and generated-fleet sweeps (export, homework, carryover, lynx-hash), ~5min
 #   just test::behaviors   Gherkin/cucumber scenarios (tests/features/**/*.feature), minutes
 #   just test::all         the same as `just test`
+#   just test::installer   Windows only, not in `just test`: the x64 .msi into target/installer (unsigned
+#                          unless LYNXER_SIGN_THUMBPRINT names a certificate)
 #   just test::msi         Windows only, administrator terminal, not in `just test`: sign lynxer.exe and the .msi
 #                          with a throwaway certificate, install silently, check signatures, clean up
 #
@@ -59,23 +61,31 @@ msi:
     set -euo pipefail
     powershell -NoProfile -ExecutionPolicy Bypass -File wix/ci.ps1
 
-# Sign lynxer.exe, build the .msi around it, sign the .msi (wix/sign.ps1).
+# Build the x64 .msi into target/installer (Windows; the release build too).
+# Always x86_64, whatever this PC is: lab PCs are x64, and an ARM64 PC runs
+# x64 under emulation. With LYNXER_SIGN_THUMBPRINT set, lynxer.exe and the
+# .msi are signed with that certificate (wix/sign.ps1); without it, unsigned.
 # cargo-wix, cargo-about (the third-party notices the .msi installs) and WiX
 # Toolset 3 are pinned in mise.toml and reached through mise exec.
 [script("bash")]
-_signed:
+installer:
     set -euo pipefail
     command -v mise >/dev/null 2>&1 || {
         echo "cargo-wix, cargo-about and WiX Toolset 3 are pinned in mise.toml: winget install jdx.mise, then mise trust && mise install" >&2
         exit 1
     }
     mise install --quiet
-    sign() { powershell -NoProfile -ExecutionPolicy Bypass -File wix/sign.ps1 "$@"; }
-    cargo build --release
-    sign target/release/lynxer.exe
+    target=x86_64-pc-windows-msvc
+    sign() {
+        [ -n "${LYNXER_SIGN_THUMBPRINT:-}" ] || return 0
+        powershell -NoProfile -ExecutionPolicy Bypass -File wix/sign.ps1 "$@"
+    }
+    rustup target add "$target" >/dev/null
+    cargo build --release --target "$target"
+    sign "target/$target/release/lynxer.exe"
     mkdir -p target/installer
     rm -f target/installer/*.msi
     mise exec -- cargo about generate --locked --fail -c wix/about.toml wix/notices.hbs -o target/installer/THIRD-PARTY-NOTICES.txt
-    mise exec -- cargo wix --no-build --nocapture --output target/installer/
+    mise exec -- cargo wix -p lynxer --target "$target" --no-build --nocapture --output target/installer/
     sign target/installer/*.msi
-    echo "🔏 $(ls target/installer/*.msi)"
+    echo "📦 $(ls target/installer/*.msi) ($([ -n "${LYNXER_SIGN_THUMBPRINT:-}" ] && echo signed || echo unsigned))"

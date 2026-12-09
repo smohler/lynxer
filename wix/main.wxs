@@ -97,7 +97,7 @@
                         <File Id='LicenseApacheFile' Name='LICENSE-APACHE' DiskId='1' Source='$(sys.SOURCEFILEDIR)..\LICENSE-APACHE' KeyPath='yes'/>
                     </Component>
 
-                    <!-- Licenses of the crates lynxer.exe links: `just test::_signed` writes it (wix/about.toml). -->
+                    <!-- Licenses of the crates lynxer.exe links: `just test::installer` writes it (wix/about.toml). -->
                     <Component Id='Notices' Guid='*'>
                         <File Id='NoticesFile' Name='THIRD-PARTY-NOTICES.txt' DiskId='1' Source='$(sys.SOURCEFILEDIR)..\target\installer\THIRD-PARTY-NOTICES.txt' KeyPath='yes'/>
                     </Component>
