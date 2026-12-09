@@ -9,7 +9,7 @@ use std::io::Read;
 use std::path::{Path, PathBuf};
 
 /// What the check makes of an installed tree.
-pub type Checked = (PathBuf, Vec<mir::Finding>, Vec<mir::Difference>);
+pub type Checked = (PathBuf, Vec<lynx_mir::Finding>, Vec<lynx_mir::Difference>);
 
 /// Where the MIR of the installed method lives, the check's findings, and
 /// its differences from the source MIR in `bundle` (none when the bundle
@@ -34,17 +34,17 @@ pub fn check(
     let stem = Path::new(method).with_extension("mir");
     let path = dest.join(".lynxer/mir").join(stem);
     std::fs::create_dir_all(path.parent().expect("under .lynxer/mir"))?;
-    std::fs::write(&path, mir::to_json(&program))?;
-    let differences = carried(bundle).map(|source| mir::compare(&source, &program));
+    std::fs::write(&path, lynx_mir::to_json(&program))?;
+    let differences = carried(bundle).map(|source| lynx_mir::compare(&source, &program));
     Ok(Some((
         path,
-        mir::check(&program),
+        lynx_mir::check(&program),
         differences.unwrap_or_default(),
     )))
 }
 
 /// The source MIR a bundle carries, when it carries one this lynxer reads.
-fn carried(bundle: &Path) -> Option<mir::Program> {
+fn carried(bundle: &Path) -> Option<lynx_mir::Program> {
     let file = std::fs::File::open(bundle).ok()?;
     let mut archive = zip::ZipArchive::new(file).ok()?;
     let suffix = format!("/{MIR}");
@@ -56,6 +56,6 @@ fn carried(bundle: &Path) -> Option<mir::Program> {
         .ok()?
         .read_to_string(&mut text)
         .ok()?;
-    let program = mir::from_json(&text).ok()?;
-    (program.version == mir::VERSION).then_some(program)
+    let program = lynx_mir::from_json(&text).ok()?;
+    (program.version == lynx_mir::VERSION).then_some(program)
 }

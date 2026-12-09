@@ -6,7 +6,7 @@ use crate::model::bundle::{Files, Tree};
 use crate::model::method::MM4Method;
 use crate::model::pass::Record;
 use crate::model::zip::InstrumentData;
-use mir::{Deck, Head, Labware, LabwareKind, Node, Op, TipKind};
+use lynx_mir::{Deck, Head, Labware, LabwareKind, Node, Op, TipKind};
 use std::collections::BTreeSet;
 
 /// The head a command addresses: `96SV` of `Aspirate(96SV)`.
@@ -17,7 +17,7 @@ pub(super) fn head(command: &str) -> String {
 
 impl Walk<'_> {
     pub(super) fn emit(&mut self, m: usize, pc: usize, op: Op) {
-        let at = mir::At {
+        let at = lynx_mir::At {
             method: self.paths[m].clone(),
             step: pc,
         };
@@ -150,11 +150,11 @@ pub fn lower(
     tree: &Tree,
     methods: &[MM4Method],
     data: &InstrumentData,
-) -> (Record, mir::Program) {
+) -> (Record, lynx_mir::Program) {
     let table = crate::export::files::variables(files);
     let (ops, gaps) = super::run(files, &tree.methods, methods, table);
-    let program = mir::Program {
-        version: mir::VERSION,
+    let program = lynx_mir::Program {
+        version: lynx_mir::VERSION,
         vendor: "lynx".to_string(),
         workspace: data.name().to_string(),
         method: tree.methods.first().cloned().unwrap_or_default(),

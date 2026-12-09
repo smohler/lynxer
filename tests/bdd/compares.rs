@@ -9,9 +9,9 @@ use cucumber::{given, then};
 /// Every bundle in these steps is exported from MK100.
 const SOURCE: &str = "MK100";
 
-fn differences(world: &LynxerWorld, name: &str, bundle: &str) -> Vec<mir::Difference> {
+fn differences(world: &LynxerWorld, name: &str, bundle: &str) -> Vec<lynx_mir::Difference> {
     let (_, program) = kept(world, name);
-    mir::compare(&carried(world, bundle, SOURCE), &program)
+    lynx_mir::compare(&carried(world, bundle, SOURCE), &program)
 }
 
 fn stdout(world: &LynxerWorld) -> String {
@@ -29,7 +29,7 @@ fn like_on_source(world: &mut LynxerWorld, name: String, bundle: String) {
         .unwrap_or(&source.method);
     let again = lynxer::export::mir(&workspace(world, &name), method).unwrap();
     assert!(!source.ops.is_empty(), "the bundle's MIR has no ops");
-    assert_eq!(mir::compare(&source, &again), vec![]);
+    assert_eq!(lynx_mir::compare(&source, &again), vec![]);
 }
 
 #[then(regex = r#"^the MIR kept on "([^"]+)" is like the one "([^"]+)" carries$"#)]
@@ -44,7 +44,7 @@ fn like_kept(world: &mut LynxerWorld, name: String, bundle: String) {
 
 #[then(regex = r#"^the MIR kept on "([^"]+)" puts the labware of "([^"]+)" on other nests$"#)]
 fn other_nests(world: &mut LynxerWorld, name: String, bundle: String) {
-    let split = |p: &mir::Program| -> Vec<(String, String)> {
+    let split = |p: &lynx_mir::Program| -> Vec<(String, String)> {
         let keys = p
             .deck
             .labware
@@ -82,7 +82,9 @@ fn doubled(world: &mut LynxerWorld, bundle: String) {
 )]
 fn differences_reported(world: &mut LynxerWorld, name: String, bundle: String) {
     let found = differences(world, &name, &bundle);
-    let volume = found.iter().any(|d| d.kind == mir::Change::VolumeDiffers);
+    let volume = found
+        .iter()
+        .any(|d| d.kind == lynx_mir::Change::VolumeDiffers);
     assert!(volume, "no volume difference: {found:?}");
     let out = stdout(world);
     for d in found {

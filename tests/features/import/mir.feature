@@ -1,6 +1,6 @@
 @local
 Feature: A method tree as MIR
-  MIR (the method intermediate representation, crates/mir) is a method
+  MIR (the method intermediate representation, crates/lynx-mir) is a method
   tree as a vendor-neutral program: the deck it runs on (labware with its
   well grid and an upper bound on what a well holds, tip kinds and what
   they hold, pipetting heads as channel grids) and the run in order, as far

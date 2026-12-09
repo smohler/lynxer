@@ -36,7 +36,7 @@ pub fn export(instrument: &Path, method: &str) -> Result<(Vec<u8>, Manifest), Ex
     let (passes, program) = walk::lower(&files, &tree, &methods, &data);
     entries.push(crate::model::bundle::Entry {
         path: format!("{}/{}", files.root, crate::model::manifest::MIR),
-        bytes: mir::to_json(&program).into_bytes(),
+        bytes: lynx_mir::to_json(&program).into_bytes(),
     });
     let manifest = manifest::manifest(&files, tree, uses, passes, &entries);
     entries.push(manifest::entry(&files.root, &manifest)?);
@@ -54,7 +54,7 @@ pub fn passes(instrument: &Path, method: &str) -> Result<Record, ExportError> {
 }
 
 /// The tree under `method` as a MIR program on the workspace's own deck.
-pub fn mir(instrument: &Path, method: &str) -> Result<mir::Program, ExportError> {
+pub fn mir(instrument: &Path, method: &str) -> Result<lynx_mir::Program, ExportError> {
     let files = files::read(instrument)?;
     let (tree, methods) = tree::tree(&files, method)?;
     let data = ZipLoader::new(instrument)?.load_instrument()?;

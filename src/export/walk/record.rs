@@ -3,7 +3,7 @@
 //! it, the liquid ops between, and the program's gaps as the steps the
 //! walk could not follow.
 use crate::model::pass::{Cycle, Liquid, Pass, Record, Site, Unresolved};
-use mir::{At, Deck, Gap, Node, Op, Program};
+use lynx_mir::{At, Deck, Gap, Node, Op, Program};
 
 /// The passes of `program` grouped into cycles, and its gaps.
 pub(crate) fn record(program: &Program) -> Record {
@@ -105,7 +105,7 @@ fn ejected(pass: Option<&mut Pass>, node: &Node) -> bool {
     node.sure
 }
 
-fn moved(node: &Node, kind: &str, l: &mir::Liquid, deck: &Deck) -> Liquid {
+fn moved(node: &Node, kind: &str, l: &lynx_mir::Liquid, deck: &Deck) -> Liquid {
     let found = l.labware.as_ref().and_then(|key| {
         let mut labware = deck.labware.iter();
         labware.find(|w| w.name == *key)

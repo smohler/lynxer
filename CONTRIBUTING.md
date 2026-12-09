@@ -77,7 +77,7 @@ cargo test --test catalog regenerate_catalog -- --ignored
 ### Layout
 
 ```
-crates/mir/      method intermediate representation; vendor neutral
+crates/lynx-mir/   method intermediate representation; vendor neutral
 crates/lynx-hash/  hashes the names a lab chose in a workspace (#32)
 src/
 ├── app/         lynxer's own config and aliases
@@ -97,10 +97,10 @@ tests/
 └── sweep/       slow sweeps
 ```
 
-`crates/mir` depends on nothing in `lynxer` and never names an MM4 command,
-GUID or file. `crates/lynx-hash` reads workspaces through `lynxer` (its
-method parser and writer, catalog and `export::uses`); `lynxer` never
-depends on it.
+`crates/lynx-mir` depends on nothing in `lynxer` and never names an MM4
+command, GUID or file. `crates/lynx-hash` reads workspaces through `lynxer`
+(its method parser and writer, catalog and `export::uses`); `lynxer`
+never depends on it.
 
 ## Models
 

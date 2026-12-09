@@ -101,7 +101,7 @@ fn each(
 fn holds(method: &MM4Method, head: &str, table: &Table) -> Vec<Option<f64>> {
     let table = table.iter().map(|(k, v)| (k.clone(), v.clone()));
     let program = crate::export::walk::alone(method, "", table.collect());
-    let at = |step| mir::At {
+    let at = |step| lynx_mir::At {
         method: String::new(),
         step,
     };
@@ -117,7 +117,7 @@ fn holds(method: &MM4Method, head: &str, table: &Table) -> Vec<Option<f64>> {
             _ => None,
         }
     });
-    let held = mir::held(&program, head, &reached.map(at).collect());
+    let held = lynx_mir::held(&program, head, &reached.map(at).collect());
     let steps = 0..method.steps().len();
     steps.map(|n| held.get(&at(n)).copied().flatten()).collect()
 }

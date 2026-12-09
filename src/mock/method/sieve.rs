@@ -6,7 +6,7 @@ use crate::model::bundle::{Entry, Files, Tree};
 use crate::model::mock::{GeneratedMethod, Instrument};
 use crate::model::workspace::variables::WorkspaceVariables;
 use crate::model::zip::{InstrumentData, ZipLoader};
-use mir::{At, Node, Op};
+use lynx_mir::{At, Node, Op};
 
 const VARIABLES: &str = "WorkspaceVariables.config";
 
@@ -80,7 +80,7 @@ impl Sieve {
             offset: Default::default(),
         };
         program.ops.push(node(last, end));
-        mir::check(&program).is_empty()
+        lynx_mir::check(&program).is_empty()
     }
 
     /// Every plate on `method`'s resource map whose definition has a lid, by

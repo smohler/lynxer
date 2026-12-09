@@ -81,7 +81,7 @@ pub fn import(bundle_path: &Path, instrument: &str, answers: Answers, allow_edit
 /// Differences from the bundle's source MIR are named at the installed
 /// step, or at the export's step for one the import no longer runs.
 fn checked(bundle_path: &Path, dest: &Path, install: &Install) {
-    let at = |a: &mir::At| format!("{} step {}", a.method, a.step);
+    let at = |a: &lynx_mir::At| format!("{} step {}", a.method, a.step);
     match bundle::check(bundle_path, dest, install) {
         Ok(Some((path, findings, differences))) => {
             println!("  wrote {}", path.display());

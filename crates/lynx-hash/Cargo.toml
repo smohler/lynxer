@@ -17,7 +17,7 @@ thiserror = "1.0.68"
 zip = { version = "2.2.0", default-features = false, features = ["deflate", "deflate64"] }
 
 [dev-dependencies]
-mir = { path = "../mir" }
+lynx-mir = { path = "../lynx-mir" }
 tempfile = "3.14.0"
 
 # Hashed mock fleets and every fixture, lowered and imported against the
