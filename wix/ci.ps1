@@ -2,8 +2,9 @@
 # what a company's IT does with its own certificate. Make a throwaway
 # code-signing certificate this PC trusts, sign lynxer.exe, build the .msi
 # around it, sign the .msi, install it silently, run lynxer, check both
-# signatures. Then put the PC back: lynxer uninstalled (unless it was already
-# installed), the certificate gone from every store.
+# signatures, then uninstall and check nothing is left (install folder, PATH
+# entry). The PC is put back either way: lynxer uninstalled (unless it was
+# already installed), the certificate gone from every store.
 #
 #   just test::msi     from a terminal opened with "Run as administrator"
 #
@@ -23,6 +24,12 @@ if ($PSVersionTable.PSEdition -ne 'Core') {
 $me = New-Object Security.Principal.WindowsPrincipal([Security.Principal.WindowsIdentity]::GetCurrent())
 if (-not $me.IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)) {
     throw 'Trusting a certificate and installing an .msi need an administrator terminal: open one with "Run as administrator" and run this again.'
+}
+
+# Whether the machine PATH, as the registry holds it now, lists $dir.
+function System-Path-Has([string] $dir) {
+    $path = [Environment]::GetEnvironmentVariable('Path', 'Machine')
+    return @($path -split ';' | Where-Object { $_.TrimEnd('\') -ieq $dir.TrimEnd('\') }).Count -gt 0
 }
 
 $exe = "$env:ProgramFiles\lynxer\bin\lynxer.exe"
@@ -70,6 +77,21 @@ try {
             throw "${file}: $($sig.Status) $($sig.StatusMessage)"
         }
         Write-Host "${file}: signed by $($sig.SignerCertificate.Subject)"
+    }
+
+    # winget validation fails a package whose uninstall leaves anything behind (#6).
+    $bin = Split-Path $exe
+    if (-not (System-Path-Has $bin)) { throw "$bin was not added to the system PATH" }
+    Write-Host "== $bin on the system PATH"
+    if ($hadLynxer) {
+        Write-Warning 'lynxer was installed before this run: uninstall not checked'
+    } else {
+        $p = Start-Process msiexec -ArgumentList "/x `"$msi`" /qn /norestart" -Wait -PassThru
+        if ($p.ExitCode -ne 0) { throw "uninstall: msiexec exited $($p.ExitCode)" }
+        $installed = $false
+        if (System-Path-Has $bin) { throw "uninstall left $bin on the system PATH" }
+        if (Test-Path "$env:ProgramFiles\lynxer") { throw "uninstall left $env:ProgramFiles\lynxer" }
+        Write-Host '== uninstall removed the install folder and the PATH entry'
     }
     Write-Host '== installer stage passed'
 }
