@@ -21,11 +21,11 @@ with := "runnable,anything,references,branches,exchange"
 shuffle_count := env_var_or_default("MM4_COUNT", "3")
 
 # Shuffle a random fleet's methods across it, then open MM4
-default *args: closed clear (generate shuffle_count "2" with args) imports copy launch
+default *args: verified closed clear (generate shuffle_count "2" with args) imports copy launch
 
 # Shuffle a random fleet, then open each workspace in MM4 and run its imported methods (needs MM4_REMOTE_PASSWORD)
 [script("bash")]
-run *args: password closed clear (generate shuffle_count "2" with args) imports copy
+run *args: verified password closed clear (generate shuffle_count "2" with args) imports copy
     set -euo pipefail
     echo "▶ Running the imported methods in MethodManager (report: {{out}}/run.txt)"
     powershell -NoProfile -ExecutionPolicy Bypass -File .just/run.ps1 -Only imported

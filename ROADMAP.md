@@ -114,9 +114,6 @@ and answering no to an addition cancels the import with nothing written.
 - **Workspaces where they live.** Network shares and instrument PCs over
   UNC paths, then GitHub repositories and S3 buckets, each with the sign-in
   it needs.
-- **MethodManager version.** Record which MethodManager 4 release lynxer
-  was last verified against, so an update is noticed and reviewed (issue
-  #14).
 - **Installers.** Today lynxer has to be built from source. The goal is a
   signed `.msi` that lab IT can approve and install on instrument PCs
   without Rust. `just test::msi` builds, test-signs and installs it on

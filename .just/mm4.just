@@ -7,8 +7,10 @@
 #   just mm4::run                             one random workspace, its workflow run in MM4 with no clicks
 #   just mm4::shuffle                         methods imported across a fleet (.just/shuffle.just)
 #   just mm4::shuffle::run                    the same, then every imported method run with no clicks
+#   just mm4::lock                            record the installed MM4 as the verified one (mm4.lock)
 #
-# Windows only. Refuses to run while MethodManager is open. The workspace is
+# Windows only. Refuses an MM4 other than the one mm4.lock names (MM4_UNVERIFIED=1
+# to try a new one) and refuses to run while MethodManager is open. The workspace is
 # exactly what `lynxer mock` wrote: nothing is edited after generation.
 # Unattended runs (`run`, `shuffle::run`, `rerun`) need MM4_REMOTE_PASSWORD and
 # close MM4 when done; .just/run.ps1 says how MM4 is driven.
@@ -23,7 +25,7 @@ import "shared.just"
 mod shuffle "shuffle.just"
 
 # Clear MM4, generate random workspaces, copy them in, open MM4
-default *args: closed clear (generate count "2" "runnable,tour,anything,references,branches" args) copy launch
+default *args: verified closed clear (generate count "2" "runnable,tour,anything,references,branches" args) copy launch
 
 # One random workspace: MM4 opens it and runs its workflow in simulation mode
 # with no clicks (needs MM4_REMOTE_PASSWORD). Extra arguments go to `lynxer mock`.
@@ -32,7 +34,7 @@ default *args: closed clear (generate count "2" "runnable,tour,anything,referenc
 #   just mm4::run --with dual-worktable       pin a rig
 # Open a random workspace in MM4 and run its workflow unattended
 [script("bash")]
-run *args: password closed clear (generate "1" "1" "runnable,anything,references,branches,template=workflow" args) copy
+run *args: verified password closed clear (generate "1" "1" "runnable,anything,references,branches,template=workflow" args) copy
     set -euo pipefail
     name=$(cd "{{out}}" && echo MK*)
     echo "▶ Running the workflow of $name in MethodManager (report: {{out}}/run.txt)"
@@ -44,7 +46,7 @@ run *args: password closed clear (generate "1" "1" "runnable,anything,references
 #   just mm4::rerun -Workspace MK42           one workspace
 # Run the top-level methods of every workspace in MM4 unattended
 [script("bash")]
-rerun *args: password
+rerun *args: verified password
     set -euo pipefail
     powershell -NoProfile -ExecutionPolicy Bypass -File .just/run.ps1 {{args}}
 
@@ -85,6 +87,15 @@ logs:
 #   just mm4::heads -NoOpen       generate, import and check only
 # Random methods swapped between a VVP96 and a 96SV workspace, MM4 opened
 [script("bash")]
-heads *args:
+heads *args: verified
     set -euo pipefail
     powershell -NoProfile -ExecutionPolicy Bypass -File .just/heads.ps1 {{args}}
+
+# Record the installed MM4 as the verified one, once its sweeps pass (mm4.lock)
+[script("bash")]
+lock:
+    set -euo pipefail
+    installed=$(powershell -NoProfile -Command "(Get-Item '{{mm4_exe_win}}').VersionInfo.FileVersion" | tr -d '\r')
+    today=$(date +%F)
+    sed -i -e "s/^version = .*/version = \"$installed\"/" -e "s/^verified = .*/verified = \"$today\"/" mm4.lock
+    echo "🔒 mm4.lock: MethodManager $installed, verified $today"

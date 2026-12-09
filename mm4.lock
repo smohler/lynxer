@@ -1,0 +1,11 @@
+# The MethodManager 4 release lynxer was last verified against (#14): the
+# file version of MethodManager.DX.exe. The catalog and parts schemas
+# (src/mock/catalog.rs, parts.rs), the fixtures, the MM4 limits in CLAUDE.md
+# and the last `just mm4` sweeps were all checked on it.
+#
+# Every `just mm4` recipe stops when the installed MM4 differs from this.
+# To move to a new MM4: run the sweeps on it with MM4_UNVERIFIED=1 (`just mm4`,
+# `just mm4::shuffle::run`, `just mm4::run`), regenerate the catalog, fix what
+# they report, then `just mm4::lock` and commit the new lock in the same change.
+version = "1.4.9217.29150"
+verified = "2026-12-08"
