@@ -35,7 +35,7 @@ use crate::model::bundle::{Files, Tree};
 use crate::model::method::{MM4Method, Step};
 use crate::model::pass::{Record, Value};
 use crate::model::zip::InstrumentData;
-use mir::{At, Gap, Node};
+use lynx_mir::{At, Gap, Node};
 use std::collections::BTreeMap;
 use value::{Params, Vars, ANY};
 
@@ -55,7 +55,7 @@ pub(super) struct Walk<'a> {
     calls: Vec<At>,
     loops: Vec<At>,
     /// The workspace's pipetting heads (`heads::heads`).
-    heads: Vec<mir::Head>,
+    heads: Vec<lynx_mir::Head>,
     /// (method, step) -> length of `log` when the walk last reached the step:
     /// what a Go To back to it may assign again.
     marks: BTreeMap<(usize, usize), usize>,
@@ -78,7 +78,11 @@ pub(crate) use record::record;
 
 /// `method` walked by itself as the method at `path`, over a workspace
 /// table: its ops and gaps, on no deck.
-pub(crate) fn alone(method: &MM4Method, path: &str, table: Vec<(String, String)>) -> mir::Program {
+pub(crate) fn alone(
+    method: &MM4Method,
+    path: &str,
+    table: Vec<(String, String)>,
+) -> lynx_mir::Program {
     let paths = [path.to_string()];
     let (ops, gaps) = run(
         &Files::default(),
@@ -86,11 +90,11 @@ pub(crate) fn alone(method: &MM4Method, path: &str, table: Vec<(String, String)>
         std::slice::from_ref(method),
         table,
     );
-    mir::Program {
-        version: mir::VERSION,
+    lynx_mir::Program {
+        version: lynx_mir::VERSION,
         ops,
         gaps,
-        ..mir::Program::default()
+        ..lynx_mir::Program::default()
     }
 }
 

@@ -16,17 +16,17 @@ license = "MIT OR Apache-2.0"
 [package.metadata]
 private = true
 
-# `mir` (crates/mir) is the method intermediate representation: vendor
-# neutral, so it depends on nothing here. `lynx-hash` (crates/lynx-hash)
+# `lynx-mir` (crates/lynx-mir) is the method intermediate representation:
+# vendor neutral, so it depends on nothing here. `lynx-hash` (crates/lynx-hash)
 # hashes the names a lab chose in a workspace, read through lynxer. All are
 # default members, so plain `cargo test`, `cargo build` and
 # `cargo clippy --all-targets` cover them.
 [workspace]
-members = ["crates/mir", "crates/lynx-hash"]
-default-members = [".", "crates/mir", "crates/lynx-hash"]
+members = ["crates/lynx-mir", "crates/lynx-hash"]
+default-members = [".", "crates/lynx-mir", "crates/lynx-hash"]
 
 [dependencies]
-mir = { path = "crates/mir" }
+lynx-mir = { path = "crates/lynx-mir" }
 arbitrary = { version = "1", features = ["derive"] }
 clap = { version = "4.5.36", features = ["derive"] }
 console = "0.15.11"

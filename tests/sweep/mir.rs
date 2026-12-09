@@ -42,9 +42,9 @@ const FLEET: [(&str, &str, &str, usize); 15] = [
     ("LM500", "Methods/h2ytb6t21eqf.met", "WellOverflow", 29),
 ];
 
-fn findings(workspace: &Path, method: &str) -> Vec<mir::Finding> {
+fn findings(workspace: &Path, method: &str) -> Vec<lynx_mir::Finding> {
     let program = mir(workspace, method).unwrap_or_else(|e| panic!("{method}: {e}"));
-    mir::check(&program)
+    lynx_mir::check(&program)
 }
 
 #[test]
@@ -97,7 +97,7 @@ fn fleet_findings_are_pinned() {
             let Ok(program) = mir(&zip, name) else {
                 continue;
             };
-            for f in mir::check(&program) {
+            for f in lynx_mir::check(&program) {
                 let kind = format!("{:?}", f.kind);
                 found.insert((export.clone(), f.at.method, kind, f.at.step));
             }

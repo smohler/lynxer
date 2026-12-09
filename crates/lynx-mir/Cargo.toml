@@ -1,5 +1,5 @@
 [package]
-name = "mir"
+name = "lynx-mir"
 version = "0.1.0"
 edition = "2021"
 description = "Method intermediate representation: liquid-handling methods as vendor-neutral programs, checked for semantic errors"

@@ -4,7 +4,7 @@ use super::lower::head;
 use super::value::{get, number, read, Params};
 use super::{params, Walk};
 use crate::model::pass::Value;
-use mir::{Offset, Op};
+use lynx_mir::{Offset, Op};
 
 /// Why what of a step is lost is lost.
 type Lost = Vec<String>;
@@ -53,7 +53,7 @@ impl Walk<'_> {
         if !lost.is_empty() {
             self.unresolved(m, pc, &lost.join("; "));
         }
-        let op = mir::Liquid {
+        let op = lynx_mir::Liquid {
             head: head(&command),
             labware: plate.filter(|p| !p.is_empty()).map(|p| self.key(m, &p)),
             offset: Offset { row, col },
@@ -184,7 +184,7 @@ fn placed(
 }
 
 /// The MIR op of an Aspirate, Dispense or Mix.
-fn liquid_op(command: &str, liquid: mir::Liquid) -> Op {
+fn liquid_op(command: &str, liquid: lynx_mir::Liquid) -> Op {
     match command.split('(').next().unwrap_or_default() {
         "Aspirate" => Op::Aspirate(liquid),
         "Dispense" => Op::Dispense(liquid),

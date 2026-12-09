@@ -68,18 +68,18 @@ pub(super) fn walk(methods: Vec<(&str, Vec<Step>)>, table: &[(&str, &str)]) -> R
     let parsed: Vec<MM4Method> = methods.into_iter().map(|(_, s)| method(s)).collect();
     let table = table.iter().map(|(k, v)| (k.to_string(), v.to_string()));
     let (ops, gaps) = run(&files, &paths, &parsed, table.collect());
-    let program = mir::Program {
+    let program = lynx_mir::Program {
         deck: deck(&parsed),
         ops,
         gaps,
-        ..mir::Program::default()
+        ..lynx_mir::Program::default()
     };
     record(&program)
 }
 
 /// Every instance the methods place, as MIR keys them, with a 384-well
 /// `dest`, a single-well `source` and 96-tip `tips` definition.
-fn deck(methods: &[MM4Method]) -> mir::Deck {
+fn deck(methods: &[MM4Method]) -> lynx_mir::Deck {
     let dims = [("dest", (16, 24)), ("source", (1, 1)), ("tips", (8, 12))];
     let maps = methods.iter().flat_map(|m| &m.resource_maps);
     let stacks = maps.flat_map(|r| &r.stacks);
@@ -87,16 +87,16 @@ fn deck(methods: &[MM4Method]) -> mir::Deck {
     let labware = placed.filter_map(|(s, e)| {
         let id = e.labware_id.to_lowercase();
         let (_, (rows, cols)) = dims.iter().find(|(d, _)| *d == id)?;
-        Some(mir::Labware {
+        Some(lynx_mir::Labware {
             name: format!("{}@{}", e.name, s.location_name),
             rows: *rows,
             cols: *cols,
-            ..mir::Labware::default()
+            ..lynx_mir::Labware::default()
         })
     });
-    mir::Deck {
+    lynx_mir::Deck {
         labware: labware.collect(),
-        ..mir::Deck::default()
+        ..lynx_mir::Deck::default()
     }
 }
 

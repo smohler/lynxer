@@ -100,7 +100,10 @@ fn lowers_alike(from: &Path, to: &Path, key: &Key) -> usize {
             );
             continue;
         };
-        let (was, is) = (mir::to_json(&was).to_lowercase(), mir::to_json(&is));
+        let (was, is) = (
+            lynx_mir::to_json(&was).to_lowercase(),
+            lynx_mir::to_json(&is),
+        );
         let is = restored(&is, key);
         let (a, b): (Vec<&str>, Vec<&str>) = (was.lines().collect(), is.lines().collect());
         if let Some(at) = (0..a.len().min(b.len())).find(|&i| a[i] != b[i]) {

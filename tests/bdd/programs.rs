@@ -10,7 +10,7 @@ use std::io::{Read, Write};
 use std::path::PathBuf;
 
 /// The one `.mir` an import kept in the workspace.
-pub(crate) fn kept(world: &LynxerWorld, name: &str) -> (PathBuf, mir::Program) {
+pub(crate) fn kept(world: &LynxerWorld, name: &str) -> (PathBuf, lynx_mir::Program) {
     let dir = workspace(world, name).join(".lynxer/mir");
     let files: Vec<PathBuf> = walkdir::WalkDir::new(&dir)
         .into_iter()
@@ -22,11 +22,14 @@ pub(crate) fn kept(world: &LynxerWorld, name: &str) -> (PathBuf, mir::Program) {
         panic!("{} holds {files:?}", dir.display());
     };
     let text = std::fs::read_to_string(one).unwrap();
-    (one.clone(), mir::from_json(&text).expect("a MIR program"))
+    (
+        one.clone(),
+        lynx_mir::from_json(&text).expect("a MIR program"),
+    )
 }
 
-fn lowered(program: &mir::Program, on: &str) {
-    assert_eq!(program.version, mir::VERSION);
+fn lowered(program: &lynx_mir::Program, on: &str) {
+    assert_eq!(program.version, lynx_mir::VERSION);
     assert_eq!(program.vendor, "lynx");
     assert_eq!(program.workspace, on);
     assert!(!program.ops.is_empty(), "no ops");
@@ -38,7 +41,7 @@ fn lowered(program: &mir::Program, on: &str) {
         .map(|l| l.name.as_str())
         .collect();
     for node in &program.ops {
-        if let mir::Op::Aspirate(l) | mir::Op::Dispense(l) = &node.op {
+        if let lynx_mir::Op::Aspirate(l) | lynx_mir::Op::Dispense(l) = &node.op {
             let named = l.labware.as_deref().is_none_or(|n| names.contains(&n));
             assert!(named, "{:?} names labware off the deck", node.at);
         }
@@ -69,7 +72,7 @@ fn kept_mir(world: &mut LynxerWorld, name: String, on: String) {
 )]
 fn findings_reported(world: &mut LynxerWorld, name: String) {
     let (_, program) = kept(world, &name);
-    let findings = mir::check(&program);
+    let findings = lynx_mir::check(&program);
     assert!(!findings.is_empty(), "the check found nothing");
     let out = String::from_utf8_lossy(&world.output().stdout).to_string();
     for f in findings {
@@ -83,7 +86,7 @@ fn check_is_fast(world: &mut LynxerWorld, name: String) {
     let (_, program) = kept(world, &name);
     let start = std::time::Instant::now();
     for _ in 0..1000 {
-        std::hint::black_box(mir::check(&program));
+        std::hint::black_box(lynx_mir::check(&program));
     }
     let took = start.elapsed();
     assert!(
@@ -94,14 +97,14 @@ fn check_is_fast(world: &mut LynxerWorld, name: String) {
 }
 
 /// The MIR a bundle carries.
-pub(crate) fn carried(world: &LynxerWorld, bundle: &str, on: &str) -> mir::Program {
+pub(crate) fn carried(world: &LynxerWorld, bundle: &str, on: &str) -> lynx_mir::Program {
     let file = std::fs::File::open(world.path(bundle)).unwrap();
     let mut archive = zip::ZipArchive::new(file).unwrap();
     let mut text = String::new();
     let name = format!("{on}/method.mir");
     let mut entry = archive.by_name(&name).expect(&name);
     entry.read_to_string(&mut text).unwrap();
-    mir::from_json(&text).expect("a MIR program")
+    lynx_mir::from_json(&text).expect("a MIR program")
 }
 
 #[then(regex = r#"^every top-level method of "([^"]+)" checks clean as MIR$"#)]
@@ -116,7 +119,7 @@ fn checks_clean(world: &mut LynxerWorld, name: String) {
         let args = format!("export --method '{method}' --instrument {name} --out ~/clean.bdl");
         lynxer(world, &args, "");
         assert!(world.output().status.success(), "export {method} failed");
-        let findings = mir::check(&carried(world, "~/clean.bdl", &name));
+        let findings = lynx_mir::check(&carried(world, "~/clean.bdl", &name));
         assert!(findings.is_empty(), "{method}: {findings:?}");
         checked += 1;
     }

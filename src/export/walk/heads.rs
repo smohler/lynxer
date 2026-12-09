@@ -9,7 +9,7 @@ use crate::export::files::text;
 use crate::model::bundle::Files;
 use crate::model::configuration::hardware::{Component, Hardware};
 use crate::model::traits::MM4File;
-use mir::Head;
+use lynx_mir::Head;
 
 /// The usual Lynx heads, by the name their commands carry.
 const USUAL: [(&str, u32, u32, bool); 4] = [
